@@ -1,0 +1,1501 @@
+project_id,methodology,industry_sector,complexity_level,risk_category,team_size,team_experience_years,duration_months,budget_thousand_usd,budget_utilisation_pct,num_stakeholders,stakeholder_engagement_score,scope_changes_per_quarter,requirements_clarity_score,communication_freq_weekly,tech_stack_maturity,on_schedule_completion_pct,defect_rate_per_1k,project_outcome
+PRJ-0001,Agile,Healthcare,High,Medium,4,5.0,7.8,96.4,77.4,9,5.0,1,8.1,5,5.0,60.9,1.2,Challenged
+PRJ-0002,Kanban,Healthcare,High,Medium,9,0.5,10.0,78.8,92.8,3,4.4,5,6.9,2,7.6,38.2,4.8,Failed
+PRJ-0003,Hybrid,IT/Software,Medium,Medium,8,4.9,10.7,292.1,79.2,6,3.1,3,7.0,5,4.8,42.8,4.1,Challenged
+PRJ-0004,Waterfall,Finance,High,Low,11,7.9,3.7,24.2,85.5,6,6.3,3,,3,3.3,12.9,2.5,Challenged
+PRJ-0005,Agile,Finance,High,Medium,4,3.9,48.0,153.9,53.0,7,4.3,1,10.0,5,3.9,95.0,15.5,Success
+PRJ-0006,Agile,Finance,High,Medium,7,5.6,13.6,16.9,68.6,8,5.0,1,5.1,2,5.8,41.7,2.2,Challenged
+PRJ-0007,Agile,Healthcare,Very High,High,3,3.6,11.3,38.9,74.2,7,5.7,0,7.3,7,7.9,67.2,0.5,Challenged
+PRJ-0008,Hybrid,Healthcare,Low,Low,10,6.4,14.4,26.8,75.3,9,,4,6.2,3,3.8,67.4,16.4,Success
+PRJ-0009,Waterfall,Manufacturing,High,Medium,9,5.0,15.3,196.8,73.7,9,7.9,3,7.1,3,3.8,84.5,6.5,Challenged
+PRJ-0010,Hybrid,Education,Low,High,9,3.2,9.2,84.3,53.1,9,5.9,2,8.5,3,5.4,30.0,2.1,Success
+PRJ-0011,Agile,Government,High,Low,7,8.8,6.8,88.8,62.6,11,8.5,2,9.4,2,7.4,44.2,1.6,Success
+PRJ-0012,Kanban,Education,Medium,Medium,9,,14.3,29.8,60.9,14,2.0,4,8.1,2,9.5,58.4,13.2,Success
+PRJ-0013,Hybrid,Retail,Medium,Low,16,4.0,12.6,66.7,75.9,7,9.8,4,,1,6.2,50.6,1.6,Success
+PRJ-0014,Agile,IT/Software,Medium,Medium,6,6.7,6.1,42.0,52.4,5,7.4,0,8.3,2,4.7,32.8,3.9,Success
+PRJ-0015,Agile,IT/Software,High,Medium,7,6.8,23.4,132.1,82.4,9,6.2,0,5.0,3,4.4,62.4,1.2,Challenged
+PRJ-0016,Agile,IT/Software,Medium,Medium,4,7.1,11.9,33.4,78.9,11,4.2,6,5.2,3,8.7,79.9,26.7,Challenged
+PRJ-0017,Agile,Manufacturing,High,Medium,4,1.3,15.5,340.3,83.5,7,5.1,6,6.8,1,3.5,29.6,7.3,Failed
+PRJ-0018,Waterfall,Government,Medium,High,7,8.0,23.0,16.9,55.6,5,7.2,3,8.6,3,6.4,79.2,4.2,Success
+PRJ-0019,Waterfall,IT/Software,Low,Low,12,4.1,10.1,40.2,75.5,14,7.3,0,6.0,2,8.6,72.7,6.8,Success
+PRJ-0020,Agile,Retail,High,Low,6,4.6,12.1,481.6,68.1,14,7.3,5,6.2,2,5.7,54.0,12.4,Challenged
+PRJ-0021,Waterfall,IT/Software,Medium,High,6,12.1,16.2,58.3,62.5,9,4.5,5,2.9,2,3.8,78.9,16.5,Success
+PRJ-0022,Agile,Retail,Medium,Medium,6,6.3,6.5,24.2,74.7,12,4.1,3,10.0,3,7.1,54.6,7.7,Challenged
+PRJ-0023,Agile,Finance,High,High,5,4.5,10.3,112.1,48.3,10,6.4,6,6.1,1,6.2,77.8,9.5,Challenged
+PRJ-0024,Agile,IT/Software,Medium,Medium,8,0.5,10.8,56.0,48.0,12,7.5,2,1.6,2,6.9,34.8,2.5,Success
+PRJ-0025,Waterfall,Healthcare,Low,High,3,9.0,5.6,39.0,66.5,8,6.0,4,6.8,3,7.2,48.4,2.5,Success
+PRJ-0026,Hybrid,IT/Software,Medium,Medium,14,2.1,40.1,30.1,78.0,10,9.0,3,7.4,2,7.0,60.9,8.3,Success
+PRJ-0027,Agile,IT/Software,Very High,High,5,3.0,4.3,1434.2,72.3,8,6.1,0,6.1,3,6.6,25.4,7.1,Challenged
+PRJ-0028,Waterfall,Finance,High,High,10,,4.6,70.0,78.2,11,,4,4.9,2,7.4,53.3,11.6,Failed
+PRJ-0029,Waterfall,Government,High,Medium,3,9.0,21.9,13.1,78.0,9,7.3,4,8.1,7,8.7,51.3,0.7,Challenged
+PRJ-0030,Agile,Healthcare,High,Low,10,7.4,15.3,400.9,54.8,8,8.4,1,7.9,5,4.4,52.0,5.9,Success
+PRJ-0031,Waterfall,Finance,Medium,Medium,10,5.1,5.4,165.8,73.4,14,3.3,2,7.4,10,5.5,58.2,5.2,Success
+PRJ-0032,Agile,Manufacturing,Medium,Low,8,6.3,14.4,41.8,80.7,10,3.8,5,5.1,3,7.6,37.6,8.0,Challenged
+PRJ-0033,Agile,Education,High,Low,4,4.0,24.1,35.4,52.7,7,5.4,6,5.4,3,5.9,40.4,0.1,Challenged
+PRJ-0034,Kanban,IT/Software,Low,Medium,8,5.8,9.8,176.5,78.4,9,10.0,3,5.9,7,3.5,80.7,8.8,Success
+PRJ-0035,Kanban,Finance,Medium,Medium,4,5.7,47.4,70.3,87.0,8,5.5,4,5.8,3,6.7,66.7,2.0,Challenged
+PRJ-0036,Hybrid,IT/Software,Medium,Medium,6,7.9,3.5,13.1,78.4,10,5.8,3,7.6,3,5.0,55.0,5.8,Success
+PRJ-0037,Agile,IT/Software,Medium,Medium,12,7.9,15.1,537.7,51.0,10,7.2,2,5.8,3,10.0,75.0,4.8,Success
+PRJ-0038,Agile,Manufacturing,Very High,Medium,11,6.7,20.1,58.3,56.3,10,8.0,2,4.8,3,8.0,50.8,2.9,Challenged
+PRJ-0039,Hybrid,IT/Software,Low,Low,7,4.6,17.0,401.6,71.0,6,6.3,3,7.3,1,8.3,58.9,6.9,Success
+PRJ-0040,Waterfall,Healthcare,High,Low,4,7.4,8.8,323.3,97.6,12,8.3,0,10.0,5,6.1,54.0,16.2,Failed
+PRJ-0041,Agile,Education,Medium,Low,10,5.3,8.4,33.1,75.3,6,3.6,2,5.1,10,6.6,19.8,2.0,Success
+PRJ-0042,Waterfall,IT/Software,Very High,Medium,7,2.8,13.0,252.9,64.9,4,4.5,4,5.2,1,5.3,64.8,6.9,Failed
+PRJ-0043,Agile,Healthcare,Low,Low,3,4.5,16.3,46.9,79.5,14,8.3,1,6.3,5,4.3,55.9,1.9,Success
+PRJ-0044,Kanban,IT/Software,Medium,Medium,10,5.7,14.3,13.9,67.3,13,6.0,4,7.9,2,4.2,52.7,9.3,Success
+PRJ-0045,Agile,Retail,High,Medium,7,7.8,18.6,58.9,65.4,9,3.5,4,7.5,2,10.0,23.3,2.9,Success
+PRJ-0046,Hybrid,Healthcare,High,High,13,5.0,5.4,134.0,69.4,10,3.4,3,6.3,5,6.8,43.2,3.0,Failed
+PRJ-0047,Agile,Government,Medium,Low,4,2.5,8.7,56.7,73.3,4,4.4,5,5.7,1,3.4,57.4,7.4,Success
+PRJ-0048,Waterfall,Healthcare,Medium,Medium,3,5.6,5.7,66.2,93.9,8,6.0,5,10.0,3,7.9,41.7,3.4,Challenged
+PRJ-0049,Waterfall,IT/Software,Medium,Medium,8,5.8,7.9,282.5,79.6,4,6.9,3,8.6,1,10.0,65.8,1.6,Success
+PRJ-0050,Agile,Manufacturing,Medium,High,8,6.0,18.3,100.1,47.0,6,5.3,2,9.6,3,2.9,43.5,27.1,Success
+PRJ-0051,Kanban,Retail,Medium,High,3,7.8,10.6,38.7,81.0,11,6.8,4,7.8,3,7.2,42.4,4.8,Success
+PRJ-0052,Hybrid,Manufacturing,Medium,Low,4,8.0,47.7,181.6,95.3,5,5.1,1,6.3,7,3.8,59.8,5.2,Challenged
+PRJ-0053,Kanban,Government,Medium,Low,29,4.0,11.2,109.7,87.4,11,8.4,4,7.2,5,8.3,76.0,5.2,Success
+PRJ-0054,Hybrid,Government,Medium,High,6,4.0,10.3,10.0,74.4,7,10.0,3,9.8,2,1.7,75.4,10.7,Success
+PRJ-0055,Waterfall,IT/Software,High,Medium,10,2.9,10.6,138.2,41.7,12,5.2,3,7.4,3,6.2,56.5,1.0,Challenged
+PRJ-0056,Kanban,IT/Software,Very High,Medium,5,7.2,6.8,133.2,89.2,5,7.0,3,3.4,7,6.9,68.5,0.3,Failed
+PRJ-0057,Agile,Manufacturing,High,Medium,3,9.1,9.6,91.8,84.0,3,6.8,4,9.0,5,3.2,56.2,2.4,Challenged
+PRJ-0058,Agile,Finance,Low,Medium,6,4.7,19.6,219.6,30.0,8,6.3,4,9.2,3,6.9,65.7,4.2,Success
+PRJ-0059,Agile,Government,Low,High,6,4.9,10.7,46.0,83.4,9,7.3,4,,3,5.1,51.2,1.7,Success
+PRJ-0060,Agile,Retail,Very High,High,6,9.2,6.2,126.0,53.9,6,7.0,0,4.1,3,9.4,44.1,5.8,Success
+PRJ-0061,Agile,Finance,Medium,High,6,6.8,5.7,18.8,49.6,5,5.1,2,7.2,3,3.2,57.2,0.4,Success
+PRJ-0062,Agile,IT/Software,Low,Medium,8,6.6,7.6,135.2,69.5,5,8.6,4,8.3,5,7.8,61.5,7.8,Success
+PRJ-0063,Hybrid,Education,High,High,6,2.5,10.4,634.6,74.8,9,6.4,5,6.5,2,5.8,50.8,6.3,Failed
+PRJ-0064,Agile,IT/Software,High,Low,3,7.2,20.4,33.3,60.9,7,5.2,8,7.2,10,8.6,59.5,1.2,Challenged
+PRJ-0065,Agile,Government,High,Low,9,3.2,4.5,42.1,90.3,6,10.0,4,7.5,2,8.6,71.5,1.8,Challenged
+PRJ-0066,Waterfall,Finance,Medium,High,3,2.7,8.2,44.3,79.3,9,5.8,2,5.0,3,5.5,60.1,8.2,Challenged
+PRJ-0067,Agile,Manufacturing,Low,Medium,3,4.6,10.9,102.5,58.8,10,6.5,3,7.3,1,5.9,36.9,7.4,Success
+PRJ-0068,Hybrid,IT/Software,Very High,Low,10,4.0,3.3,31.1,86.5,6,6.4,4,4.7,3,7.8,65.7,8.4,Failed
+PRJ-0069,Agile,Manufacturing,Medium,Low,9,4.9,6.0,137.2,81.7,8,5.7,1,6.3,3,7.0,65.4,1.9,Challenged
+PRJ-0070,Kanban,Healthcare,High,High,7,1.9,6.6,209.9,64.9,6,6.9,2,5.5,2,5.8,64.8,17.5,Challenged
+PRJ-0071,Hybrid,Healthcare,High,Medium,3,7.9,6.2,153.6,66.1,3,4.3,5,8.1,10,4.3,26.6,6.3,Challenged
+PRJ-0072,Agile,IT/Software,High,Medium,5,8.3,11.2,15.4,86.8,11,7.2,4,7.7,3,6.7,67.2,0.3,Challenged
+PRJ-0073,Agile,Education,Medium,Low,6,0.6,9.1,243.5,64.2,5,2.5,5,7.5,3,3.8,68.9,3.2,Challenged
+PRJ-0074,Hybrid,Government,Medium,High,3,7.9,7.1,229.8,93.2,7,3.4,3,7.0,3,7.3,72.7,5.5,Challenged
+PRJ-0075,Hybrid,IT/Software,High,High,5,,12.9,206.5,61.8,13,9.7,3,7.3,2,8.2,56.4,0.9,Success
+PRJ-0076,Hybrid,IT/Software,Very High,Medium,10,7.6,28.0,130.7,72.6,7,3.5,3,10.0,3,,37.0,11.6,Failed
+PRJ-0077,Hybrid,IT/Software,Very High,Medium,15,5.3,26.7,112.2,75.0,5,2.1,5,8.9,2,5.2,28.8,7.0,Failed
+PRJ-0078,Agile,Manufacturing,Low,Low,5,5.6,3.1,252.7,68.7,5,3.5,5,4.8,3,4.7,78.8,0.4,Success
+PRJ-0079,Agile,Manufacturing,Medium,High,10,5.0,14.1,616.2,56.5,3,9.5,6,5.5,7,8.1,53.4,12.2,Success
+PRJ-0080,Agile,Healthcare,Very High,Medium,3,8.5,9.0,34.7,40.7,5,2.4,4,6.1,2,6.1,74.2,2.6,Challenged
+PRJ-0081,Hybrid,IT/Software,High,High,10,2.4,10.9,264.6,79.2,9,4.1,3,6.1,3,5.3,27.3,3.0,Failed
+PRJ-0082,Waterfall,Finance,Very High,Medium,4,7.0,7.9,82.6,80.5,7,3.1,6,5.0,1,7.3,58.6,7.6,Failed
+PRJ-0083,Agile,Healthcare,Medium,High,8,8.3,10.7,79.1,94.4,10,5.5,1,7.6,2,5.0,69.1,5.2,Success
+PRJ-0084,Agile,Healthcare,High,High,6,7.3,10.9,19.4,90.3,6,5.1,3,6.4,3,5.6,74.2,2.9,Challenged
+PRJ-0085,Agile,Retail,High,Medium,14,11.3,7.0,67.7,60.1,10,5.0,1,6.9,1,3.8,48.3,1.5,Success
+PRJ-0086,Agile,IT/Software,High,High,4,4.2,5.8,33.2,69.9,11,9.7,2,3.4,3,7.7,41.4,3.6,Success
+PRJ-0087,Hybrid,Manufacturing,Medium,Medium,10,7.9,7.6,56.6,63.0,8,3.6,3,3.7,2,3.8,39.5,4.3,Success
+PRJ-0088,Waterfall,Finance,Low,Low,6,5.2,11.5,30.0,70.9,11,5.8,1,5.5,10,,79.0,5.0,Success
+PRJ-0089,Hybrid,Finance,High,Medium,6,8.6,14.3,57.5,72.0,7,,5,7.6,3,6.5,52.8,4.6,Challenged
+PRJ-0090,Waterfall,Education,Medium,High,6,5.5,16.6,60.0,88.4,10,4.0,2,7.4,2,5.7,39.5,4.8,Challenged
+PRJ-0091,Agile,Manufacturing,Medium,Medium,4,4.5,7.4,99.2,54.5,7,7.0,3,8.3,2,6.0,75.3,3.2,Success
+PRJ-0092,Hybrid,Retail,Very High,Low,7,8.8,11.8,17.9,34.7,8,5.2,1,5.2,1,9.4,66.0,4.1,Success
+PRJ-0093,Hybrid,IT/Software,Medium,Medium,7,4.3,17.8,21.2,86.2,9,6.7,3,7.7,1,3.3,64.9,1.7,Success
+PRJ-0094,Waterfall,IT/Software,High,Medium,8,2.0,20.1,129.3,79.3,5,5.8,2,9.3,5,3.5,27.2,0.9,Failed
+PRJ-0095,Hybrid,Education,Medium,Medium,7,4.2,9.6,40.6,60.0,7,1.9,2,8.2,7,7.9,84.7,4.7,Success
+PRJ-0096,Waterfall,Healthcare,High,Medium,11,7.0,8.7,263.6,63.7,13,8.6,4,4.2,2,4.2,78.3,0.2,Success
+PRJ-0097,Waterfall,IT/Software,Very High,High,11,9.0,11.2,112.8,35.7,4,10.0,2,8.5,3,4.5,78.0,0.3,Success
+PRJ-0098,Waterfall,IT/Software,Low,Low,4,5.8,5.0,165.1,83.5,9,5.6,5,7.1,3,5.1,55.4,1.4,Success
+PRJ-0099,Agile,IT/Software,Low,Medium,11,8.8,8.9,369.0,76.2,9,4.2,2,7.3,3,8.3,89.0,1.1,Success
+PRJ-0100,Agile,Government,Medium,Medium,4,2.1,15.6,66.0,30.0,7,9.0,3,10.0,2,7.6,59.5,2.3,Success
+PRJ-0101,Agile,IT/Software,Low,Low,9,4.4,14.7,50.7,70.6,9,9.8,2,6.9,10,5.7,79.1,2.3,Success
+PRJ-0102,Waterfall,Finance,High,High,10,4.8,8.5,215.2,55.3,8,5.7,2,7.6,5,6.8,57.1,0.6,Challenged
+PRJ-0103,Agile,IT/Software,Very High,High,3,5.2,11.4,149.8,88.9,6,5.6,2,6.7,10,6.8,44.2,1.4,Failed
+PRJ-0104,Waterfall,Finance,Medium,Medium,7,5.7,6.1,74.6,96.5,7,5.8,2,6.1,2,4.0,48.4,0.0,Failed
+PRJ-0105,Kanban,IT/Software,Medium,High,5,7.2,15.2,361.9,90.1,8,2.7,6,7.2,3,4.1,67.3,2.2,Challenged
+PRJ-0106,Agile,Healthcare,Medium,High,5,4.4,9.5,72.8,79.5,12,5.4,2,5.7,5,1.9,70.1,8.0,Challenged
+PRJ-0107,Waterfall,IT/Software,High,High,14,5.8,8.5,93.0,78.3,2,9.4,4,6.8,5,9.0,83.7,1.5,Success
+PRJ-0108,Hybrid,Government,Low,Low,5,5.4,8.0,91.9,76.4,8,5.7,2,6.0,1,4.7,68.7,5.2,Success
+PRJ-0109,Agile,IT/Software,High,High,4,3.2,9.6,35.4,70.2,6,3.9,0,2.8,10,6.0,72.8,0.5,Challenged
+PRJ-0110,Agile,Healthcare,High,Medium,7,5.2,7.6,97.3,50.3,5,7.0,6,5.6,7,7.1,53.9,0.1,Success
+PRJ-0111,Agile,Government,High,Medium,10,5.1,14.8,363.9,60.0,6,4.7,2,8.2,2,4.1,56.5,3.4,Challenged
+PRJ-0112,Agile,Manufacturing,Medium,Low,6,5.1,7.9,140.5,83.8,8,5.9,2,7.4,3,4.3,44.9,3.1,Success
+PRJ-0113,Kanban,Healthcare,High,Medium,13,5.6,25.9,92.9,37.0,12,3.5,1,6.1,2,4.2,68.6,1.1,Success
+PRJ-0114,Hybrid,Finance,Low,Low,9,5.7,24.0,76.6,71.3,7,3.9,3,6.7,7,1.0,69.3,1.7,Success
+PRJ-0115,Waterfall,Finance,Medium,Low,3,4.4,5.8,125.3,43.5,7,7.5,5,5.1,5,5.9,93.1,0.2,Success
+PRJ-0116,Hybrid,Manufacturing,Very High,Medium,5,8.7,10.4,190.5,97.0,5,6.2,3,5.2,2,10.0,85.3,8.0,Failed
+PRJ-0117,Hybrid,Retail,High,High,5,2.6,6.8,165.5,72.5,7,4.4,1,6.5,1,4.9,59.7,1.8,Failed
+PRJ-0118,Agile,Manufacturing,Low,High,9,3.7,8.2,64.6,92.1,6,6.2,0,6.1,2,5.0,71.5,1.2,Success
+PRJ-0119,Hybrid,Healthcare,Medium,Medium,3,12.4,33.2,124.6,85.7,12,4.8,1,5.1,1,5.3,60.3,8.2,Success
+PRJ-0120,Waterfall,Education,Medium,High,26,2.9,8.3,145.5,74.4,11,4.4,3,6.4,2,6.6,51.7,0.2,Challenged
+PRJ-0121,Hybrid,Healthcare,Medium,High,9,2.1,12.4,32.9,66.5,3,8.3,3,4.5,3,7.8,41.7,1.7,Success
+PRJ-0122,Hybrid,IT/Software,Medium,High,7,7.3,13.8,106.5,62.3,12,7.6,3,9.3,5,4.3,53.2,1.5,Success
+PRJ-0123,Agile,Healthcare,Low,Low,13,0.5,5.5,10.4,67.3,2,6.0,1,8.1,3,6.9,49.1,1.5,Success
+PRJ-0124,Agile,Retail,Medium,Medium,23,4.9,6.0,145.8,84.3,10,6.3,4,2.6,3,5.8,28.7,0.1,Success
+PRJ-0125,Agile,IT/Software,High,High,11,10.9,4.8,174.2,74.3,8,6.0,1,8.0,2,6.6,58.5,13.6,Success
+PRJ-0126,Waterfall,Manufacturing,High,Medium,11,1.6,5.9,190.1,95.9,5,7.0,2,5.8,2,6.9,58.7,10.0,Failed
+PRJ-0127,Hybrid,IT/Software,High,Medium,7,0.5,1.8,60.6,80.5,10,4.4,7,5.5,5,4.1,97.3,2.7,Failed
+PRJ-0128,Hybrid,Healthcare,Low,Medium,6,1.8,13.8,122.6,34.3,7,7.7,0,7.9,3,4.9,59.5,2.9,Success
+PRJ-0129,Agile,IT/Software,Very High,Medium,5,7.7,34.2,373.9,34.6,4,6.7,1,6.2,2,6.9,49.2,3.7,Success
+PRJ-0130,Waterfall,Healthcare,High,Medium,4,8.3,10.9,370.1,66.3,13,5.5,1,5.8,2,5.7,78.8,3.3,Challenged
+PRJ-0131,Waterfall,Education,High,Low,5,4.2,4.3,87.4,51.4,12,5.0,3,4.1,3,7.6,57.4,7.6,Success
+PRJ-0132,Agile,Finance,High,Medium,3,7.2,6.8,103.5,65.1,8,,3,8.1,5,5.6,68.4,3.4,Success
+PRJ-0133,Agile,Manufacturing,Very High,High,7,9.0,7.6,273.4,74.0,12,5.7,2,8.4,3,8.0,29.5,1.0,Challenged
+PRJ-0134,Agile,Education,High,High,3,10.0,5.4,20.1,71.2,4,4.6,4,6.8,2,2.1,77.7,0.6,Challenged
+PRJ-0135,Kanban,Retail,Medium,Low,8,4.9,16.7,65.2,83.4,7,5.2,3,4.4,5,,64.6,12.5,Challenged
+PRJ-0136,Agile,IT/Software,High,High,7,0.5,16.2,342.3,69.2,6,7.5,1,7.0,1,3.4,63.9,0.2,Challenged
+PRJ-0137,Waterfall,Finance,High,Medium,7,3.4,5.0,238.7,69.4,12,2.8,2,7.7,3,8.2,55.9,11.4,Challenged
+PRJ-0138,Hybrid,IT/Software,High,Medium,5,4.4,15.4,130.2,72.9,8,5.3,3,6.5,2,,55.4,5.9,Challenged
+PRJ-0139,Agile,Retail,High,High,34,4.9,24.9,20.0,79.8,8,8.1,3,8.1,7,5.3,55.1,2.6,Challenged
+PRJ-0140,Kanban,Retail,Low,High,14,5.0,31.2,85.6,56.6,9,5.7,4,6.8,5,4.3,23.4,1.0,Success
+PRJ-0141,Kanban,Healthcare,Medium,High,3,8.3,48.0,49.9,69.7,9,6.5,5,7.0,3,7.3,70.8,1.9,Success
+PRJ-0142,Agile,Government,Very High,Medium,8,8.7,5.8,125.3,53.8,3,8.2,3,9.2,5,7.1,25.0,3.8,Success
+PRJ-0143,Waterfall,Healthcare,High,High,5,5.1,48.0,40.1,84.0,5,7.8,4,5.6,3,5.4,58.0,5.3,Challenged
+PRJ-0144,Agile,Manufacturing,High,Low,4,8.2,8.1,32.3,82.8,6,5.1,2,3.7,2,7.3,52.8,5.9,Challenged
+PRJ-0145,Agile,IT/Software,Medium,High,3,6.4,7.0,11.4,84.3,8,5.7,5,6.2,5,6.4,70.2,3.0,Success
+PRJ-0146,Agile,Education,Medium,High,9,5.7,12.1,305.5,62.9,15,7.8,1,5.5,3,6.2,43.3,2.3,Success
+PRJ-0147,Waterfall,IT/Software,Very High,Medium,5,7.8,7.0,60.4,52.7,4,7.9,4,3.9,3,7.6,46.3,7.3,Challenged
+PRJ-0148,Waterfall,Government,High,Medium,11,5.7,12.7,105.3,55.0,12,5.8,2,7.6,1,9.6,55.1,13.0,Challenged
+PRJ-0149,Agile,Education,High,High,12,10.6,4.5,89.8,80.3,6,5.9,4,6.5,2,6.6,59.3,12.3,Failed
+PRJ-0150,Agile,Education,Medium,Low,14,1.9,8.6,31.0,70.4,10,,2,3.2,3,6.6,55.8,4.0,Challenged
+PRJ-0151,Kanban,IT/Software,High,Low,4,4.2,21.6,25.6,54.4,11,8.7,4,9.3,3,7.8,77.7,0.4,Challenged
+PRJ-0152,Agile,Finance,Medium,High,9,5.2,9.6,32.9,43.0,3,8.1,2,5.2,2,4.1,85.2,0.4,Success
+PRJ-0153,Agile,IT/Software,High,Medium,10,6.6,10.9,43.7,80.5,10,7.4,2,5.4,2,5.6,45.7,2.6,Challenged
+PRJ-0154,Waterfall,Finance,Medium,High,5,8.7,13.3,129.9,79.4,10,3.8,5,8.2,3,5.2,54.6,6.6,Success
+PRJ-0155,Kanban,IT/Software,Medium,Medium,5,5.4,20.1,40.6,73.5,6,5.5,1,7.3,1,6.6,66.5,3.4,Success
+PRJ-0156,Agile,Retail,High,Low,16,1.9,3.7,516.2,97.4,2,5.6,3,8.5,3,6.4,44.9,4.9,Failed
+PRJ-0157,Hybrid,Healthcare,Very High,High,8,7.6,14.2,251.4,65.5,7,8.8,5,2.6,3,9.5,77.4,9.3,Challenged
+PRJ-0158,Hybrid,Finance,Low,Medium,10,7.4,8.5,202.0,65.7,4,5.5,2,6.0,2,9.0,50.7,0.2,Success
+PRJ-0159,Agile,Finance,High,Low,4,0.6,11.0,79.9,87.4,14,8.5,4,,5,3.0,74.0,12.9,Failed
+PRJ-0160,Hybrid,Finance,Medium,High,4,5.5,18.8,409.2,72.3,15,4.9,2,8.8,1,6.7,72.9,2.0,Success
+PRJ-0161,Agile,Manufacturing,Medium,Medium,5,1.5,4.9,72.4,63.5,7,5.0,2,5.0,7,7.4,63.2,0.2,Success
+PRJ-0162,Waterfall,Healthcare,Low,Medium,6,3.8,5.4,87.2,64.7,11,7.0,1,5.9,5,6.2,55.7,9.0,Success
+PRJ-0163,Waterfall,Retail,Medium,Medium,4,3.2,3.1,106.7,49.2,7,9.1,6,6.8,3,5.0,96.5,13.6,Success
+PRJ-0164,Waterfall,Healthcare,High,High,7,7.5,7.2,181.6,71.7,11,5.6,2,7.9,7,8.8,61.2,7.3,Success
+PRJ-0165,Agile,Retail,Low,High,3,5.8,22.2,170.2,73.0,9,1.0,3,4.5,5,6.7,83.1,8.2,Success
+PRJ-0166,Hybrid,Government,Medium,High,4,2.3,9.3,56.0,79.0,11,2.9,4,8.0,7,3.9,47.4,10.3,Challenged
+PRJ-0167,Agile,IT/Software,Very High,Low,10,7.7,4.5,52.8,74.4,8,6.6,3,5.4,3,8.0,74.7,3.7,Failed
+PRJ-0168,Agile,Retail,Low,High,9,1.9,7.5,170.7,92.8,8,3.1,3,7.2,3,6.9,31.2,5.7,Challenged
+PRJ-0169,Agile,IT/Software,High,Medium,6,6.3,4.1,184.1,59.1,12,4.3,3,6.2,3,4.7,37.0,1.7,Challenged
+PRJ-0170,Waterfall,Government,Medium,Medium,4,3.5,5.1,60.7,67.6,3,6.0,4,7.0,1,,42.4,1.4,Challenged
+PRJ-0171,Hybrid,Finance,High,Medium,4,4.6,12.6,18.4,76.5,11,1.1,4,6.9,7,4.4,45.8,4.7,Failed
+PRJ-0172,Agile,Government,Medium,High,6,6.8,4.9,73.2,78.0,13,5.2,3,8.8,5,8.4,59.8,6.6,Success
+PRJ-0173,Waterfall,Government,Medium,High,10,6.8,19.4,167.9,94.6,4,3.7,6,6.1,3,7.2,84.4,2.5,Failed
+PRJ-0174,Agile,Government,Medium,Low,11,8.8,9.6,547.5,67.9,7,3.0,3,6.0,7,7.9,58.3,2.6,Success
+PRJ-0175,Waterfall,Education,Low,Medium,5,5.3,10.5,27.2,83.0,12,4.4,2,8.4,10,6.4,63.1,15.4,Success
+PRJ-0176,Agile,Finance,Medium,High,4,6.3,8.4,58.8,60.4,8,3.9,2,9.0,2,4.6,68.0,3.7,Success
+PRJ-0177,Hybrid,IT/Software,High,Low,8,4.4,15.9,61.0,81.7,7,6.9,2,5.8,5,4.4,58.9,21.4,Challenged
+PRJ-0178,Agile,Finance,Very High,High,4,6.0,16.0,349.3,77.8,14,8.4,5,7.7,3,8.1,44.0,9.9,Challenged
+PRJ-0179,Kanban,IT/Software,High,Medium,5,,12.2,86.9,92.6,8,5.3,5,5.0,3,6.9,77.7,5.1,Failed
+PRJ-0180,Agile,Manufacturing,High,Medium,14,5.3,14.0,36.3,79.9,6,4.8,1,7.8,10,5.5,33.7,0.0,Failed
+PRJ-0181,Agile,Finance,Low,Medium,11,1.0,8.8,157.4,71.4,8,5.2,1,8.2,7,6.0,52.9,1.8,Success
+PRJ-0182,Agile,Retail,Medium,Low,7,6.3,13.8,60.1,75.0,9,3.8,1,6.0,5,8.0,58.8,2.7,Success
+PRJ-0183,Kanban,Manufacturing,Medium,High,3,6.4,8.1,26.5,76.5,6,3.4,5,8.5,3,7.1,48.6,5.3,Challenged
+PRJ-0184,Hybrid,Government,Medium,Medium,8,3.8,10.0,36.9,62.7,5,2.7,3,6.0,5,5.8,74.5,2.5,Success
+PRJ-0185,Agile,IT/Software,High,High,12,,8.5,509.8,62.6,10,3.3,4,6.5,3,5.9,32.5,8.8,Challenged
+PRJ-0186,Hybrid,Government,High,Medium,6,9.2,7.6,132.2,77.0,10,9.3,1,7.2,2,4.8,57.8,5.4,Success
+PRJ-0187,Hybrid,Retail,Medium,Low,14,6.7,6.6,100.3,76.5,6,4.6,3,4.8,3,6.0,26.5,2.1,Success
+PRJ-0188,Waterfall,Healthcare,Medium,Low,14,4.9,13.2,70.1,84.5,13,1.0,4,4.1,2,5.4,72.8,7.7,Failed
+PRJ-0189,Waterfall,Manufacturing,High,Medium,16,2.7,21.9,120.6,41.5,5,4.8,0,7.0,3,5.9,44.0,1.8,Success
+PRJ-0190,Agile,Education,High,High,8,3.4,20.1,119.1,66.6,7,2.8,4,5.2,5,4.9,77.5,0.3,Failed
+PRJ-0191,Agile,IT/Software,Medium,Medium,9,8.8,4.7,120.6,72.3,6,6.1,3,4.3,1,3.3,51.7,0.9,Success
+PRJ-0192,Hybrid,Healthcare,Very High,Medium,14,5.8,21.6,101.0,82.9,19,5.9,4,7.9,5,7.9,73.9,0.0,Failed
+PRJ-0193,Kanban,Finance,Very High,Medium,9,4.1,8.2,214.6,79.6,5,6.1,3,9.2,1,7.1,46.1,8.9,Failed
+PRJ-0194,Waterfall,IT/Software,Medium,Medium,5,6.8,14.3,92.1,65.6,11,5.9,1,8.0,3,5.5,68.2,4.9,Success
+PRJ-0195,Agile,Finance,Medium,Medium,5,3.5,5.8,33.9,77.8,11,5.3,2,4.4,3,5.4,36.9,4.2,Challenged
+PRJ-0196,Agile,IT/Software,High,High,8,9.3,10.9,48.8,76.5,8,3.1,3,6.8,5,3.2,68.4,5.4,Challenged
+PRJ-0197,Hybrid,IT/Software,Very High,Medium,3,,12.0,12.4,61.1,13,5.9,1,5.9,5,8.1,65.8,5.3,Challenged
+PRJ-0198,Hybrid,IT/Software,Very High,Medium,6,4.3,4.1,683.2,56.6,4,8.0,2,5.0,3,8.5,88.8,4.2,Challenged
+PRJ-0199,Hybrid,Retail,Low,Low,12,3.9,14.4,213.3,81.7,9,9.6,4,6.7,1,5.8,51.3,9.2,Success
+PRJ-0200,Hybrid,Healthcare,Medium,High,3,0.5,22.4,39.2,82.5,12,5.5,5,6.4,5,6.7,57.2,2.9,Failed
+PRJ-0201,Waterfall,Retail,High,Low,15,1.8,9.0,67.9,72.6,11,5.7,3,6.1,3,4.0,30.8,8.2,Failed
+PRJ-0202,Agile,Finance,High,Low,12,2.2,22.6,47.6,90.3,6,7.0,1,8.3,2,6.2,55.6,7.7,Challenged
+PRJ-0203,Agile,Finance,Medium,Medium,5,5.8,8.9,421.0,68.7,3,9.0,5,8.8,2,4.6,86.1,1.1,Success
+PRJ-0204,Hybrid,Healthcare,Very High,Medium,9,4.7,16.6,21.8,84.2,6,5.0,4,5.9,2,4.6,20.6,3.0,Failed
+PRJ-0205,Waterfall,Finance,High,Medium,7,2.1,2.6,100.9,46.7,5,7.4,5,6.2,2,5.4,44.8,9.0,Challenged
+PRJ-0206,Agile,IT/Software,High,Medium,13,4.8,42.6,80.8,80.9,8,4.4,3,6.1,3,5.2,60.6,8.9,Failed
+PRJ-0207,Agile,Manufacturing,Very High,High,12,6.8,24.5,205.8,68.7,7,6.7,4,7.4,3,5.7,31.2,0.1,Challenged
+PRJ-0208,Hybrid,IT/Software,High,Low,3,6.8,8.4,81.1,68.1,4,7.9,3,7.1,3,8.1,38.5,1.3,Success
+PRJ-0209,Agile,Manufacturing,Medium,High,9,0.8,3.1,15.5,47.8,5,3.4,2,5.2,3,1.8,69.8,2.8,Success
+PRJ-0210,Agile,Manufacturing,High,Medium,6,,11.9,70.0,62.0,11,4.9,1,6.3,7,4.9,48.6,0.2,Challenged
+PRJ-0211,Waterfall,IT/Software,Medium,Medium,7,2.0,4.2,34.1,56.6,16,7.9,2,3.8,3,7.3,79.2,1.5,Success
+PRJ-0212,Hybrid,IT/Software,High,Medium,5,7.8,13.0,97.5,79.7,11,7.2,2,3.7,3,6.4,59.3,1.5,Success
+PRJ-0213,Hybrid,Education,Medium,Medium,17,7.5,12.8,377.7,72.4,7,8.1,2,4.4,1,4.4,84.5,1.2,Success
+PRJ-0214,Agile,Healthcare,High,High,12,3.3,5.7,15.8,84.5,17,7.7,5,6.0,3,10.0,61.3,2.5,Failed
+PRJ-0215,Hybrid,IT/Software,Medium,Medium,5,3.6,19.5,40.4,69.1,9,5.3,4,7.6,3,10.0,87.0,8.4,Success
+PRJ-0216,Agile,Retail,Low,Medium,3,4.3,16.2,51.8,88.5,10,10.0,3,5.1,3,6.0,82.6,1.4,Success
+PRJ-0217,Agile,IT/Software,Medium,Medium,6,0.5,17.9,61.5,58.1,10,6.3,3,6.3,7,4.0,53.7,4.4,Success
+PRJ-0218,Hybrid,Manufacturing,Low,High,9,6.3,10.0,188.7,99.7,7,1.0,2,6.9,5,5.5,64.9,4.1,Challenged
+PRJ-0219,Waterfall,Retail,High,Medium,8,4.8,4.3,75.7,59.2,14,5.4,2,9.3,7,3.7,61.5,8.5,Challenged
+PRJ-0220,Hybrid,IT/Software,High,High,13,7.9,17.9,136.4,89.5,10,5.1,3,,1,,75.0,2.5,Challenged
+PRJ-0221,Hybrid,IT/Software,High,Medium,10,2.8,8.5,48.1,90.7,7,7.6,0,6.7,2,7.2,30.1,1.3,Challenged
+PRJ-0222,Waterfall,IT/Software,Medium,Low,11,4.0,4.3,113.3,82.3,10,5.1,2,5.4,2,8.0,43.1,11.1,Challenged
+PRJ-0223,Agile,Finance,Low,Low,8,1.7,22.4,195.9,49.0,8,8.2,3,9.8,5,6.8,48.5,8.9,Success
+PRJ-0224,Agile,IT/Software,Low,Medium,3,3.0,35.2,43.3,56.2,17,7.1,4,7.9,3,6.5,57.1,4.9,Success
+PRJ-0225,Agile,Manufacturing,Medium,Low,6,2.5,9.7,196.6,92.3,8,4.0,4,4.5,5,4.0,40.8,0.5,Failed
+PRJ-0226,Agile,IT/Software,Very High,Low,12,8.0,36.4,94.9,68.1,6,5.7,1,9.2,3,3.6,75.8,0.1,Challenged
+PRJ-0227,Kanban,Healthcare,Medium,High,7,3.8,10.5,256.1,70.1,10,4.4,1,7.8,2,2.0,74.4,1.0,Success
+PRJ-0228,Agile,Retail,Medium,High,9,5.8,7.9,73.6,89.1,4,6.4,3,6.9,2,6.2,48.4,1.1,Success
+PRJ-0229,Hybrid,Government,Low,High,6,4.5,6.8,131.8,35.1,9,4.4,2,7.7,2,7.7,40.8,0.7,Success
+PRJ-0230,Waterfall,Manufacturing,Medium,Low,4,2.3,26.6,86.4,78.8,9,6.1,3,8.5,2,8.3,16.4,1.5,Challenged
+PRJ-0231,Hybrid,Finance,High,Low,6,5.1,6.2,81.8,86.5,11,5.5,7,5.1,2,7.7,55.4,2.1,Failed
+PRJ-0232,Waterfall,Manufacturing,High,Low,8,7.0,15.5,116.6,69.3,10,5.7,3,5.8,1,5.3,70.5,7.0,Challenged
+PRJ-0233,Waterfall,Healthcare,Medium,High,5,2.5,7.1,154.0,60.5,11,10.0,0,6.4,5,9.7,41.1,6.2,Success
+PRJ-0234,Waterfall,Finance,Low,High,6,7.5,7.6,25.8,65.3,10,5.3,2,4.3,3,4.1,29.6,0.6,Success
+PRJ-0235,Agile,IT/Software,Medium,Medium,4,3.4,18.5,377.5,63.1,5,2.1,6,7.8,1,4.0,25.0,18.9,Challenged
+PRJ-0236,Hybrid,Government,Medium,Low,12,4.3,7.9,14.0,85.1,9,8.0,4,6.0,3,7.5,27.8,7.0,Challenged
+PRJ-0237,Agile,Finance,Medium,Medium,6,6.8,7.8,45.4,74.8,5,8.0,1,5.8,7,8.8,34.7,0.9,Success
+PRJ-0238,Agile,IT/Software,Very High,Medium,15,3.8,19.7,81.9,30.0,4,2.0,1,5.3,3,9.6,41.6,0.7,Challenged
+PRJ-0239,Waterfall,Finance,High,Medium,15,5.6,26.0,136.0,69.8,10,4.6,1,6.4,10,8.0,55.2,0.5,Challenged
+PRJ-0240,Agile,Finance,High,Medium,7,4.7,14.7,435.4,59.6,15,6.9,2,6.8,3,7.5,73.8,6.6,Success
+PRJ-0241,Kanban,Government,Medium,High,4,5.8,6.7,14.0,85.1,2,7.0,5,8.3,10,7.6,43.8,1.3,Challenged
+PRJ-0242,Kanban,Education,Medium,Low,3,0.5,7.3,54.2,73.4,13,6.0,2,8.3,2,5.4,52.6,0.4,Challenged
+PRJ-0243,Kanban,Education,High,Low,3,0.9,10.5,10.7,72.6,10,6.0,2,4.5,2,4.4,63.3,2.7,Failed
+PRJ-0244,Agile,IT/Software,High,High,3,7.0,12.1,92.9,70.2,6,4.1,4,7.3,5,6.5,67.9,6.2,Challenged
+PRJ-0245,Agile,Finance,High,Low,14,8.1,5.5,118.1,84.2,7,1.2,3,8.7,10,2.6,61.8,1.8,Failed
+PRJ-0246,Kanban,Healthcare,Medium,Low,7,3.2,15.4,441.8,56.2,7,10.0,1,6.1,5,5.4,70.7,3.3,Success
+PRJ-0247,Waterfall,IT/Software,High,Low,8,4.9,10.5,101.6,76.8,8,4.1,2,6.2,3,4.9,72.5,1.1,Failed
+PRJ-0248,Kanban,IT/Software,Medium,Low,3,6.2,3.6,255.7,87.2,11,6.4,5,5.8,1,7.2,40.9,2.8,Success
+PRJ-0249,Kanban,Education,Very High,Medium,4,7.2,5.7,161.4,78.8,10,5.7,5,7.5,3,6.4,72.8,2.2,Failed
+PRJ-0250,Hybrid,IT/Software,High,High,11,0.5,7.4,58.3,62.1,6,7.8,5,7.0,1,9.0,63.5,2.8,Challenged
+PRJ-0251,Agile,Healthcare,High,Medium,8,3.3,9.5,22.0,70.7,7,6.2,2,8.3,2,7.6,70.7,3.1,Challenged
+PRJ-0252,Agile,IT/Software,Low,Medium,6,4.7,31.0,118.5,69.9,8,6.3,2,6.3,2,4.7,68.8,0.5,Success
+PRJ-0253,Hybrid,IT/Software,High,Medium,9,7.3,11.5,20.2,77.8,15,1.0,5,8.8,3,7.3,40.1,0.5,Challenged
+PRJ-0254,Agile,IT/Software,Low,Medium,16,11.7,6.0,328.7,98.4,10,4.3,4,7.6,5,2.5,62.3,1.5,Success
+PRJ-0255,Agile,Retail,Medium,High,6,4.9,11.4,76.5,57.7,10,7.5,5,8.6,2,7.5,66.0,0.6,Success
+PRJ-0256,Waterfall,Government,Low,High,7,2.0,8.1,297.4,45.2,12,7.3,3,5.4,2,4.5,61.5,1.5,Success
+PRJ-0257,Kanban,Retail,High,Low,8,6.5,12.1,55.7,65.6,8,4.1,2,9.3,2,4.8,46.0,0.1,Challenged
+PRJ-0258,Hybrid,Healthcare,Medium,High,24,8.8,14.1,117.8,67.6,10,2.8,1,,2,8.7,32.0,2.2,Success
+PRJ-0259,Waterfall,IT/Software,Medium,Medium,3,5.8,20.6,111.0,80.0,11,6.3,2,5.6,3,6.8,48.3,1.2,Success
+PRJ-0260,Agile,Healthcare,Very High,High,10,3.2,9.8,86.1,86.5,5,1.0,5,5.8,2,5.6,32.7,11.1,Failed
+PRJ-0261,Waterfall,Healthcare,Medium,Medium,6,7.9,26.7,58.4,86.6,7,3.7,2,5.6,7,8.0,73.7,9.8,Challenged
+PRJ-0262,Kanban,Government,High,High,9,7.2,17.2,133.3,33.7,13,9.5,1,9.9,3,8.9,63.5,1.8,Success
+PRJ-0263,Agile,IT/Software,Medium,High,5,2.9,6.5,35.7,57.6,4,8.9,4,7.4,2,4.0,56.0,3.2,Success
+PRJ-0264,Waterfall,Healthcare,Low,Low,7,6.5,37.6,26.9,45.3,4,7.0,6,7.4,3,4.6,64.4,15.6,Success
+PRJ-0265,Hybrid,IT/Software,High,Medium,10,8.0,12.1,311.9,89.7,7,6.6,6,3.1,2,7.6,58.7,3.7,Failed
+PRJ-0266,Hybrid,Finance,Low,High,35,8.5,6.0,186.3,55.1,7,2.1,4,8.8,2,6.6,80.6,9.4,Success
+PRJ-0267,Hybrid,Education,Medium,High,11,5.3,26.9,96.1,87.5,9,4.5,4,4.6,2,2.3,49.9,8.8,Failed
+PRJ-0268,Hybrid,Healthcare,High,Low,4,4.6,34.7,475.9,91.1,9,5.4,3,6.4,2,9.6,59.8,14.2,Failed
+PRJ-0269,Agile,Finance,High,High,5,8.6,9.8,68.9,51.4,5,4.6,2,5.2,5,5.0,64.9,1.8,Success
+PRJ-0270,Agile,Finance,High,Medium,5,2.5,7.4,337.9,65.2,11,5.3,1,6.9,5,4.0,69.2,0.2,Challenged
+PRJ-0271,Hybrid,Healthcare,Medium,Low,3,6.6,9.0,107.3,70.6,11,8.6,2,9.3,3,6.0,89.3,0.5,Success
+PRJ-0272,Hybrid,Education,Low,Medium,6,2.1,15.3,32.3,88.5,6,4.9,2,4.8,5,7.8,88.8,4.2,Success
+PRJ-0273,Hybrid,Government,High,Low,10,8.2,21.5,571.4,49.3,8,5.3,2,5.2,3,8.3,66.3,3.8,Success
+PRJ-0274,Kanban,Retail,High,High,3,4.9,14.0,242.4,88.2,11,7.5,5,6.8,2,6.1,60.0,1.8,Challenged
+PRJ-0275,Waterfall,Education,High,Medium,12,8.7,10.6,79.8,64.9,7,3.2,2,9.3,3,10.0,79.9,1.4,Success
+PRJ-0276,Waterfall,Finance,High,High,9,6.7,24.5,186.3,77.1,7,4.3,4,5.7,3,10.0,54.4,6.2,Failed
+PRJ-0277,Hybrid,Manufacturing,High,Low,5,2.4,8.3,60.1,95.1,8,4.5,5,5.2,1,6.9,23.6,2.1,Failed
+PRJ-0278,Waterfall,Finance,Medium,Medium,6,9.1,18.5,206.3,76.4,11,6.1,1,6.8,5,5.9,65.4,4.6,Success
+PRJ-0279,Hybrid,IT/Software,Medium,Low,16,9.4,8.4,10.0,59.0,3,5.3,2,6.5,5,5.3,47.4,6.2,Success
+PRJ-0280,Hybrid,Government,High,Low,10,7.7,12.9,32.5,74.6,8,5.4,5,4.7,7,5.7,68.2,2.8,Success
+PRJ-0281,Hybrid,IT/Software,Medium,Low,7,3.6,9.3,239.7,72.4,13,4.7,1,5.8,2,9.0,89.1,1.1,Success
+PRJ-0282,Agile,Retail,Medium,Low,6,4.7,9.6,70.1,69.7,10,3.9,6,3.0,1,6.7,44.2,9.9,Success
+PRJ-0283,Agile,Healthcare,Very High,Medium,7,5.9,8.0,110.8,84.4,15,7.2,1,6.4,1,7.7,48.2,0.5,Failed
+PRJ-0284,Agile,Manufacturing,Very High,Medium,5,3.7,22.4,23.4,80.9,6,5.3,2,4.3,7,7.4,62.5,8.8,Failed
+PRJ-0285,Waterfall,Manufacturing,Medium,Medium,3,9.7,6.4,571.3,79.3,4,7.2,8,10.0,5,7.2,73.7,9.1,Success
+PRJ-0286,Agile,Government,Low,Medium,20,5.9,6.4,296.1,51.6,6,3.8,6,7.5,5,,63.0,4.2,Success
+PRJ-0287,Waterfall,Manufacturing,Medium,High,7,0.5,35.6,73.6,93.2,10,4.7,1,7.0,3,,84.5,5.0,Challenged
+PRJ-0288,Waterfall,Manufacturing,High,High,9,6.3,17.9,60.1,74.3,8,5.6,1,7.4,3,7.0,76.1,2.2,Success
+PRJ-0289,Agile,IT/Software,Very High,Medium,7,4.6,2.4,252.0,85.5,4,5.7,5,5.6,2,9.7,54.2,9.2,Failed
+PRJ-0290,Waterfall,Healthcare,Medium,Medium,5,5.3,7.1,653.6,52.4,5,7.5,4,6.2,5,3.4,54.0,1.5,Success
+PRJ-0291,Agile,IT/Software,Low,Low,6,4.6,3.4,233.6,94.6,5,5.1,4,7.4,5,6.6,66.8,4.1,Success
+PRJ-0292,Agile,Education,Very High,High,3,7.5,5.6,789.8,68.5,13,7.5,1,4.7,3,4.9,40.8,0.0,Failed
+PRJ-0293,Hybrid,Healthcare,Medium,Low,23,8.3,1.5,35.8,90.2,8,6.7,1,7.7,2,7.8,42.2,14.1,Success
+PRJ-0294,Agile,Manufacturing,High,Medium,3,6.2,9.2,39.7,75.9,4,5.8,4,10.0,5,2.7,87.9,14.8,Challenged
+PRJ-0295,Agile,IT/Software,Very High,Medium,4,4.7,5.0,27.4,53.1,6,4.1,4,3.8,1,6.5,65.6,6.2,Failed
+PRJ-0296,Waterfall,IT/Software,Low,Medium,5,5.4,10.3,140.0,85.8,6,7.5,0,7.5,7,7.0,64.3,2.8,Success
+PRJ-0297,Hybrid,Education,High,Low,14,5.5,3.8,107.3,46.9,10,4.1,2,5.0,3,8.4,74.3,1.0,Success
+PRJ-0298,Agile,IT/Software,Low,High,7,3.5,10.5,77.3,75.1,10,6.0,0,7.7,3,5.2,42.7,3.4,Success
+PRJ-0299,Waterfall,IT/Software,Medium,Low,3,6.9,7.8,202.2,89.4,7,5.9,3,7.1,5,10.0,37.1,7.8,Challenged
+PRJ-0300,Agile,IT/Software,High,Medium,13,6.7,24.6,308.7,47.1,6,5.6,2,9.9,3,4.8,78.3,4.6,Success
+PRJ-0301,Agile,Retail,Medium,Low,10,9.4,23.3,19.6,63.0,9,5.2,2,9.6,2,3.7,53.7,3.7,Success
+PRJ-0302,Waterfall,Education,Very High,Low,9,8.6,16.0,49.6,94.4,10,4.4,2,3.9,7,7.2,61.5,9.5,Failed
+PRJ-0303,Waterfall,Finance,High,High,10,3.8,8.2,204.4,68.2,11,2.8,5,7.9,10,5.7,75.2,1.9,Failed
+PRJ-0304,Waterfall,IT/Software,Medium,Low,24,,32.8,56.4,84.7,8,8.8,6,7.8,3,9.7,65.2,9.8,Success
+PRJ-0305,Hybrid,Finance,Medium,High,22,3.1,3.9,40.5,85.9,2,5.0,2,8.6,3,2.8,52.4,2.9,Challenged
+PRJ-0306,Kanban,Education,Medium,Medium,5,7.2,4.3,249.3,93.8,8,5.7,5,7.4,3,6.1,61.1,0.0,Challenged
+PRJ-0307,Waterfall,Manufacturing,Medium,Low,16,4.2,9.5,24.8,75.5,2,5.7,5,7.6,3,7.6,73.4,6.6,Challenged
+PRJ-0308,Agile,IT/Software,Low,High,8,2.9,38.6,66.6,77.4,5,8.2,6,4.6,7,4.7,64.1,10.5,Success
+PRJ-0309,Hybrid,IT/Software,Medium,Low,9,6.2,8.8,125.0,55.3,10,9.9,3,7.3,2,3.2,52.5,3.3,Success
+PRJ-0310,Agile,IT/Software,Medium,High,3,0.5,8.9,50.7,89.4,10,6.3,1,6.1,2,8.9,56.0,3.0,Success
+PRJ-0311,Waterfall,Manufacturing,High,Low,6,1.1,4.2,197.0,87.9,9,5.7,3,7.7,7,4.3,54.3,8.2,Failed
+PRJ-0312,Agile,Education,High,High,4,5.1,17.6,51.0,70.1,13,3.8,0,6.3,2,8.1,54.7,10.8,Challenged
+PRJ-0313,Agile,IT/Software,High,Low,11,5.7,17.7,368.2,86.7,7,3.1,4,7.3,5,4.2,56.8,18.3,Failed
+PRJ-0314,Kanban,IT/Software,Low,Medium,12,4.6,16.0,79.4,91.4,7,2.5,3,7.6,2,5.4,94.7,2.1,Challenged
+PRJ-0315,Hybrid,IT/Software,Medium,High,3,1.6,6.8,176.1,76.6,12,4.4,5,7.6,10,7.5,58.4,4.5,Failed
+PRJ-0316,Hybrid,Retail,High,High,7,3.5,6.5,189.8,79.2,2,1.8,1,,5,6.7,54.8,8.7,Failed
+PRJ-0317,Waterfall,IT/Software,Medium,High,12,6.5,4.6,48.1,69.2,9,8.2,1,10.0,7,4.1,32.6,3.8,Success
+PRJ-0318,Agile,Education,Low,High,6,7.0,10.5,11.5,77.9,6,6.8,3,7.0,10,7.1,75.5,3.1,Success
+PRJ-0319,Agile,Manufacturing,High,High,10,5.5,5.2,129.1,40.0,10,5.5,2,7.6,1,1.7,53.2,4.2,Success
+PRJ-0320,Agile,Finance,High,Low,8,8.4,4.9,96.8,73.9,14,8.2,2,6.6,3,3.6,59.3,2.2,Challenged
+PRJ-0321,Waterfall,IT/Software,High,Medium,8,6.5,7.7,156.9,35.4,12,3.9,1,4.5,3,9.5,33.1,1.1,Success
+PRJ-0322,Hybrid,IT/Software,Low,Medium,6,3.6,7.4,71.8,64.8,5,4.4,4,7.9,5,5.7,44.7,0.3,Success
+PRJ-0323,Hybrid,Manufacturing,High,Medium,4,4.8,7.2,58.5,95.9,9,2.1,2,7.0,2,7.4,74.5,4.7,Failed
+PRJ-0324,Agile,Education,High,Medium,4,2.0,13.2,670.8,67.6,5,7.5,5,,7,7.4,40.6,2.4,Success
+PRJ-0325,Kanban,Manufacturing,High,Medium,10,5.2,10.5,20.6,82.9,7,4.4,5,5.3,2,5.3,63.4,10.7,Failed
+PRJ-0326,Hybrid,Healthcare,High,Low,7,8.3,8.4,187.5,68.5,14,6.0,2,5.9,7,6.2,48.1,1.3,Challenged
+PRJ-0327,Waterfall,IT/Software,High,Medium,6,7.2,11.1,50.7,84.5,10,8.0,3,7.0,3,,66.0,1.9,Challenged
+PRJ-0328,Waterfall,Retail,High,Low,5,9.0,5.5,64.3,83.3,12,8.7,4,6.6,3,6.3,27.7,17.6,Challenged
+PRJ-0329,Waterfall,Education,Low,Medium,6,4.7,10.6,65.6,85.4,8,5.9,4,6.0,3,5.0,57.7,4.1,Success
+PRJ-0330,Agile,IT/Software,High,Medium,12,8.9,10.9,40.3,36.7,9,6.8,3,7.0,2,10.0,60.8,2.1,Success
+PRJ-0331,Agile,Retail,High,High,6,5.0,4.0,159.4,65.8,5,4.2,4,9.1,2,4.6,38.9,9.9,Success
+PRJ-0332,Hybrid,Manufacturing,High,High,3,9.2,18.1,361.6,86.5,7,9.4,4,7.3,3,7.0,31.7,6.8,Challenged
+PRJ-0333,Agile,Healthcare,Medium,Medium,10,5.4,5.9,144.0,50.9,11,5.7,9,8.6,3,5.5,60.6,4.3,Success
+PRJ-0334,Agile,Education,Medium,Low,6,7.3,10.5,99.8,69.4,8,,5,6.2,5,7.6,84.5,11.0,Success
+PRJ-0335,Agile,Government,Very High,Medium,7,9.2,20.1,33.6,49.4,8,5.2,2,6.6,3,3.3,95.5,0.5,Success
+PRJ-0336,Agile,Manufacturing,High,Low,16,5.0,17.4,150.9,85.4,6,8.4,2,6.9,3,5.7,77.5,2.5,Success
+PRJ-0337,Hybrid,IT/Software,Very High,Medium,7,,10.2,777.7,67.8,9,6.4,1,5.7,7,7.2,36.0,8.3,Challenged
+PRJ-0338,Hybrid,Finance,High,Medium,8,8.7,8.0,61.5,30.0,9,7.5,3,7.0,5,6.5,68.2,2.4,Success
+PRJ-0339,Waterfall,Retail,High,Low,4,5.2,17.6,61.8,87.4,8,6.7,2,9.3,1,7.0,68.4,13.1,Challenged
+PRJ-0340,Agile,IT/Software,High,Medium,6,2.2,15.0,51.4,93.1,8,5.6,5,9.6,5,4.3,67.4,0.8,Failed
+PRJ-0341,Waterfall,Finance,Very High,High,10,10.9,6.9,55.2,61.6,5,7.9,5,9.0,10,5.3,62.6,2.1,Success
+PRJ-0342,Waterfall,Finance,High,High,3,4.3,6.2,10.0,80.0,14,6.7,1,7.1,7,6.0,84.7,2.8,Challenged
+PRJ-0343,Agile,Finance,High,Medium,8,5.9,2.9,135.0,56.6,10,4.1,4,5.2,5,7.6,47.2,5.8,Success
+PRJ-0344,Waterfall,Manufacturing,Medium,Low,7,8.4,10.9,38.6,61.6,6,4.0,2,10.0,3,8.8,17.0,1.1,Success
+PRJ-0345,Agile,Retail,Medium,Low,7,4.0,9.5,18.0,82.6,7,6.3,4,5.6,2,2.3,71.4,0.0,Success
+PRJ-0346,Waterfall,IT/Software,High,Medium,12,3.0,19.7,191.2,60.7,11,7.8,2,9.2,5,5.4,70.7,18.8,Success
+PRJ-0347,Waterfall,IT/Software,Medium,High,8,6.1,12.4,30.5,78.4,9,9.3,6,7.2,5,4.7,50.4,11.5,Success
+PRJ-0348,Agile,IT/Software,Medium,Low,15,1.0,22.2,64.2,57.9,4,2.4,2,4.6,2,4.5,55.2,1.8,Challenged
+PRJ-0349,Agile,Government,Medium,High,4,4.8,6.6,390.1,89.9,9,6.1,4,3.8,2,6.5,91.7,3.3,Success
+PRJ-0350,Waterfall,Manufacturing,Medium,Low,7,6.1,19.7,22.0,84.2,8,7.0,5,9.0,3,6.1,42.9,3.4,Challenged
+PRJ-0351,Waterfall,IT/Software,Medium,High,7,4.8,7.3,19.4,91.1,10,6.6,5,5.5,3,3.8,53.9,10.2,Failed
+PRJ-0352,Hybrid,Government,Medium,Medium,4,1.6,15.9,117.8,86.1,9,8.0,1,4.2,2,3.7,62.4,4.5,Challenged
+PRJ-0353,Hybrid,Government,Very High,High,11,9.5,4.2,284.1,71.2,8,7.3,2,6.0,3,6.9,16.7,8.8,Failed
+PRJ-0354,Agile,Government,High,Medium,23,5.8,11.5,18.6,79.0,8,4.0,0,6.5,7,3.8,68.5,12.2,Success
+PRJ-0355,Agile,Retail,Medium,Medium,7,9.1,3.0,135.3,54.4,13,4.0,8,7.2,2,4.6,31.2,4.2,Success
+PRJ-0356,Waterfall,IT/Software,Low,Low,9,4.8,8.5,160.9,81.3,7,6.6,6,7.1,10,7.8,53.8,1.7,Success
+PRJ-0357,Agile,Education,High,Low,7,3.3,13.0,11.5,76.0,9,8.0,1,5.2,3,6.3,81.4,3.5,Success
+PRJ-0358,Waterfall,Healthcare,Medium,High,5,6.2,7.3,200.0,62.0,9,6.3,4,6.5,2,9.1,47.5,9.5,Success
+PRJ-0359,Kanban,Government,High,High,3,5.0,5.3,216.3,30.0,5,2.8,1,9.6,1,5.8,74.5,4.4,Success
+PRJ-0360,Waterfall,Education,High,High,5,2.6,16.6,65.9,90.9,7,3.9,2,4.6,2,10.0,37.2,11.3,Failed
+PRJ-0361,Agile,Education,High,Medium,3,9.2,9.4,314.9,89.9,12,7.4,5,7.3,2,5.6,82.7,11.3,Challenged
+PRJ-0362,Waterfall,Manufacturing,Medium,High,17,3.9,7.4,280.5,93.8,8,5.3,3,4.6,5,8.4,67.6,2.3,Failed
+PRJ-0363,Waterfall,IT/Software,High,Low,6,0.9,10.2,99.8,60.2,8,6.2,1,5.8,5,4.3,77.1,3.0,Challenged
+PRJ-0364,Waterfall,Healthcare,Medium,Medium,6,8.8,48.0,57.3,74.5,9,8.1,4,8.5,7,4.7,62.0,5.7,Success
+PRJ-0365,Kanban,Retail,Very High,Medium,11,,19.9,34.0,86.4,6,3.6,3,2.8,3,9.4,79.2,0.6,Failed
+PRJ-0366,Agile,Retail,High,Medium,4,4.0,20.0,86.7,88.6,7,5.2,2,10.0,3,4.6,46.5,3.1,Challenged
+PRJ-0367,Kanban,IT/Software,Medium,Medium,5,1.1,13.0,159.1,32.8,4,5.0,3,4.2,2,5.6,37.6,0.8,Success
+PRJ-0368,Kanban,IT/Software,Medium,Low,7,9.9,11.0,65.1,88.2,8,6.7,3,2.9,3,4.7,71.8,9.4,Success
+PRJ-0369,Agile,IT/Software,Medium,Medium,12,2.3,2.4,10.0,76.9,11,7.5,1,6.5,3,8.2,40.6,14.3,Success
+PRJ-0370,Agile,Education,High,High,9,5.6,6.6,320.1,81.1,9,3.0,1,5.7,3,,74.0,0.8,Challenged
+PRJ-0371,Agile,Government,Medium,Medium,8,7.8,7.5,108.9,56.9,6,6.0,4,5.4,7,8.6,50.8,5.5,Success
+PRJ-0372,Agile,IT/Software,High,Low,7,6.6,3.2,61.6,93.3,10,7.7,5,7.7,3,6.5,79.3,5.1,Challenged
+PRJ-0373,Agile,Healthcare,Medium,Low,9,5.4,5.0,212.1,66.9,6,2.3,6,4.8,5,6.4,77.6,7.1,Challenged
+PRJ-0374,Hybrid,Government,High,Low,8,1.2,3.0,413.5,76.9,8,5.9,1,7.5,3,5.9,44.6,6.0,Challenged
+PRJ-0375,Agile,Education,High,Medium,4,3.5,9.7,10.0,66.3,9,3.6,3,8.0,2,8.5,63.5,1.2,Success
+PRJ-0376,Agile,Healthcare,High,Medium,7,6.0,16.3,139.0,73.0,6,4.7,3,4.0,5,5.6,72.2,1.7,Challenged
+PRJ-0377,Hybrid,Healthcare,High,Medium,4,3.5,19.4,21.6,92.6,10,1.0,1,8.3,2,4.6,69.9,0.9,Failed
+PRJ-0378,Agile,Healthcare,Medium,Medium,7,6.0,12.8,148.3,75.9,6,8.8,4,7.9,3,7.0,84.8,12.7,Success
+PRJ-0379,Hybrid,IT/Software,Low,Medium,5,7.2,5.6,102.3,77.2,6,5.3,1,9.3,3,5.8,19.6,3.7,Success
+PRJ-0380,Agile,Healthcare,High,High,26,7.9,3.1,170.0,55.0,8,4.4,3,6.5,2,9.9,41.1,18.7,Challenged
+PRJ-0381,Agile,Manufacturing,Medium,Low,7,2.4,3.5,54.6,91.0,6,6.7,3,5.0,3,7.8,69.4,3.0,Success
+PRJ-0382,Hybrid,Government,Medium,Medium,3,11.0,4.7,13.8,79.3,8,3.9,7,8.8,2,6.7,64.0,4.0,Challenged
+PRJ-0383,Waterfall,Manufacturing,Low,High,6,7.4,5.9,57.4,60.9,7,3.7,5,6.6,2,8.9,69.5,7.8,Success
+PRJ-0384,Hybrid,Education,Medium,Low,9,5.5,9.1,135.2,68.0,6,9.0,2,9.8,5,3.1,64.3,8.0,Success
+PRJ-0385,Hybrid,IT/Software,Low,Low,17,8.2,5.4,248.5,81.8,4,9.6,7,7.8,3,7.1,41.0,1.3,Success
+PRJ-0386,Hybrid,Healthcare,Very High,High,5,11.4,12.2,27.9,87.3,11,4.8,5,6.5,2,6.2,37.9,1.7,Failed
+PRJ-0387,Agile,IT/Software,Medium,Medium,3,1.9,8.7,251.4,87.7,8,8.1,5,4.9,3,5.6,53.7,0.5,Failed
+PRJ-0388,Agile,IT/Software,High,Medium,11,4.9,10.0,47.1,55.7,3,6.7,1,6.3,5,5.4,51.6,8.2,Challenged
+PRJ-0389,Hybrid,Education,Low,Low,3,0.5,19.8,129.3,72.2,10,3.2,5,8.2,1,8.2,69.6,7.9,Success
+PRJ-0390,Hybrid,Retail,High,Medium,5,6.0,4.9,54.1,81.0,5,4.1,3,3.8,3,2.3,58.4,0.4,Failed
+PRJ-0391,Kanban,IT/Software,Medium,Medium,6,6.4,12.8,108.0,59.0,8,9.1,4,5.8,3,6.9,79.3,1.5,Success
+PRJ-0392,Waterfall,Finance,Very High,Low,7,5.4,9.9,219.6,86.7,9,3.1,2,3.6,7,3.1,41.8,3.0,Failed
+PRJ-0393,Agile,Government,Very High,Medium,10,3.9,8.2,26.4,92.8,4,10.0,1,4.6,3,5.5,44.3,3.9,Failed
+PRJ-0394,Hybrid,IT/Software,Medium,Low,5,0.5,17.0,45.6,64.0,10,4.9,6,5.4,2,5.9,54.9,3.7,Challenged
+PRJ-0395,Agile,Healthcare,Very High,Medium,6,6.4,16.9,108.3,58.2,13,9.2,2,6.0,3,9.2,52.6,20.4,Success
+PRJ-0396,Kanban,Education,Very High,Low,7,9.1,5.7,993.8,76.9,8,5.4,3,7.1,3,4.9,90.8,7.2,Challenged
+PRJ-0397,Hybrid,Manufacturing,High,Low,7,4.0,8.9,38.0,71.8,11,7.6,3,7.8,1,6.1,84.0,0.6,Challenged
+PRJ-0398,Waterfall,IT/Software,High,Medium,7,6.6,11.8,692.4,58.7,9,8.8,1,9.0,7,3.5,65.7,1.7,Success
+PRJ-0399,Hybrid,Finance,Medium,Low,9,1.6,8.5,668.1,66.7,15,8.8,1,9.4,1,7.0,68.2,2.1,Success
+PRJ-0400,Hybrid,Education,High,High,11,6.6,14.2,81.7,69.1,5,4.8,3,8.6,1,3.3,70.7,1.9,Challenged
+PRJ-0401,Agile,Healthcare,Low,Low,8,,11.8,66.8,51.2,9,4.3,2,,1,2.4,13.0,7.7,Success
+PRJ-0402,Kanban,IT/Software,Low,Medium,9,3.6,30.0,45.1,74.7,11,5.8,3,6.9,5,3.0,40.8,2.2,Success
+PRJ-0403,Waterfall,Education,Very High,Low,3,3.6,4.0,84.1,64.2,9,3.4,2,5.5,3,5.4,42.2,3.4,Failed
+PRJ-0404,Hybrid,IT/Software,Medium,Medium,7,4.5,9.3,22.0,64.0,8,6.5,5,7.0,2,5.5,38.2,3.8,Success
+PRJ-0405,Agile,Education,High,High,9,6.5,5.8,83.4,52.5,7,4.4,3,6.2,7,8.3,70.9,1.6,Success
+PRJ-0406,Hybrid,IT/Software,High,Low,10,2.2,14.3,402.2,50.0,5,8.2,2,4.4,2,9.0,71.2,1.9,Success
+PRJ-0407,Agile,Retail,Very High,High,5,4.5,3.8,48.9,72.5,8,4.9,2,9.1,2,9.0,13.4,7.6,Failed
+PRJ-0408,Agile,Finance,Very High,Low,5,5.4,12.3,70.8,92.9,8,2.5,6,9.6,2,8.3,63.9,10.1,Failed
+PRJ-0409,Kanban,Finance,Medium,High,5,2.8,6.8,16.4,30.0,8,8.8,5,5.1,7,10.0,34.7,0.2,Success
+PRJ-0410,Agile,IT/Software,Low,Medium,9,10.0,6.4,130.9,71.3,5,6.4,4,7.4,5,6.9,79.1,4.6,Success
+PRJ-0411,Agile,Finance,Medium,High,12,3.4,4.2,117.3,72.2,8,6.1,5,5.2,5,6.9,79.1,5.0,Success
+PRJ-0412,Kanban,Government,Low,Medium,6,3.8,7.5,95.9,75.2,9,8.2,4,6.4,1,9.7,55.1,6.7,Success
+PRJ-0413,Kanban,Retail,Low,Medium,11,3.1,19.1,72.5,59.8,12,7.7,5,5.5,3,3.8,95.6,5.9,Success
+PRJ-0414,Waterfall,Finance,Medium,Low,7,10.0,9.8,67.2,68.5,6,4.5,3,5.4,3,7.9,14.4,10.5,Success
+PRJ-0415,Waterfall,Finance,High,Low,6,6.9,14.5,148.7,80.5,8,5.1,2,6.8,3,5.9,50.3,0.4,Failed
+PRJ-0416,Waterfall,Education,High,High,6,3.2,27.1,87.5,85.6,5,3.8,1,3.2,2,8.7,45.7,2.5,Failed
+PRJ-0417,Agile,Government,Medium,Medium,10,8.3,11.7,123.3,66.3,7,3.1,3,5.6,7,8.4,61.7,7.6,Success
+PRJ-0418,Agile,Healthcare,High,Medium,8,6.0,7.1,111.6,84.6,14,7.2,4,10.0,1,5.7,75.5,9.4,Challenged
+PRJ-0419,Hybrid,Finance,Medium,High,23,6.1,13.2,276.8,80.9,6,6.8,3,3.7,3,3.6,85.3,1.5,Success
+PRJ-0420,Hybrid,Finance,Low,Medium,4,4.6,7.2,177.1,79.7,16,7.5,4,5.8,3,8.7,61.4,4.4,Success
+PRJ-0421,Hybrid,Manufacturing,High,High,9,3.6,7.4,109.2,64.3,12,8.6,3,7.0,5,5.1,74.6,1.0,Success
+PRJ-0422,Hybrid,IT/Software,High,High,5,6.3,4.0,410.9,50.7,5,7.5,2,6.2,2,6.2,47.5,9.5,Success
+PRJ-0423,Agile,Manufacturing,High,Medium,4,4.1,17.4,137.0,87.7,4,7.7,3,5.1,2,3.8,41.0,6.6,Challenged
+PRJ-0424,Waterfall,Finance,Low,High,7,10.0,7.9,331.9,53.1,5,1.8,3,8.2,3,5.3,64.9,1.3,Success
+PRJ-0425,Agile,Education,High,Low,7,2.3,11.1,165.2,77.8,5,5.4,2,6.8,10,8.0,45.7,4.9,Challenged
+PRJ-0426,Waterfall,IT/Software,High,Medium,31,9.3,5.4,14.3,88.6,6,7.9,4,5.4,10,6.8,41.0,3.6,Challenged
+PRJ-0427,Waterfall,Healthcare,High,Medium,6,5.2,13.0,331.9,67.4,10,3.7,3,8.0,2,4.5,26.1,1.5,Failed
+PRJ-0428,Hybrid,Healthcare,High,Low,4,6.2,6.3,103.0,90.4,12,6.2,1,5.6,2,,60.8,11.2,Failed
+PRJ-0429,Agile,Manufacturing,Very High,High,8,7.6,9.2,85.5,62.9,5,7.0,0,4.9,3,7.4,72.9,0.8,Challenged
+PRJ-0430,Agile,IT/Software,High,High,3,3.9,16.9,119.3,80.0,9,6.9,3,7.6,3,5.2,14.9,3.2,Challenged
+PRJ-0431,Agile,Healthcare,High,Medium,7,7.7,16.0,63.8,61.6,9,6.7,4,4.1,5,6.3,56.1,4.4,Challenged
+PRJ-0432,Hybrid,Healthcare,Very High,Medium,7,0.5,9.8,113.0,80.3,13,7.2,4,9.7,3,5.7,26.4,8.7,Failed
+PRJ-0433,Waterfall,Healthcare,High,High,10,3.7,3.5,49.8,54.6,7,6.4,1,9.2,3,5.1,48.4,0.8,Success
+PRJ-0434,Agile,Manufacturing,Medium,Medium,12,3.2,48.0,321.9,78.2,7,3.1,4,7.5,3,7.2,35.2,4.7,Challenged
+PRJ-0435,Agile,Manufacturing,High,Medium,5,2.4,28.4,80.4,64.9,7,7.0,1,5.5,2,4.3,36.8,0.0,Challenged
+PRJ-0436,Hybrid,Government,Medium,Medium,6,5.0,15.4,61.4,79.9,6,6.6,7,4.6,5,6.3,79.2,8.6,Success
+PRJ-0437,Agile,IT/Software,Medium,High,5,6.5,6.3,35.7,57.7,12,3.1,0,,3,6.8,44.5,1.3,Success
+PRJ-0438,Hybrid,Government,High,Medium,4,7.3,9.3,117.8,84.9,8,8.8,3,9.4,5,8.7,20.2,6.4,Challenged
+PRJ-0439,Hybrid,Healthcare,Very High,High,8,6.1,7.2,108.5,56.8,7,7.1,6,4.8,2,6.1,42.2,4.6,Challenged
+PRJ-0440,Agile,IT/Software,Very High,High,3,3.8,21.3,132.7,67.1,11,3.2,4,7.1,2,3.6,77.5,0.3,Failed
+PRJ-0441,Agile,IT/Software,Medium,Medium,6,6.4,11.7,32.2,65.2,14,4.4,7,6.9,10,7.3,43.9,1.0,Success
+PRJ-0442,Kanban,Finance,High,Medium,4,5.8,6.2,18.2,82.8,5,4.9,4,3.5,3,4.2,71.8,1.6,Failed
+PRJ-0443,Agile,Education,Medium,High,9,7.8,7.5,168.3,71.6,6,4.9,3,5.4,7,4.7,31.4,10.9,Success
+PRJ-0444,Agile,Education,Very High,Medium,18,7.4,19.5,397.3,86.6,5,6.6,0,4.5,5,5.0,47.6,3.3,Challenged
+PRJ-0445,Hybrid,Education,Very High,High,3,5.6,26.1,32.3,77.0,7,4.0,3,7.9,7,5.6,67.5,12.2,Failed
+PRJ-0446,Kanban,Healthcare,High,High,3,3.3,25.0,441.2,82.6,7,8.3,1,8.0,2,8.6,83.3,0.2,Success
+PRJ-0447,Kanban,Finance,High,Medium,6,3.9,15.7,119.6,55.7,7,8.1,5,6.1,1,7.3,55.2,0.0,Success
+PRJ-0448,Hybrid,IT/Software,High,High,7,4.1,8.6,89.4,85.1,9,7.2,2,5.0,5,3.8,45.6,14.8,Failed
+PRJ-0449,Agile,Finance,High,High,8,4.7,1.4,60.5,67.2,7,6.1,3,6.8,5,9.0,75.8,6.4,Challenged
+PRJ-0450,Agile,Finance,Low,High,5,6.2,11.9,22.5,56.5,12,7.9,5,8.5,3,8.1,49.2,7.6,Success
+PRJ-0451,Hybrid,IT/Software,Medium,Medium,6,7.3,10.0,241.7,40.1,7,5.4,4,3.8,3,6.8,65.0,12.4,Success
+PRJ-0452,Waterfall,IT/Software,High,Low,8,5.4,10.8,41.4,75.1,14,4.6,2,10.0,7,1.4,32.9,20.8,Challenged
+PRJ-0453,Waterfall,Healthcare,High,Medium,12,5.5,10.3,41.3,84.2,5,8.4,2,6.1,2,4.3,61.1,0.5,Failed
+PRJ-0454,Kanban,Education,Medium,Medium,3,5.9,4.5,242.7,67.4,5,6.6,2,6.3,3,6.0,67.5,0.9,Success
+PRJ-0455,Agile,Retail,Very High,Medium,6,4.2,13.9,13.7,87.5,7,4.6,2,9.4,1,9.3,51.7,1.0,Failed
+PRJ-0456,Waterfall,Retail,Medium,High,8,3.2,14.6,19.6,75.5,8,5.2,2,6.4,2,8.7,56.4,8.5,Challenged
+PRJ-0457,Agile,Manufacturing,High,Medium,4,1.1,15.0,88.4,37.0,6,4.5,3,6.3,3,4.1,78.6,2.2,Success
+PRJ-0458,Waterfall,Finance,High,Medium,17,3.8,17.6,120.7,73.5,9,10.0,2,4.9,5,2.6,33.0,4.5,Challenged
+PRJ-0459,Agile,Manufacturing,High,Low,5,6.7,14.3,146.2,38.0,8,6.0,2,,5,5.6,57.8,9.7,Success
+PRJ-0460,Agile,Education,High,High,7,3.7,7.8,66.6,60.3,5,6.3,4,5.2,10,6.3,48.2,5.7,Challenged
+PRJ-0461,Agile,IT/Software,Medium,Medium,9,4.9,9.6,1130.4,98.2,8,7.4,2,3.3,1,3.5,58.1,0.3,Challenged
+PRJ-0462,Waterfall,Finance,Medium,Low,5,6.7,10.5,71.7,85.9,7,3.6,2,2.8,3,4.3,71.4,3.0,Challenged
+PRJ-0463,Hybrid,Government,High,Medium,3,6.8,10.6,71.5,45.7,16,8.2,0,6.1,2,10.0,41.7,0.3,Success
+PRJ-0464,Waterfall,Finance,High,High,5,2.8,18.2,40.6,85.2,8,4.8,2,4.0,1,5.3,61.2,3.3,Failed
+PRJ-0465,Kanban,Healthcare,Medium,Medium,12,8.0,14.7,101.9,56.2,7,9.7,7,7.7,2,5.4,34.2,1.2,Success
+PRJ-0466,Agile,Healthcare,High,Low,6,8.3,34.7,166.5,89.0,6,5.4,2,6.1,2,10.0,65.0,0.0,Success
+PRJ-0467,Agile,IT/Software,Medium,High,4,2.7,37.5,299.9,84.1,12,8.1,1,3.6,3,5.3,22.2,8.4,Challenged
+PRJ-0468,Hybrid,Finance,High,High,11,3.4,10.5,20.3,71.6,3,1.0,3,9.2,2,4.0,59.3,17.4,Failed
+PRJ-0469,Agile,Finance,High,High,6,8.5,1.0,70.4,92.5,5,3.6,2,5.7,3,4.6,76.6,16.6,Failed
+PRJ-0470,Kanban,IT/Software,Medium,Medium,5,5.1,20.9,140.7,72.1,6,5.4,6,7.4,7,6.6,49.8,1.8,Success
+PRJ-0471,Agile,IT/Software,Low,Medium,7,0.5,7.2,161.9,68.1,11,1.9,1,9.5,5,5.1,53.5,8.8,Success
+PRJ-0472,Kanban,Government,High,High,10,2.0,6.2,90.6,75.1,6,7.2,2,6.4,5,5.7,50.9,5.7,Challenged
+PRJ-0473,Agile,IT/Software,High,Medium,24,4.9,7.9,154.8,81.2,6,6.6,3,6.5,5,5.9,76.1,8.0,Challenged
+PRJ-0474,Hybrid,Healthcare,High,High,11,2.6,7.6,40.1,83.0,5,4.0,3,9.1,3,10.0,71.2,9.4,Failed
+PRJ-0475,Waterfall,IT/Software,High,Medium,13,4.5,14.4,427.5,64.1,6,6.0,2,6.0,5,7.4,63.0,19.6,Failed
+PRJ-0476,Kanban,Retail,High,Medium,5,5.6,3.9,242.9,54.1,9,7.6,3,8.4,5,4.1,73.2,0.8,Success
+PRJ-0477,Agile,IT/Software,Very High,Low,4,9.2,5.2,23.5,94.0,5,1.8,4,6.4,2,5.7,56.2,7.3,Failed
+PRJ-0478,Waterfall,Finance,High,Low,7,4.8,12.3,30.7,86.6,8,3.5,3,6.8,7,7.6,23.0,6.6,Failed
+PRJ-0479,Kanban,Government,Medium,Low,7,8.2,14.5,31.6,76.6,9,5.3,1,6.8,3,8.2,73.5,1.7,Success
+PRJ-0480,Waterfall,Government,Medium,Low,4,9.1,14.7,177.3,55.5,6,6.0,4,5.8,1,,75.9,2.5,Success
+PRJ-0481,Waterfall,IT/Software,Medium,High,6,9.1,6.2,24.9,75.6,8,5.9,4,5.5,3,3.2,28.7,1.0,Success
+PRJ-0482,Hybrid,Government,High,Low,9,6.2,5.5,64.6,69.9,9,7.8,4,5.3,5,6.9,51.7,12.2,Challenged
+PRJ-0483,Waterfall,Healthcare,Medium,Medium,8,0.6,7.4,141.8,77.2,9,7.0,2,4.2,3,4.7,58.7,10.6,Challenged
+PRJ-0484,Waterfall,Healthcare,Very High,High,9,6.7,11.5,84.3,70.7,4,7.4,6,5.7,2,4.4,72.6,4.8,Failed
+PRJ-0485,Waterfall,IT/Software,High,Medium,8,8.1,24.3,116.6,78.0,8,3.2,3,6.0,3,6.4,65.7,3.6,Failed
+PRJ-0486,Kanban,IT/Software,High,Low,5,5.3,2.9,31.0,75.0,9,6.3,0,7.2,3,7.6,82.0,1.3,Challenged
+PRJ-0487,Agile,Education,Medium,High,5,9.9,8.7,163.2,73.2,9,5.4,4,6.3,10,5.5,43.2,7.8,Success
+PRJ-0488,Agile,Healthcare,Low,Medium,4,7.6,4.5,48.8,71.4,4,8.9,2,8.4,5,2.1,31.0,0.0,Success
+PRJ-0489,Kanban,Finance,Low,High,18,6.9,3.7,65.1,74.9,7,6.3,1,8.4,5,,87.6,3.1,Success
+PRJ-0490,Hybrid,Education,Medium,High,7,8.2,17.8,114.2,63.2,8,4.7,0,8.9,2,3.7,65.4,9.9,Success
+PRJ-0491,Waterfall,Education,Low,High,6,6.3,13.8,99.8,91.0,10,7.7,2,6.1,2,7.1,47.5,4.8,Success
+PRJ-0492,Waterfall,IT/Software,High,Medium,4,0.5,13.1,92.2,82.7,6,7.1,3,5.6,3,10.0,65.2,5.0,Failed
+PRJ-0493,Agile,Manufacturing,Very High,Medium,32,4.3,17.3,42.5,73.9,6,,1,4.0,3,6.6,33.2,0.4,Failed
+PRJ-0494,Agile,IT/Software,Very High,Medium,4,8.5,7.5,66.7,86.7,7,5.3,1,8.9,1,6.9,48.6,1.7,Failed
+PRJ-0495,Waterfall,Education,High,Low,5,3.5,7.7,90.2,80.9,8,5.3,4,4.4,3,7.6,55.5,5.6,Failed
+PRJ-0496,Agile,Manufacturing,Medium,High,9,4.9,37.0,22.8,68.7,9,8.5,2,,3,8.7,65.5,0.3,Success
+PRJ-0497,Waterfall,Retail,Very High,Low,9,2.9,8.6,56.7,69.8,15,6.4,0,6.9,3,4.8,53.3,2.0,Failed
+PRJ-0498,Agile,IT/Software,Very High,Medium,11,10.0,15.5,132.6,73.0,8,7.5,3,5.9,1,5.9,28.1,2.2,Challenged
+PRJ-0499,Kanban,IT/Software,Medium,High,18,9.7,10.0,25.1,90.0,5,5.0,4,9.1,2,7.9,30.6,3.5,Success
+PRJ-0500,Kanban,IT/Software,High,Medium,9,3.3,3.3,286.2,71.7,6,6.7,1,5.1,5,4.1,51.0,2.3,Challenged
+PRJ-0501,Hybrid,IT/Software,Medium,Medium,4,5.9,2.9,320.4,81.1,12,8.6,2,6.6,3,3.0,33.2,3.0,Success
+PRJ-0502,Waterfall,IT/Software,High,Medium,6,3.8,7.0,25.9,69.8,10,5.3,4,3.2,5,5.1,78.1,4.0,Failed
+PRJ-0503,Agile,Retail,Very High,High,8,7.0,18.8,349.9,67.6,4,6.2,0,8.7,5,8.5,54.2,0.7,Challenged
+PRJ-0504,Hybrid,IT/Software,Low,Medium,20,6.8,16.0,78.0,63.2,5,3.3,5,3.5,7,6.3,43.3,1.0,Success
+PRJ-0505,Hybrid,IT/Software,Very High,High,3,7.5,17.3,136.8,55.9,14,4.5,4,10.0,1,5.1,76.8,8.9,Challenged
+PRJ-0506,Agile,Education,High,Low,13,6.3,5.5,54.8,74.9,5,5.3,1,6.3,2,8.0,76.6,3.1,Challenged
+PRJ-0507,Kanban,Finance,Very High,High,8,12.8,26.3,226.6,77.9,15,3.9,3,6.0,3,7.1,78.8,2.2,Challenged
+PRJ-0508,Hybrid,Education,Medium,High,11,2.9,5.6,135.1,64.7,7,8.6,3,6.4,7,4.4,64.6,2.8,Success
+PRJ-0509,Kanban,IT/Software,High,Low,7,1.2,11.3,39.9,86.2,8,4.3,2,4.6,5,5.6,89.5,1.0,Failed
+PRJ-0510,Hybrid,Healthcare,Low,Medium,4,4.5,9.9,28.1,64.9,5,7.6,1,7.7,3,4.0,43.1,1.4,Success
+PRJ-0511,Waterfall,IT/Software,Medium,Low,10,1.6,9.0,20.9,83.6,6,6.4,2,5.8,2,6.3,89.2,3.6,Challenged
+PRJ-0512,Waterfall,IT/Software,Low,High,10,1.8,22.3,108.6,62.8,13,6.1,1,5.9,3,7.3,71.8,2.2,Success
+PRJ-0513,Kanban,Retail,Very High,Medium,12,3.0,6.5,159.6,68.1,10,9.0,3,8.8,3,1.1,32.8,3.2,Failed
+PRJ-0514,Hybrid,IT/Software,High,Medium,7,3.2,4.4,172.6,90.2,5,1.5,5,3.4,5,4.0,74.4,0.8,Failed
+PRJ-0515,Agile,Healthcare,Very High,Low,5,3.1,10.1,80.0,65.8,11,5.6,4,6.1,3,9.4,77.9,0.9,Failed
+PRJ-0516,Agile,Finance,Very High,Low,3,6.8,7.8,28.3,65.0,6,3.8,6,6.3,2,5.3,47.0,2.4,Failed
+PRJ-0517,Agile,Finance,Low,Low,11,4.2,48.0,45.5,62.7,10,2.1,2,6.7,1,9.3,62.5,2.4,Success
+PRJ-0518,Hybrid,Government,Medium,Medium,9,5.1,15.0,285.0,59.2,4,3.6,2,5.5,1,3.4,56.4,10.7,Challenged
+PRJ-0519,Kanban,IT/Software,Low,Medium,4,7.7,7.8,55.4,72.4,6,6.0,1,5.9,3,4.9,47.1,0.2,Success
+PRJ-0520,Agile,Manufacturing,Medium,High,5,3.6,5.3,103.9,51.4,9,4.5,2,9.8,2,6.4,61.0,24.7,Success
+PRJ-0521,Waterfall,Retail,Medium,Medium,5,4.8,3.2,30.7,67.0,10,7.8,3,7.4,3,5.4,87.9,15.7,Success
+PRJ-0522,Agile,Healthcare,Medium,Medium,3,6.4,5.4,126.0,78.8,6,5.6,4,5.1,5,8.5,71.7,3.9,Success
+PRJ-0523,Kanban,Retail,Medium,High,4,0.6,10.7,57.0,69.4,6,5.4,3,7.7,1,5.8,82.2,6.3,Challenged
+PRJ-0524,Hybrid,IT/Software,Low,High,4,0.5,23.5,256.4,67.1,3,5.4,5,6.6,3,7.4,61.0,13.7,Success
+PRJ-0525,Hybrid,Finance,Medium,High,6,6.4,19.6,195.1,77.6,13,5.8,2,7.8,7,3.8,32.5,1.4,Success
+PRJ-0526,Waterfall,IT/Software,Low,Medium,5,6.7,11.4,54.8,92.5,10,5.2,3,6.1,3,6.5,44.1,1.9,Success
+PRJ-0527,Waterfall,Education,Very High,Medium,3,10.7,8.2,79.3,86.9,8,4.3,0,5.0,3,5.4,51.7,0.6,Failed
+PRJ-0528,Agile,Retail,High,Low,20,5.9,11.7,51.9,53.1,14,8.0,3,3.5,3,4.0,36.4,4.1,Success
+PRJ-0529,Agile,IT/Software,Very High,High,13,7.5,7.3,21.8,82.7,7,4.8,2,8.6,3,6.9,65.7,0.9,Challenged
+PRJ-0530,Hybrid,Manufacturing,Medium,Low,5,5.0,28.0,38.2,55.0,12,5.2,2,7.7,2,8.7,86.8,13.4,Success
+PRJ-0531,Hybrid,IT/Software,Medium,Medium,8,6.2,8.9,109.8,87.2,9,6.9,4,7.1,2,4.8,64.4,2.8,Success
+PRJ-0532,Kanban,Healthcare,High,Medium,9,9.7,9.5,124.6,94.8,12,6.6,4,7.7,2,6.8,94.0,12.6,Challenged
+PRJ-0533,Kanban,Healthcare,Medium,Medium,13,0.5,2.6,104.4,79.8,3,4.2,2,8.7,5,5.6,72.6,1.1,Challenged
+PRJ-0534,Waterfall,Retail,Medium,Medium,4,6.5,8.9,66.6,75.6,7,7.5,3,3.5,2,6.2,62.1,5.9,Challenged
+PRJ-0535,Hybrid,Manufacturing,Medium,Low,12,10.8,16.5,228.8,70.7,7,7.1,6,6.7,7,7.7,60.1,5.2,Success
+PRJ-0536,Kanban,Finance,Low,Medium,5,6.2,5.3,95.9,80.1,8,6.4,0,3.2,5,8.9,33.2,2.6,Success
+PRJ-0537,Hybrid,IT/Software,Medium,Medium,3,9.6,6.4,181.9,94.7,8,5.1,2,5.8,5,8.5,39.2,11.4,Success
+PRJ-0538,Agile,IT/Software,Medium,High,10,3.9,16.0,15.3,70.6,9,5.2,0,7.1,5,4.5,56.0,2.9,Success
+PRJ-0539,Waterfall,IT/Software,High,High,14,5.4,4.1,10.0,48.1,7,5.6,4,5.9,1,3.3,56.9,1.1,Challenged
+PRJ-0540,Agile,IT/Software,Low,High,26,5.6,18.8,119.6,72.2,4,3.5,1,9.7,3,2.0,69.1,18.9,Success
+PRJ-0541,Kanban,Government,Medium,High,4,0.5,7.2,21.7,75.5,9,5.9,1,6.0,7,7.3,85.2,2.9,Success
+PRJ-0542,Waterfall,Healthcare,High,Medium,10,2.6,7.9,72.8,97.4,12,7.8,4,5.1,1,4.9,62.0,1.2,Failed
+PRJ-0543,Agile,Healthcare,Low,Low,6,2.8,5.1,66.5,78.5,7,7.8,1,6.6,2,8.1,69.2,2.3,Success
+PRJ-0544,Hybrid,IT/Software,Medium,Medium,10,7.6,12.5,440.3,84.2,9,5.2,2,4.6,1,3.9,71.6,4.8,Success
+PRJ-0545,Waterfall,Government,Very High,Medium,3,7.7,43.6,134.3,94.4,7,8.1,1,4.9,3,6.9,71.5,3.6,Failed
+PRJ-0546,Agile,Education,Medium,Medium,3,6.3,15.9,106.3,71.6,11,9.8,6,8.2,2,2.5,43.1,5.0,Success
+PRJ-0547,Agile,IT/Software,Low,Medium,5,7.6,5.9,207.9,70.8,8,5.4,8,8.3,3,7.0,27.4,5.4,Success
+PRJ-0548,Hybrid,Education,Medium,Medium,7,5.1,19.7,130.1,70.7,8,7.4,4,6.8,5,6.8,61.1,0.7,Success
+PRJ-0549,Waterfall,Healthcare,Medium,Medium,5,8.5,8.2,57.0,59.0,9,1.5,2,7.6,2,3.8,75.1,1.9,Success
+PRJ-0550,Hybrid,IT/Software,High,Medium,10,5.5,22.8,262.8,91.5,3,3.5,1,10.0,5,6.4,28.3,6.9,Failed
+PRJ-0551,Waterfall,Healthcare,High,Low,12,5.6,16.2,29.7,62.1,8,6.2,3,6.4,1,10.0,73.0,5.3,Challenged
+PRJ-0552,Hybrid,Healthcare,Low,High,9,4.8,1.7,124.4,64.3,9,4.0,2,4.9,2,7.4,51.3,0.5,Success
+PRJ-0553,Waterfall,IT/Software,High,Low,16,7.2,5.5,19.2,83.6,6,10.0,3,7.5,2,10.0,78.9,1.9,Success
+PRJ-0554,Waterfall,Retail,High,Low,9,4.4,17.6,110.4,41.8,9,7.2,5,8.0,5,6.3,65.2,13.4,Success
+PRJ-0555,Hybrid,Government,Low,Medium,4,7.9,10.9,109.2,72.8,7,7.9,2,8.2,7,7.2,49.7,9.9,Success
+PRJ-0556,Waterfall,Manufacturing,High,Medium,14,2.7,5.4,481.3,78.2,8,5.9,2,8.6,2,5.0,81.1,5.6,Challenged
+PRJ-0557,Agile,Healthcare,Medium,Medium,5,2.8,6.8,18.8,85.4,8,4.0,7,8.3,1,6.5,83.2,0.4,Challenged
+PRJ-0558,Agile,Finance,Medium,Medium,11,7.2,3.2,49.4,92.5,9,5.0,5,7.4,5,4.0,71.7,4.7,Challenged
+PRJ-0559,Hybrid,Manufacturing,Low,Medium,16,5.3,9.5,204.9,30.0,9,6.5,5,7.6,3,7.8,83.1,0.1,Success
+PRJ-0560,Waterfall,Healthcare,Medium,Medium,9,4.4,37.6,125.9,60.3,8,4.7,3,7.2,2,4.4,43.8,5.4,Success
+PRJ-0561,Hybrid,IT/Software,Medium,High,3,7.7,16.2,107.8,81.8,8,7.3,2,3.6,3,9.3,79.2,6.6,Success
+PRJ-0562,Agile,Healthcare,High,High,4,4.0,37.1,34.6,66.5,8,7.4,3,3.4,7,3.3,34.1,3.4,Challenged
+PRJ-0563,Agile,Government,Low,Medium,14,5.0,16.9,49.9,70.9,7,6.0,4,4.6,1,5.4,34.2,0.0,Success
+PRJ-0564,Agile,Healthcare,Medium,Medium,6,9.0,18.5,312.6,75.3,9,,4,8.0,1,5.5,22.0,5.5,Success
+PRJ-0565,Agile,IT/Software,Medium,High,7,9.3,32.6,85.5,67.3,6,9.4,1,5.7,2,3.8,83.5,8.6,Success
+PRJ-0566,Waterfall,Education,High,Low,10,9.4,12.5,131.0,35.8,6,5.6,2,6.7,5,6.5,72.5,4.4,Success
+PRJ-0567,Agile,IT/Software,High,Medium,10,4.8,8.9,80.2,85.7,6,10.0,5,9.3,2,4.9,57.3,6.2,Challenged
+PRJ-0568,Waterfall,IT/Software,High,Medium,8,8.6,18.5,27.6,54.9,7,7.3,1,8.5,5,8.8,14.2,0.5,Success
+PRJ-0569,Kanban,IT/Software,High,High,6,,23.9,229.0,46.7,8,5.6,4,2.6,5,4.4,25.2,6.3,Challenged
+PRJ-0570,Agile,Finance,Very High,Low,6,3.2,7.5,148.9,88.1,10,6.9,4,7.8,3,6.8,58.4,4.8,Failed
+PRJ-0571,Waterfall,Education,Medium,Medium,11,0.5,6.5,902.9,74.7,9,2.0,3,6.6,2,5.8,49.7,2.0,Failed
+PRJ-0572,Hybrid,Healthcare,High,High,9,9.7,10.8,32.6,93.1,8,8.1,5,5.3,10,5.6,79.1,5.8,Success
+PRJ-0573,Agile,IT/Software,High,Medium,6,3.3,16.4,204.9,91.4,8,10.0,3,5.9,3,6.2,58.6,5.2,Challenged
+PRJ-0574,Waterfall,Government,Very High,Low,12,5.2,16.1,24.3,66.3,3,1.8,6,5.9,3,7.4,29.9,4.6,Failed
+PRJ-0575,Hybrid,Government,Very High,High,6,,4.2,105.4,86.7,9,5.4,2,4.1,10,2.2,62.2,1.0,Failed
+PRJ-0576,Kanban,Government,Medium,Medium,4,7.2,31.4,239.0,85.7,11,5.8,4,6.9,7,6.1,59.5,1.8,Success
+PRJ-0577,Agile,IT/Software,Medium,Medium,5,4.6,6.8,11.3,40.3,12,7.8,4,10.0,3,4.3,70.2,23.8,Success
+PRJ-0578,Kanban,Healthcare,Medium,Low,4,2.2,8.5,73.3,65.9,5,,4,8.3,3,4.5,57.1,2.8,Success
+PRJ-0579,Waterfall,Retail,High,Medium,6,6.6,5.8,51.3,92.6,8,6.8,3,2.9,1,6.5,61.3,0.3,Failed
+PRJ-0580,Agile,Education,Medium,Medium,13,1.9,48.0,44.6,88.1,11,,0,7.0,7,8.2,35.7,11.5,Success
+PRJ-0581,Waterfall,IT/Software,Medium,Low,4,3.4,11.5,132.3,90.3,12,6.3,0,7.0,5,9.1,73.4,0.9,Success
+PRJ-0582,Kanban,IT/Software,High,Low,8,0.5,6.0,276.1,73.6,2,6.9,3,4.7,2,4.8,45.1,2.6,Failed
+PRJ-0583,Waterfall,Healthcare,Medium,High,5,1.9,16.7,78.8,84.4,7,6.7,1,4.3,5,1.0,66.2,1.6,Failed
+PRJ-0584,Agile,Retail,Very High,Low,6,5.9,15.8,110.6,86.6,12,8.4,6,8.1,5,6.1,63.7,16.6,Failed
+PRJ-0585,Waterfall,Healthcare,Medium,Low,3,0.6,8.9,100.9,77.2,5,5.2,4,6.7,2,2.4,85.9,2.4,Failed
+PRJ-0586,Agile,Healthcare,Medium,Medium,6,1.8,16.5,90.2,73.6,7,7.6,6,5.6,3,6.9,51.9,6.2,Challenged
+PRJ-0587,Agile,IT/Software,Medium,High,6,5.5,6.1,30.3,76.4,6,3.5,1,7.6,2,4.2,49.1,4.6,Challenged
+PRJ-0588,Agile,Manufacturing,High,Low,9,4.1,7.4,272.7,91.5,8,5.4,5,10.0,5,6.7,65.4,0.2,Failed
+PRJ-0589,Agile,Government,Low,Medium,8,10.5,3.0,120.9,93.6,12,4.7,4,7.0,2,4.3,87.6,2.4,Success
+PRJ-0590,Agile,Finance,Medium,Low,4,10.1,4.5,133.6,67.3,9,6.2,4,7.0,5,3.7,76.2,2.5,Success
+PRJ-0591,Agile,Education,Very High,Low,12,3.3,29.5,40.2,74.3,12,5.4,2,6.5,2,3.7,68.4,22.9,Failed
+PRJ-0592,Waterfall,Retail,Medium,Low,8,6.9,26.7,56.9,73.7,8,8.3,2,5.8,1,6.8,49.3,8.4,Success
+PRJ-0593,Agile,IT/Software,High,High,8,7.4,10.4,75.5,83.5,8,4.2,4,8.0,2,3.4,77.5,9.7,Challenged
+PRJ-0594,Agile,Healthcare,High,Low,7,4.0,27.1,19.4,69.0,14,2.5,3,6.2,5,7.1,23.9,1.9,Challenged
+PRJ-0595,Hybrid,IT/Software,Medium,Low,5,1.8,9.1,16.6,59.5,9,3.3,6,7.4,2,9.6,50.9,2.0,Challenged
+PRJ-0596,Waterfall,Education,High,Medium,8,5.5,8.6,49.4,76.6,8,8.0,2,9.2,3,9.3,78.2,3.6,Success
+PRJ-0597,Hybrid,Healthcare,Medium,High,9,5.1,10.3,151.8,85.9,5,4.1,5,7.8,3,2.8,25.3,5.0,Challenged
+PRJ-0598,Agile,Manufacturing,High,Medium,3,4.4,9.3,46.8,54.4,2,6.8,2,4.2,5,3.3,70.5,6.5,Challenged
+PRJ-0599,Agile,Education,Medium,Medium,5,6.6,8.8,32.5,45.8,6,5.4,1,4.1,3,7.0,65.2,8.6,Success
+PRJ-0600,Agile,Finance,High,Low,6,3.6,19.8,39.9,78.2,7,7.6,2,8.8,2,3.9,60.5,10.3,Failed
+PRJ-0601,Agile,Retail,Low,Medium,8,2.6,10.9,57.1,89.3,8,5.5,5,6.3,2,7.2,73.8,0.1,Challenged
+PRJ-0602,Agile,Healthcare,High,Medium,13,5.8,15.3,63.2,84.7,5,10.0,3,7.0,2,2.6,39.6,8.0,Challenged
+PRJ-0603,Agile,IT/Software,Medium,Medium,5,6.5,18.5,784.9,65.4,8,9.8,9,5.1,3,5.9,83.1,4.7,Success
+PRJ-0604,Agile,Manufacturing,Medium,Medium,5,2.6,12.6,258.4,83.3,5,5.4,1,7.6,5,7.9,83.9,3.8,Success
+PRJ-0605,Agile,Education,Medium,Medium,5,7.8,5.6,250.8,47.1,6,5.1,3,9.9,2,2.9,26.1,5.0,Success
+PRJ-0606,Waterfall,Finance,Medium,Low,4,1.1,4.4,289.6,86.0,14,10.0,4,6.8,5,5.8,69.6,10.7,Challenged
+PRJ-0607,Agile,Government,High,Medium,6,4.1,10.9,33.2,48.9,5,3.8,1,,2,5.7,51.7,3.9,Challenged
+PRJ-0608,Agile,Retail,Medium,Low,10,4.9,9.0,26.5,36.9,4,5.9,3,8.7,2,7.2,50.2,0.9,Success
+PRJ-0609,Waterfall,IT/Software,Very High,High,4,3.9,10.5,29.8,43.7,12,6.0,2,9.5,3,4.7,61.4,2.9,Challenged
+PRJ-0610,Hybrid,Retail,Very High,High,9,4.1,9.9,341.9,90.5,6,6.0,1,5.3,2,3.1,57.4,12.9,Failed
+PRJ-0611,Agile,IT/Software,High,High,3,10.2,47.0,52.1,94.4,8,2.5,3,7.2,5,1.0,17.3,8.4,Failed
+PRJ-0612,Hybrid,IT/Software,Low,High,5,3.4,4.5,25.8,91.4,7,7.0,4,8.8,10,8.7,72.1,1.1,Success
+PRJ-0613,Waterfall,IT/Software,Medium,Medium,6,11.6,3.0,58.5,93.5,3,4.1,2,9.3,2,7.7,30.2,6.3,Success
+PRJ-0614,Agile,Government,High,High,17,6.6,12.2,70.9,38.3,9,8.9,1,5.7,3,6.0,77.3,1.5,Success
+PRJ-0615,Hybrid,Manufacturing,Medium,Medium,6,5.7,8.0,117.7,88.0,7,3.1,2,5.3,7,5.9,41.3,2.1,Failed
+PRJ-0616,Kanban,IT/Software,Low,Medium,3,6.7,12.1,115.7,72.5,7,6.1,5,6.2,2,6.9,90.5,3.2,Success
+PRJ-0617,Agile,Finance,High,Medium,3,11.8,14.2,39.3,67.9,7,1.6,2,5.9,3,7.9,55.2,2.9,Challenged
+PRJ-0618,Agile,Manufacturing,High,Medium,7,3.0,21.6,178.7,72.3,8,1.7,2,6.0,2,2.0,50.9,0.1,Failed
+PRJ-0619,Hybrid,IT/Software,High,High,10,2.7,4.0,47.5,88.4,9,4.3,0,7.2,3,2.4,77.2,7.4,Failed
+PRJ-0620,Hybrid,Government,Medium,Medium,8,3.6,7.1,77.0,60.5,8,4.6,1,,5,2.1,81.6,9.4,Success
+PRJ-0621,Agile,Government,High,Medium,8,5.6,12.9,178.9,96.8,13,8.9,1,9.3,5,5.3,70.5,3.8,Challenged
+PRJ-0622,Agile,Healthcare,Medium,High,13,1.2,15.8,47.4,61.6,9,5.9,0,5.8,3,6.4,65.1,0.9,Success
+PRJ-0623,Agile,Retail,Medium,Low,5,5.6,37.2,50.9,83.7,11,8.6,4,5.4,5,8.0,50.9,1.4,Success
+PRJ-0624,Waterfall,Finance,Very High,Medium,11,9.7,17.7,162.7,68.3,10,5.2,1,4.4,1,1.0,66.0,0.7,Failed
+PRJ-0625,Waterfall,Retail,Medium,High,3,5.9,9.6,38.2,94.7,6,7.2,6,8.8,10,3.3,57.2,0.9,Challenged
+PRJ-0626,Agile,Manufacturing,Medium,Medium,4,4.8,5.8,61.3,78.2,4,4.5,1,4.2,2,6.3,85.4,10.5,Success
+PRJ-0627,Waterfall,Manufacturing,Low,Medium,3,4.0,7.1,156.9,53.2,8,4.4,2,7.3,2,6.5,59.0,3.3,Success
+PRJ-0628,Hybrid,IT/Software,Very High,Low,6,7.7,7.0,702.1,74.8,10,2.4,3,7.8,7,5.6,73.3,0.6,Failed
+PRJ-0629,Agile,Government,High,Medium,7,3.4,14.8,164.9,65.2,4,6.7,4,1.3,5,,36.6,1.5,Failed
+PRJ-0630,Agile,Finance,High,High,7,10.1,11.6,144.4,74.1,11,6.5,0,4.1,5,4.6,52.5,14.9,Success
+PRJ-0631,Hybrid,IT/Software,High,Medium,7,10.3,4.5,153.1,80.0,11,7.6,5,5.8,2,5.7,59.7,3.6,Success
+PRJ-0632,Hybrid,IT/Software,Medium,Medium,4,6.1,7.7,30.8,65.5,6,6.4,6,9.9,5,2.6,79.8,3.6,Success
+PRJ-0633,Waterfall,Healthcare,Medium,Low,6,5.5,16.9,101.0,37.0,5,10.0,1,5.8,3,4.3,39.8,3.7,Success
+PRJ-0634,Waterfall,Healthcare,Medium,Low,3,8.1,12.3,87.4,71.1,12,6.4,2,5.6,5,3.2,48.6,0.6,Success
+PRJ-0635,Agile,Education,Low,High,14,8.2,14.0,124.2,61.8,8,8.0,1,5.2,10,7.0,49.7,17.6,Success
+PRJ-0636,Waterfall,Government,Medium,Medium,6,3.5,12.6,101.1,43.4,10,5.4,4,5.1,2,4.2,77.4,0.4,Success
+PRJ-0637,Waterfall,IT/Software,Very High,Medium,5,4.2,26.5,131.6,73.3,6,4.2,4,5.4,3,3.4,46.5,6.0,Failed
+PRJ-0638,Agile,Education,Low,Low,16,2.2,11.5,65.9,92.2,6,7.4,4,5.3,5,5.0,75.8,0.3,Success
+PRJ-0639,Agile,IT/Software,Medium,Medium,3,6.5,7.9,95.5,75.8,10,5.8,4,5.2,3,7.5,59.0,2.9,Success
+PRJ-0640,Agile,Government,Medium,High,4,7.2,5.8,26.4,70.6,5,7.7,7,5.2,1,6.0,15.0,11.5,Challenged
+PRJ-0641,Agile,Government,Medium,Medium,4,2.1,11.6,65.4,81.3,9,6.7,4,5.8,2,8.2,66.9,7.3,Challenged
+PRJ-0642,Agile,Healthcare,Very High,Low,7,4.4,2.3,361.7,79.2,10,4.4,3,8.2,3,,49.9,2.0,Failed
+PRJ-0643,Agile,Education,Medium,Medium,9,2.1,8.9,123.8,72.9,13,8.1,8,4.5,2,4.5,72.2,4.0,Success
+PRJ-0644,Agile,Finance,Medium,High,10,3.3,8.8,88.2,73.1,4,4.3,5,5.3,2,6.3,49.5,0.9,Challenged
+PRJ-0645,Agile,Healthcare,High,Medium,26,6.9,4.4,599.5,50.9,6,7.3,4,5.6,2,8.2,44.3,15.6,Success
+PRJ-0646,Hybrid,Government,Medium,High,3,3.7,5.7,23.1,85.5,9,8.6,6,6.5,2,5.0,58.3,6.2,Success
+PRJ-0647,Waterfall,Healthcare,Medium,Medium,10,4.7,16.2,29.7,78.9,9,5.2,3,5.1,1,6.5,35.5,2.3,Failed
+PRJ-0648,Hybrid,Finance,Medium,High,5,1.4,11.5,499.1,35.7,9,8.3,3,10.0,2,4.2,20.2,1.9,Success
+PRJ-0649,Hybrid,Healthcare,High,Medium,5,6.0,10.6,94.3,90.7,6,6.8,1,7.5,7,5.5,56.7,1.4,Challenged
+PRJ-0650,Waterfall,Government,Very High,Low,5,5.4,12.0,70.6,90.5,5,7.7,3,8.3,1,5.5,22.3,7.7,Failed
+PRJ-0651,Agile,Finance,High,Medium,4,3.7,10.5,27.1,74.4,10,4.3,3,6.9,5,7.3,31.6,2.9,Failed
+PRJ-0652,Waterfall,IT/Software,Medium,Low,17,5.0,21.0,140.9,90.3,11,6.4,4,9.0,5,5.2,59.5,2.0,Success
+PRJ-0653,Waterfall,Education,High,High,11,6.0,10.7,155.2,63.1,9,3.2,1,4.4,3,6.4,42.4,11.8,Challenged
+PRJ-0654,Hybrid,Government,Medium,High,7,3.5,4.2,30.1,40.1,10,9.4,4,5.5,2,6.8,29.6,0.8,Success
+PRJ-0655,Waterfall,IT/Software,Low,Medium,14,1.8,26.5,78.2,91.7,5,2.0,2,5.0,7,4.4,46.2,1.5,Challenged
+PRJ-0656,Agile,IT/Software,Medium,Medium,3,10.0,12.5,64.4,88.7,8,5.3,2,6.2,3,5.2,65.9,2.1,Success
+PRJ-0657,Agile,IT/Software,Medium,Low,3,3.9,7.0,116.3,57.4,6,4.1,5,9.4,2,6.9,53.2,1.5,Challenged
+PRJ-0658,Agile,Finance,High,High,3,5.3,4.7,29.4,69.2,9,7.3,1,10.0,3,9.7,85.1,4.4,Success
+PRJ-0659,Waterfall,Healthcare,High,Medium,5,8.0,12.6,314.8,84.1,11,9.8,1,8.2,2,3.5,59.9,4.6,Success
+PRJ-0660,Waterfall,Education,Very High,Low,8,14.3,9.3,224.9,69.1,5,7.3,0,6.3,3,7.1,58.7,0.3,Challenged
+PRJ-0661,Agile,Manufacturing,High,Medium,7,2.4,25.6,62.6,74.1,11,10.0,2,8.5,3,8.4,31.9,0.8,Success
+PRJ-0662,Kanban,Manufacturing,High,Low,7,6.6,8.1,72.5,82.4,11,3.2,5,9.2,3,6.2,68.0,1.1,Challenged
+PRJ-0663,Waterfall,Finance,Low,Medium,3,3.7,6.0,78.5,84.7,8,3.4,2,8.6,5,4.2,63.0,0.4,Challenged
+PRJ-0664,Agile,Government,Low,Medium,11,4.2,17.1,41.3,83.3,5,4.2,2,6.3,7,5.9,38.6,0.7,Success
+PRJ-0665,Agile,Healthcare,High,Low,8,3.7,17.4,57.8,94.1,10,6.2,1,6.3,2,4.1,65.6,1.4,Challenged
+PRJ-0666,Agile,Retail,Medium,High,10,2.7,11.0,68.7,86.5,6,3.9,2,5.3,3,5.0,49.3,2.1,Challenged
+PRJ-0667,Agile,Manufacturing,High,Low,3,5.4,15.0,451.6,83.9,7,4.5,2,6.1,5,6.8,73.2,7.8,Challenged
+PRJ-0668,Agile,IT/Software,Medium,Low,8,1.8,9.8,232.0,75.3,5,7.2,4,5.1,3,5.9,68.3,1.2,Challenged
+PRJ-0669,Agile,Manufacturing,Low,Low,4,7.9,11.5,229.2,93.6,7,3.5,3,6.4,3,6.4,42.4,5.5,Success
+PRJ-0670,Agile,Finance,Medium,High,6,5.6,20.1,130.3,80.5,10,3.7,1,6.5,5,3.7,39.2,0.3,Success
+PRJ-0671,Agile,Manufacturing,Medium,Medium,9,6.6,14.5,29.4,83.9,12,5.2,1,4.9,7,4.8,84.6,5.4,Success
+PRJ-0672,Hybrid,IT/Software,Low,Medium,7,4.3,9.0,86.4,69.3,8,5.4,2,10.0,3,7.2,89.7,7.9,Success
+PRJ-0673,Agile,IT/Software,High,Low,4,4.6,22.5,237.6,80.0,6,8.0,6,7.0,2,2.7,39.2,4.6,Challenged
+PRJ-0674,Waterfall,Government,Low,Low,7,6.2,2.4,25.6,85.6,10,4.2,5,8.8,3,3.3,35.7,1.1,Success
+PRJ-0675,Waterfall,IT/Software,High,Medium,3,2.6,34.2,170.1,82.5,5,4.6,1,8.7,3,5.4,58.3,2.0,Failed
+PRJ-0676,Kanban,Government,Medium,High,13,4.6,3.6,918.4,42.5,2,7.2,1,10.0,3,5.0,34.4,8.2,Success
+PRJ-0677,Agile,IT/Software,Medium,High,6,3.4,6.8,260.3,76.2,5,7.6,4,4.9,2,7.5,60.6,2.8,Success
+PRJ-0678,Agile,Manufacturing,Medium,Low,12,3.3,9.7,370.2,75.2,5,8.9,2,5.5,3,1.2,35.8,1.5,Success
+PRJ-0679,Kanban,Manufacturing,High,Medium,5,0.5,9.1,112.0,58.0,12,6.9,1,,3,5.8,48.1,13.5,Failed
+PRJ-0680,Hybrid,Healthcare,Medium,High,5,8.8,18.2,237.0,80.2,15,6.3,2,3.6,2,8.7,66.4,5.1,Success
+PRJ-0681,Hybrid,Finance,High,Medium,5,3.8,5.3,43.9,92.9,9,7.2,4,4.7,7,6.7,58.8,8.2,Failed
+PRJ-0682,Agile,IT/Software,Low,High,11,8.4,11.7,199.5,59.5,7,5.5,0,6.2,7,2.9,79.7,0.1,Success
+PRJ-0683,Agile,IT/Software,High,Low,5,8.2,7.1,173.2,90.9,9,5.5,4,6.3,5,10.0,60.7,2.1,Challenged
+PRJ-0684,Hybrid,Finance,Medium,High,10,2.3,11.9,120.3,82.5,11,2.5,1,10.0,3,4.9,58.3,3.1,Challenged
+PRJ-0685,Kanban,Manufacturing,High,High,6,2.8,9.6,335.6,91.1,6,7.8,3,7.4,3,1.1,63.7,4.4,Failed
+PRJ-0686,Waterfall,Retail,High,High,3,11.9,10.5,52.5,51.2,7,6.4,6,8.2,5,7.6,41.9,1.1,Success
+PRJ-0687,Waterfall,Government,Very High,Medium,5,9.9,7.2,74.7,72.7,5,7.6,6,6.8,3,4.4,65.1,3.4,Challenged
+PRJ-0688,Agile,Education,Medium,Medium,4,5.4,7.3,99.0,75.9,11,1.0,3,4.1,3,9.7,79.4,5.8,Success
+PRJ-0689,Hybrid,Education,Low,High,7,6.1,11.9,32.1,93.3,5,5.9,4,7.0,2,7.4,55.1,2.1,Success
+PRJ-0690,Agile,Manufacturing,Low,Medium,4,3.9,17.6,112.9,89.9,7,4.3,4,3.6,3,10.0,74.4,5.9,Success
+PRJ-0691,Agile,IT/Software,High,Medium,11,6.6,7.0,16.1,66.8,9,9.0,4,6.2,7,3.9,35.9,2.5,Success
+PRJ-0692,Waterfall,Retail,High,High,7,3.7,5.9,256.5,71.6,7,7.2,2,7.7,1,8.6,48.6,3.2,Challenged
+PRJ-0693,Waterfall,Manufacturing,High,High,6,0.5,14.4,94.3,81.8,6,6.5,7,5.4,2,4.4,59.4,0.7,Failed
+PRJ-0694,Agile,Healthcare,Medium,High,10,2.2,9.8,53.5,79.7,10,5.1,2,6.8,3,6.7,62.7,5.3,Success
+PRJ-0695,Agile,IT/Software,Medium,Low,11,5.6,16.4,39.1,68.1,2,6.8,4,5.4,5,6.3,25.9,1.3,Success
+PRJ-0696,Waterfall,Finance,Low,High,7,2.7,5.8,71.2,71.3,10,4.1,2,4.5,1,8.8,45.0,8.8,Success
+PRJ-0697,Agile,Healthcare,Very High,High,5,5.3,3.4,179.2,82.1,8,5.8,5,7.4,7,7.6,59.9,4.0,Failed
+PRJ-0698,Waterfall,Government,High,Low,3,2.8,7.2,155.7,74.6,10,4.8,2,8.4,1,5.1,44.9,4.1,Failed
+PRJ-0699,Agile,Healthcare,Very High,Medium,5,3.5,6.3,44.5,68.2,5,10.0,4,8.4,7,8.2,70.1,12.2,Challenged
+PRJ-0700,Waterfall,Finance,Medium,Medium,5,7.6,9.5,38.6,68.6,9,8.9,3,6.1,1,5.8,34.8,0.9,Success
+PRJ-0701,Waterfall,Retail,High,Medium,7,6.1,6.8,173.6,60.2,11,8.1,2,2.6,2,7.4,68.9,3.8,Success
+PRJ-0702,Agile,IT/Software,High,High,6,5.5,15.6,43.7,68.1,6,3.0,4,6.7,5,6.6,50.0,2.4,Challenged
+PRJ-0703,Agile,Finance,Medium,Medium,10,7.7,8.4,95.6,63.4,4,7.7,3,8.8,7,5.6,80.2,17.0,Success
+PRJ-0704,Agile,IT/Software,High,High,5,6.7,10.9,101.9,74.1,9,6.4,0,4.1,10,3.4,54.5,7.9,Success
+PRJ-0705,Agile,Education,Very High,High,7,9.1,11.0,123.0,54.7,3,8.4,3,9.7,2,6.4,31.9,7.1,Success
+PRJ-0706,Kanban,Retail,Very High,Medium,13,4.4,11.2,212.4,92.0,2,6.6,4,2.8,3,4.6,87.7,1.1,Failed
+PRJ-0707,Agile,IT/Software,High,High,8,4.4,9.8,25.5,52.8,10,6.0,4,7.2,1,3.5,52.7,1.4,Challenged
+PRJ-0708,Hybrid,Government,Medium,Medium,7,2.2,13.5,13.3,75.3,7,6.5,2,8.0,2,7.7,55.5,0.1,Success
+PRJ-0709,Agile,IT/Software,Medium,High,5,4.4,6.2,51.0,83.9,10,2.4,4,9.1,2,4.7,38.6,5.1,Challenged
+PRJ-0710,Hybrid,Retail,Very High,Low,5,7.9,23.1,545.4,79.9,6,4.5,6,7.3,1,2.4,72.1,2.3,Challenged
+PRJ-0711,Hybrid,Education,Low,High,4,8.7,8.7,680.1,57.2,10,6.7,4,5.9,7,6.0,24.3,1.9,Success
+PRJ-0712,Waterfall,Government,High,Low,5,7.9,4.5,561.8,67.6,5,8.3,2,6.8,2,5.7,80.2,5.1,Success
+PRJ-0713,Waterfall,IT/Software,High,Medium,10,1.0,11.2,74.2,45.2,11,4.9,5,5.3,3,5.9,69.3,8.8,Challenged
+PRJ-0714,Waterfall,Retail,High,High,6,8.2,6.0,15.1,64.9,7,5.9,3,2.9,3,5.9,56.7,0.7,Challenged
+PRJ-0715,Agile,Education,Very High,Medium,3,0.9,14.9,10.0,74.1,9,2.8,4,,2,4.0,40.9,12.5,Failed
+PRJ-0716,Kanban,Finance,Medium,Medium,17,,37.6,48.7,71.0,8,8.9,3,7.4,10,5.2,66.9,0.2,Success
+PRJ-0717,Hybrid,Government,Medium,Medium,8,4.6,6.2,73.8,69.5,7,8.2,4,8.3,2,8.1,74.7,0.5,Success
+PRJ-0718,Kanban,IT/Software,Low,High,3,7.3,12.2,330.5,81.9,4,7.3,1,5.6,7,7.7,59.4,9.1,Success
+PRJ-0719,Agile,Government,Medium,Low,5,2.2,3.5,214.4,55.0,10,6.8,5,9.2,7,5.3,76.0,3.4,Success
+PRJ-0720,Hybrid,IT/Software,Medium,Low,7,,13.1,113.0,81.2,9,9.1,8,6.2,7,7.2,73.8,14.0,Success
+PRJ-0721,Kanban,Education,Medium,Medium,17,1.8,5.9,37.0,39.0,8,4.4,2,7.4,5,6.2,68.3,3.1,Success
+PRJ-0722,Agile,Healthcare,High,Medium,4,3.8,6.9,34.4,89.2,10,4.2,4,7.8,2,5.3,54.3,13.0,Failed
+PRJ-0723,Agile,IT/Software,Very High,Low,12,3.0,5.2,116.1,57.9,8,8.1,4,6.6,2,8.5,79.1,1.4,Success
+PRJ-0724,Hybrid,IT/Software,Medium,Medium,14,1.1,15.5,180.7,97.0,17,8.0,4,6.3,3,4.2,39.1,4.8,Challenged
+PRJ-0725,Waterfall,IT/Software,Medium,Medium,5,5.7,18.3,133.2,81.1,14,3.6,4,9.3,3,6.6,42.8,26.0,Failed
+PRJ-0726,Hybrid,Healthcare,Very High,Low,6,10.0,10.1,32.0,74.6,11,4.9,3,3.4,5,2.7,44.1,2.4,Failed
+PRJ-0727,Agile,Finance,Low,Medium,4,12.2,5.9,172.5,77.3,10,9.4,4,6.6,5,6.7,84.4,0.0,Success
+PRJ-0728,Hybrid,Healthcare,Low,High,6,5.7,25.9,137.8,76.9,14,6.8,3,3.2,2,4.7,53.8,0.3,Success
+PRJ-0729,Agile,IT/Software,Medium,Low,7,8.3,6.4,30.9,65.0,6,7.6,2,3.3,1,5.2,31.9,9.8,Success
+PRJ-0730,Agile,IT/Software,High,Medium,10,6.1,2.7,41.1,46.6,10,3.7,1,6.4,2,5.4,47.9,3.4,Success
+PRJ-0731,Agile,Education,Medium,Medium,12,6.7,13.1,179.2,74.5,7,7.3,0,5.6,3,1.6,52.0,3.8,Success
+PRJ-0732,Hybrid,IT/Software,Very High,Medium,5,4.6,5.1,71.2,79.8,5,3.2,2,10.0,1,2.8,48.2,8.0,Failed
+PRJ-0733,Hybrid,Retail,Medium,High,3,6.0,18.1,441.0,48.8,4,2.0,4,6.0,5,7.7,79.8,8.3,Success
+PRJ-0734,Waterfall,Government,High,Medium,7,6.8,7.9,148.6,79.8,9,7.5,1,8.5,5,6.2,65.2,3.2,Challenged
+PRJ-0735,Agile,Manufacturing,Medium,Medium,8,4.1,14.3,55.3,84.2,2,8.9,1,6.6,2,8.9,49.8,9.8,Success
+PRJ-0736,Hybrid,Healthcare,Medium,Low,8,5.3,23.1,89.1,75.8,5,5.5,1,4.3,3,3.3,44.4,3.2,Success
+PRJ-0737,Agile,Government,High,Medium,6,5.4,4.8,95.9,58.8,6,4.9,3,3.3,3,7.7,66.5,5.6,Success
+PRJ-0738,Hybrid,IT/Software,High,Medium,7,7.6,7.1,43.4,57.3,7,9.4,1,4.0,3,6.9,60.1,0.2,Success
+PRJ-0739,Waterfall,IT/Software,High,Low,15,2.8,9.5,36.1,70.1,4,5.6,5,7.1,10,8.3,28.9,0.7,Failed
+PRJ-0740,Agile,IT/Software,High,Medium,8,5.4,25.1,181.5,59.4,5,5.9,1,9.4,2,5.8,44.7,9.5,Success
+PRJ-0741,Waterfall,Education,Very High,High,6,10.3,6.7,209.6,72.1,8,9.4,2,4.9,3,6.2,18.8,1.9,Challenged
+PRJ-0742,Agile,IT/Software,High,Medium,5,8.4,7.0,164.6,81.5,4,5.3,4,8.0,7,4.2,78.6,2.0,Challenged
+PRJ-0743,Hybrid,Healthcare,High,Medium,6,8.9,13.3,409.7,49.9,5,4.7,0,6.2,3,5.5,43.3,5.4,Success
+PRJ-0744,Waterfall,Retail,Low,High,16,5.6,7.1,52.4,39.8,7,7.6,5,4.6,3,5.0,73.5,4.5,Success
+PRJ-0745,Agile,Government,Low,High,6,6.3,10.9,480.2,85.7,11,4.6,2,7.1,5,3.3,55.9,0.4,Success
+PRJ-0746,Hybrid,Healthcare,Medium,Medium,7,8.0,3.9,36.6,69.1,11,5.7,2,9.4,5,6.3,54.5,7.3,Success
+PRJ-0747,Agile,IT/Software,High,High,5,9.4,37.7,32.7,89.5,3,3.4,6,6.4,1,7.9,62.1,4.8,Challenged
+PRJ-0748,Waterfall,Government,Medium,High,12,0.6,4.4,15.5,78.3,10,6.4,4,8.0,3,8.4,28.7,9.7,Challenged
+PRJ-0749,Kanban,Healthcare,Medium,Medium,19,2.2,8.2,57.6,62.1,8,6.1,3,7.1,2,,74.5,3.8,Success
+PRJ-0750,Waterfall,IT/Software,Very High,Medium,9,8.8,9.8,54.4,64.1,9,7.9,1,7.1,3,5.9,37.9,2.7,Challenged
+PRJ-0751,Agile,IT/Software,Very High,Medium,7,4.8,31.4,152.3,66.6,8,7.7,3,5.1,3,5.7,63.0,2.3,Success
+PRJ-0752,Kanban,Retail,Very High,High,7,3.8,4.5,114.9,56.7,4,,2,7.4,5,8.9,69.8,0.0,Challenged
+PRJ-0753,Waterfall,Manufacturing,Medium,Medium,3,2.4,32.8,27.3,72.7,5,6.8,5,3.9,5,9.6,42.7,0.2,Success
+PRJ-0754,Agile,Government,High,Low,10,4.1,15.7,60.8,38.1,8,5.9,1,7.2,2,3.4,63.9,0.7,Success
+PRJ-0755,Agile,Government,Medium,High,7,2.0,12.8,62.1,85.2,8,7.2,3,9.0,2,7.0,82.4,13.3,Challenged
+PRJ-0756,Hybrid,Healthcare,Medium,Medium,9,10.7,5.5,15.2,91.7,10,3.8,4,9.7,3,7.1,69.7,10.6,Success
+PRJ-0757,Waterfall,Healthcare,Medium,Low,5,5.4,14.1,33.8,79.7,7,1.3,3,4.6,2,5.6,75.9,3.4,Challenged
+PRJ-0758,Waterfall,Finance,Medium,Medium,6,5.4,6.5,41.6,77.8,6,8.3,3,7.3,5,3.5,79.6,1.0,Success
+PRJ-0759,Hybrid,Finance,Medium,Medium,6,7.0,21.3,377.5,52.1,5,7.3,2,5.2,3,7.4,41.5,0.8,Success
+PRJ-0760,Hybrid,Finance,High,High,12,7.9,5.6,109.0,72.3,9,5.7,3,6.8,2,8.4,48.7,1.5,Success
+PRJ-0761,Agile,Education,Low,Low,6,7.9,9.3,174.5,77.7,8,8.1,6,10.0,7,4.9,48.6,12.0,Success
+PRJ-0762,Agile,Manufacturing,High,High,20,8.2,7.1,20.1,72.6,13,4.5,3,8.1,3,8.4,82.6,3.7,Success
+PRJ-0763,Agile,Government,High,Medium,9,3.9,5.5,297.1,82.3,7,4.6,3,5.3,2,6.0,49.8,8.1,Challenged
+PRJ-0764,Hybrid,Finance,Medium,Low,3,4.8,15.6,330.7,78.7,8,4.3,6,5.2,2,8.8,51.5,3.5,Challenged
+PRJ-0765,Agile,Manufacturing,Medium,High,6,7.4,13.8,12.2,93.0,8,7.1,6,6.5,3,8.8,44.6,4.7,Success
+PRJ-0766,Waterfall,Manufacturing,Medium,Medium,5,4.2,20.6,44.5,92.7,6,2.8,3,6.7,2,6.0,60.1,4.7,Failed
+PRJ-0767,Hybrid,Healthcare,High,Medium,3,5.5,3.4,147.8,86.7,12,4.5,3,6.7,7,6.8,73.3,0.2,Challenged
+PRJ-0768,Hybrid,Education,Medium,Medium,16,6.5,18.9,171.5,46.6,9,6.6,4,3.8,3,4.6,62.3,2.9,Success
+PRJ-0769,Agile,IT/Software,Medium,High,10,7.5,44.8,45.7,79.4,9,3.6,4,10.0,7,2.8,52.2,10.0,Success
+PRJ-0770,Hybrid,Healthcare,Low,Medium,9,1.1,7.6,66.3,71.4,7,4.7,2,10.0,2,6.5,54.4,3.4,Success
+PRJ-0771,Agile,IT/Software,High,Low,8,7.3,31.1,49.5,51.0,10,1.6,0,7.4,5,3.1,18.1,2.9,Challenged
+PRJ-0772,Hybrid,Finance,Very High,Low,3,4.9,8.5,100.5,85.3,10,7.2,1,4.9,7,10.0,36.8,3.7,Failed
+PRJ-0773,Agile,Healthcare,Medium,Medium,5,7.3,4.4,298.0,92.3,8,4.6,5,5.4,2,8.3,55.3,2.4,Challenged
+PRJ-0774,Agile,Manufacturing,High,High,11,7.4,8.3,41.6,71.5,6,3.8,1,4.8,2,5.7,54.3,3.6,Challenged
+PRJ-0775,Hybrid,Retail,High,Medium,4,9.5,18.7,244.9,82.4,10,3.4,5,4.6,3,,43.3,0.7,Challenged
+PRJ-0776,Agile,Manufacturing,Very High,Low,3,8.9,6.0,41.2,96.1,7,5.2,3,5.4,10,4.7,64.9,17.2,Failed
+PRJ-0777,Agile,Education,High,Low,6,8.9,7.0,38.6,65.6,15,2.8,4,7.3,3,5.2,48.3,0.2,Success
+PRJ-0778,Hybrid,Healthcare,High,Medium,6,9.1,14.2,204.1,84.4,5,,2,6.7,3,5.2,49.2,3.3,Success
+PRJ-0779,Hybrid,Manufacturing,High,High,7,6.2,10.0,226.3,56.9,10,1.2,4,9.2,5,5.9,43.4,1.2,Challenged
+PRJ-0780,Waterfall,IT/Software,Very High,Medium,10,5.6,14.2,210.9,69.8,5,5.1,8,3.8,1,5.4,69.7,0.3,Failed
+PRJ-0781,Hybrid,IT/Software,Medium,High,10,7.7,11.5,24.1,59.8,7,6.2,0,4.9,3,6.9,65.7,5.3,Success
+PRJ-0782,Waterfall,Finance,Medium,Medium,8,7.3,13.3,56.5,94.8,3,4.4,5,2.9,1,4.0,45.3,21.1,Failed
+PRJ-0783,Agile,Healthcare,Low,Low,13,4.7,7.7,205.0,37.3,6,6.4,0,6.8,2,6.3,32.6,6.9,Success
+PRJ-0784,Agile,IT/Software,High,High,3,6.5,11.5,93.8,60.4,8,4.4,4,9.4,5,4.9,59.0,1.5,Success
+PRJ-0785,Agile,IT/Software,High,Medium,9,5.4,5.7,30.8,39.6,5,9.1,2,5.6,5,6.1,52.9,3.4,Success
+PRJ-0786,Kanban,IT/Software,Low,High,10,3.4,21.6,142.4,34.7,4,3.8,5,9.0,10,3.8,33.2,0.3,Success
+PRJ-0787,Waterfall,Retail,High,High,3,8.7,6.8,44.0,64.2,8,1.3,1,7.7,2,4.3,51.5,3.8,Challenged
+PRJ-0788,Waterfall,Finance,Medium,Low,3,5.6,19.6,541.6,79.7,8,3.4,1,8.1,3,10.0,79.7,0.5,Success
+PRJ-0789,Waterfall,Healthcare,Low,Low,5,10.6,8.7,421.9,70.6,5,6.8,2,7.6,5,4.2,34.5,7.9,Success
+PRJ-0790,Kanban,IT/Software,Very High,High,5,1.4,11.3,164.7,63.5,7,5.8,4,9.7,2,7.0,30.4,0.3,Failed
+PRJ-0791,Agile,Manufacturing,Medium,Medium,10,4.1,7.4,351.1,85.5,8,7.5,1,6.1,2,4.9,64.6,0.0,Success
+PRJ-0792,Waterfall,IT/Software,Low,Low,5,,5.4,96.0,87.0,10,7.0,2,7.7,3,4.0,70.5,9.9,Success
+PRJ-0793,Waterfall,IT/Software,High,Low,4,8.3,3.5,193.5,91.1,7,4.7,5,9.8,3,6.1,63.8,14.3,Failed
+PRJ-0794,Waterfall,Healthcare,High,Low,5,6.5,5.3,394.5,79.9,7,5.0,5,4.7,10,4.3,48.4,0.5,Failed
+PRJ-0795,Agile,IT/Software,Low,High,12,6.3,8.2,115.1,68.4,2,5.2,4,6.1,3,7.0,61.7,1.6,Success
+PRJ-0796,Hybrid,IT/Software,High,Low,7,2.7,11.3,69.7,44.8,8,9.8,1,7.5,7,5.8,91.4,6.8,Success
+PRJ-0797,Kanban,IT/Software,High,Medium,6,2.6,18.3,16.4,95.6,8,7.4,3,5.0,7,8.7,55.4,3.9,Failed
+PRJ-0798,Waterfall,IT/Software,Low,Medium,6,6.3,7.6,82.8,82.4,8,9.8,4,4.9,2,3.4,71.4,14.9,Success
+PRJ-0799,Hybrid,IT/Software,Medium,Medium,14,2.1,5.9,205.1,90.2,7,7.7,2,10.0,5,6.6,33.5,2.5,Failed
+PRJ-0800,Kanban,Finance,High,Low,5,4.2,4.2,231.7,77.2,4,,2,5.0,2,6.7,27.2,0.0,Challenged
+PRJ-0801,Hybrid,Government,Medium,High,14,6.8,13.3,149.1,87.7,7,4.0,2,5.8,1,4.0,80.5,0.1,Challenged
+PRJ-0802,Agile,Healthcare,Very High,Low,8,3.0,22.9,52.4,47.7,9,6.4,2,6.9,7,4.7,65.2,4.2,Challenged
+PRJ-0803,Waterfall,Healthcare,High,High,6,9.5,21.3,12.5,85.6,13,5.9,2,7.3,2,3.2,49.0,7.0,Challenged
+PRJ-0804,Waterfall,IT/Software,Very High,High,25,,15.3,54.9,74.6,6,5.8,4,5.5,2,2.9,33.8,7.8,Failed
+PRJ-0805,Waterfall,Retail,Medium,Medium,4,1.6,14.6,66.4,77.1,8,5.6,1,6.1,2,5.8,31.3,12.1,Challenged
+PRJ-0806,Hybrid,Finance,Very High,Medium,6,3.2,27.6,65.8,84.1,10,1.9,2,4.7,2,7.6,81.2,1.3,Failed
+PRJ-0807,Kanban,IT/Software,Medium,Medium,3,0.5,12.2,167.1,67.7,3,8.5,5,5.5,3,5.7,66.7,6.7,Success
+PRJ-0808,Kanban,Manufacturing,Medium,Medium,11,3.5,14.7,655.7,84.6,7,5.9,5,7.8,3,5.8,71.7,8.8,Challenged
+PRJ-0809,Waterfall,IT/Software,Low,High,17,7.4,8.2,101.9,58.0,7,3.2,3,8.1,3,3.4,59.8,9.0,Success
+PRJ-0810,Agile,Finance,Low,High,17,4.5,4.4,72.5,68.9,14,7.0,1,8.3,7,1.8,84.3,2.7,Success
+PRJ-0811,Kanban,Healthcare,High,Medium,13,6.7,6.6,69.5,46.2,7,4.3,3,6.5,2,6.7,82.3,4.9,Success
+PRJ-0812,Hybrid,Government,Medium,Medium,6,1.7,9.9,101.9,59.1,13,7.1,2,6.1,1,4.7,68.9,4.0,Success
+PRJ-0813,Agile,Healthcare,Medium,High,6,7.5,10.3,39.3,66.3,4,,1,4.1,2,2.4,49.0,4.6,Success
+PRJ-0814,Kanban,Education,High,High,3,4.1,31.7,101.5,91.8,5,,3,5.9,5,4.9,81.8,1.7,Challenged
+PRJ-0815,Hybrid,Retail,Medium,Medium,20,5.5,10.5,141.3,59.5,9,5.7,7,6.8,3,6.5,42.1,5.7,Success
+PRJ-0816,Waterfall,IT/Software,High,Medium,9,5.3,20.2,111.0,55.7,13,5.2,3,8.5,10,6.8,71.5,6.2,Challenged
+PRJ-0817,Waterfall,IT/Software,Medium,Medium,5,2.3,7.7,142.2,77.1,10,4.7,3,3.0,5,6.4,80.7,1.1,Success
+PRJ-0818,Agile,Finance,High,High,14,2.6,8.3,138.9,49.9,8,4.6,5,5.9,2,4.6,73.3,2.9,Success
+PRJ-0819,Agile,Finance,High,Low,4,7.9,4.5,15.3,49.4,7,6.0,3,2.4,2,7.2,50.3,2.7,Success
+PRJ-0820,Agile,Finance,Medium,Medium,9,6.5,6.4,170.2,86.7,5,5.6,1,3.6,3,6.0,77.2,6.9,Success
+PRJ-0821,Hybrid,Retail,Medium,Medium,6,8.1,13.7,46.0,70.3,8,4.3,5,8.9,5,4.2,59.2,5.5,Success
+PRJ-0822,Agile,Education,Medium,Medium,10,6.3,10.0,30.1,89.2,7,3.7,2,4.2,2,3.8,24.7,3.2,Challenged
+PRJ-0823,Agile,Manufacturing,High,Medium,7,5.9,17.6,29.8,54.0,13,5.8,1,6.7,3,6.4,55.6,5.3,Success
+PRJ-0824,Agile,Finance,Medium,High,3,1.2,11.1,138.9,70.7,10,5.1,4,8.3,7,7.7,77.6,1.5,Success
+PRJ-0825,Waterfall,Government,Medium,Low,7,4.8,8.1,72.1,72.2,5,3.7,3,5.7,5,7.2,62.9,1.3,Challenged
+PRJ-0826,Kanban,Retail,Low,Medium,12,,36.2,16.7,70.9,10,7.7,2,4.3,5,6.3,76.3,1.4,Success
+PRJ-0827,Agile,Government,Medium,Low,7,10.4,9.4,145.2,82.7,13,9.5,4,6.7,5,7.3,58.3,0.1,Success
+PRJ-0828,Agile,IT/Software,Medium,Low,10,7.2,20.0,21.3,71.6,7,7.9,0,9.3,2,10.0,38.5,5.9,Success
+PRJ-0829,Hybrid,Manufacturing,High,Medium,4,9.3,7.8,103.5,97.3,8,4.6,2,8.3,2,6.6,39.1,21.3,Challenged
+PRJ-0830,Waterfall,IT/Software,Medium,Medium,7,7.0,15.3,114.3,81.7,4,5.9,3,6.1,1,6.3,30.7,1.8,Challenged
+PRJ-0831,Agile,IT/Software,Medium,Medium,5,3.7,17.4,218.2,79.4,9,9.1,3,5.5,2,7.1,33.3,13.3,Challenged
+PRJ-0832,Waterfall,IT/Software,High,Medium,10,5.8,11.3,534.7,49.7,6,3.7,2,8.6,7,7.5,88.6,4.7,Challenged
+PRJ-0833,Agile,Manufacturing,High,Low,7,6.1,2.4,23.0,30.0,10,7.6,3,3.9,2,3.3,55.7,1.3,Success
+PRJ-0834,Agile,Manufacturing,Medium,Medium,10,3.2,10.1,85.4,81.4,7,3.1,3,8.2,5,6.4,58.4,0.1,Challenged
+PRJ-0835,Waterfall,IT/Software,Medium,High,12,4.5,20.9,68.3,82.8,8,9.4,3,5.5,5,8.0,74.6,6.4,Challenged
+PRJ-0836,Waterfall,Finance,Medium,High,10,5.0,13.7,138.9,70.7,6,5.1,2,3.8,3,9.5,33.6,6.0,Challenged
+PRJ-0837,Kanban,Healthcare,Very High,Medium,8,9.5,13.0,111.7,76.5,8,10.0,1,3.3,3,6.0,65.1,1.3,Success
+PRJ-0838,Agile,Finance,Low,Medium,4,0.5,3.5,63.3,83.4,13,9.5,6,9.4,3,5.1,51.9,2.0,Success
+PRJ-0839,Waterfall,IT/Software,Very High,High,7,8.5,6.5,57.9,34.7,4,5.8,3,6.1,3,6.3,25.1,11.4,Success
+PRJ-0840,Waterfall,Finance,High,Low,5,3.2,12.8,29.5,77.7,8,4.6,1,4.9,7,4.7,88.2,0.9,Challenged
+PRJ-0841,Agile,Education,High,High,6,2.1,12.8,241.7,71.6,2,6.4,3,6.4,1,9.1,80.6,9.0,Failed
+PRJ-0842,Hybrid,IT/Software,Low,High,6,8.4,20.7,142.5,56.5,7,5.6,5,5.5,1,7.0,60.8,0.9,Success
+PRJ-0843,Agile,IT/Software,Medium,Low,4,7.3,9.1,225.4,81.1,7,5.2,0,5.5,3,5.9,71.0,3.3,Success
+PRJ-0844,Kanban,Finance,Medium,Low,3,8.6,12.7,66.0,78.1,8,2.7,3,5.6,2,8.2,60.5,3.5,Success
+PRJ-0845,Agile,Retail,Medium,High,5,7.5,10.1,46.7,39.3,8,5.0,5,6.5,3,3.7,32.5,3.2,Success
+PRJ-0846,Waterfall,Manufacturing,High,Medium,8,10.6,5.5,30.6,49.6,4,3.8,2,7.9,10,1.9,82.5,1.7,Success
+PRJ-0847,Agile,Manufacturing,Very High,Low,3,6.9,2.6,128.9,77.3,10,7.1,5,,5,6.8,68.4,1.5,Failed
+PRJ-0848,Kanban,Finance,High,Medium,7,5.1,12.9,31.8,69.8,10,8.0,5,8.9,7,8.1,61.2,6.6,Challenged
+PRJ-0849,Waterfall,Healthcare,High,Medium,19,6.4,11.1,571.7,60.5,5,7.5,1,4.8,3,5.7,32.1,1.6,Success
+PRJ-0850,Waterfall,IT/Software,Low,Medium,12,8.6,6.9,24.3,60.9,5,6.7,3,7.0,2,4.6,38.4,4.7,Success
+PRJ-0851,Agile,Manufacturing,Medium,High,16,3.6,3.8,118.4,80.3,4,4.3,3,6.4,5,4.1,42.6,9.4,Challenged
+PRJ-0852,Hybrid,Retail,Low,High,8,3.9,14.6,431.3,58.2,6,6.4,2,5.0,5,3.5,13.1,9.1,Success
+PRJ-0853,Agile,Manufacturing,High,Medium,13,4.7,8.5,163.9,69.9,7,7.6,7,8.5,3,7.3,29.5,0.9,Challenged
+PRJ-0854,Hybrid,Government,Very High,Medium,5,0.5,13.9,107.3,75.3,7,4.8,7,5.1,7,7.6,37.1,5.3,Failed
+PRJ-0855,Agile,Education,High,Medium,5,5.8,30.5,34.2,75.7,8,6.2,2,9.1,10,7.8,56.4,4.6,Success
+PRJ-0856,Agile,IT/Software,Low,Medium,3,0.8,2.8,22.6,74.3,7,5.7,1,7.7,3,6.0,61.2,1.7,Success
+PRJ-0857,Agile,Retail,Medium,Low,13,5.6,6.6,194.4,92.0,6,9.3,3,5.2,2,3.7,57.3,2.5,Success
+PRJ-0858,Waterfall,IT/Software,High,High,15,7.7,8.8,405.9,74.1,9,7.7,2,4.3,3,4.6,83.7,1.7,Challenged
+PRJ-0859,Waterfall,Healthcare,Medium,High,5,4.3,23.9,58.0,74.3,8,7.2,7,8.4,10,7.2,44.9,3.9,Challenged
+PRJ-0860,Agile,IT/Software,High,Medium,6,9.7,3.7,28.8,85.8,10,2.6,3,4.4,2,3.9,59.3,8.1,Failed
+PRJ-0861,Hybrid,IT/Software,High,Medium,5,1.8,31.9,10.0,63.9,7,6.3,3,6.3,3,5.8,45.3,10.5,Challenged
+PRJ-0862,Waterfall,Finance,High,Low,8,8.5,10.8,33.8,87.9,6,5.7,7,7.8,5,4.0,51.4,6.4,Failed
+PRJ-0863,Waterfall,IT/Software,Medium,Medium,12,7.2,9.4,80.3,73.5,12,5.7,3,7.3,2,4.6,56.7,3.3,Challenged
+PRJ-0864,Waterfall,Healthcare,Medium,Medium,3,1.2,8.9,445.5,66.6,9,2.9,3,6.1,3,3.7,41.6,15.9,Challenged
+PRJ-0865,Waterfall,Healthcare,Low,Medium,9,12.3,7.7,176.5,56.0,6,3.8,6,5.2,2,6.0,29.6,4.1,Success
+PRJ-0866,Waterfall,IT/Software,Medium,High,6,5.3,18.7,122.1,77.4,7,5.9,4,7.8,7,3.1,59.9,3.3,Challenged
+PRJ-0867,Agile,IT/Software,Medium,Medium,7,3.3,5.3,60.3,55.1,8,8.2,3,3.1,5,4.5,94.2,9.7,Success
+PRJ-0868,Agile,Healthcare,High,Medium,9,2.0,12.3,50.2,75.1,6,4.8,4,7.0,5,7.7,63.7,1.0,Failed
+PRJ-0869,Hybrid,Finance,High,High,6,4.9,7.9,367.1,78.0,6,5.2,4,4.2,2,8.1,68.7,0.9,Failed
+PRJ-0870,Kanban,Education,Low,Low,7,5.2,6.3,110.0,62.9,13,9.6,1,4.9,1,7.3,57.1,7.6,Success
+PRJ-0871,Agile,Manufacturing,Medium,Medium,6,5.8,47.1,11.0,67.7,5,5.4,2,7.2,7,8.8,63.2,10.2,Success
+PRJ-0872,Agile,Government,Medium,Medium,12,4.8,12.8,45.9,82.9,6,5.7,3,5.2,3,3.4,73.5,0.4,Challenged
+PRJ-0873,Waterfall,Manufacturing,Medium,Medium,9,7.1,14.4,38.2,82.5,6,5.8,2,8.6,2,5.8,78.0,7.2,Challenged
+PRJ-0874,Waterfall,Finance,High,High,8,4.5,19.7,52.1,90.4,8,3.3,0,7.8,1,6.2,59.6,2.8,Failed
+PRJ-0875,Agile,Manufacturing,Low,Medium,3,0.7,4.3,158.0,76.5,8,7.1,1,5.2,3,9.9,19.2,6.1,Success
+PRJ-0876,Agile,IT/Software,Medium,High,6,5.1,28.5,80.8,91.5,10,4.7,0,6.1,2,5.5,52.9,0.7,Success
+PRJ-0877,Hybrid,Finance,Medium,Medium,11,0.5,2.2,83.4,83.5,15,5.9,3,4.5,3,7.6,18.7,18.1,Failed
+PRJ-0878,Hybrid,Education,Very High,Medium,7,6.4,6.3,334.8,71.0,6,6.9,0,,5,9.4,81.0,10.7,Challenged
+PRJ-0879,Agile,Finance,High,High,10,3.1,7.6,44.9,81.0,5,9.9,2,9.3,3,6.3,44.7,2.6,Success
+PRJ-0880,Agile,Education,Medium,Low,17,5.9,14.1,580.7,76.6,11,3.4,1,4.3,7,5.1,53.1,11.2,Challenged
+PRJ-0881,Agile,Government,High,Low,12,8.8,11.4,46.0,89.0,6,7.7,2,6.8,2,5.2,73.4,11.3,Challenged
+PRJ-0882,Hybrid,Government,High,Medium,7,3.1,9.0,98.4,82.3,10,7.7,0,7.1,3,2.6,45.6,3.1,Challenged
+PRJ-0883,Agile,Retail,Very High,Medium,5,8.2,9.9,68.0,39.7,6,4.7,7,4.2,2,5.1,33.0,14.7,Failed
+PRJ-0884,Agile,Finance,Medium,Low,3,4.4,5.5,101.8,86.0,6,7.2,3,4.7,7,3.2,72.6,18.8,Success
+PRJ-0885,Hybrid,Finance,Very High,Medium,6,9.9,4.1,140.4,84.1,7,9.3,2,3.2,7,7.6,39.8,1.2,Failed
+PRJ-0886,Agile,Healthcare,Very High,Medium,6,4.6,15.4,138.9,53.3,8,4.5,4,7.5,3,2.9,60.9,0.3,Challenged
+PRJ-0887,Hybrid,Finance,Very High,Medium,8,3.4,15.1,42.4,67.7,8,6.5,1,5.9,2,6.8,27.9,2.0,Failed
+PRJ-0888,Agile,Manufacturing,High,High,6,7.2,25.8,29.3,59.4,7,6.8,4,5.2,2,8.3,61.3,3.4,Challenged
+PRJ-0889,Agile,Education,High,Medium,6,4.4,6.2,1100.1,82.6,10,7.1,5,10.0,7,7.5,65.6,0.5,Success
+PRJ-0890,Agile,Manufacturing,Medium,High,3,3.4,15.1,55.5,76.1,6,7.5,3,3.3,5,5.0,52.9,0.8,Challenged
+PRJ-0891,Hybrid,Finance,High,Low,4,4.3,8.4,181.1,75.5,9,6.3,2,8.8,7,7.5,62.4,17.8,Challenged
+PRJ-0892,Hybrid,IT/Software,High,Medium,9,5.4,20.4,18.0,69.8,10,7.0,0,2.6,2,6.0,16.5,6.7,Challenged
+PRJ-0893,Hybrid,Finance,High,High,17,8.9,18.4,68.1,66.4,13,4.2,0,5.6,3,5.1,90.0,10.4,Challenged
+PRJ-0894,Agile,IT/Software,Medium,Medium,7,0.7,11.3,79.3,82.4,7,,4,3.4,5,5.3,60.2,17.7,Failed
+PRJ-0895,Hybrid,Government,High,High,8,5.6,8.1,144.4,47.8,9,5.0,0,5.0,7,6.9,69.2,2.4,Success
+PRJ-0896,Agile,Finance,High,Medium,11,7.1,17.8,10.0,49.7,8,3.5,4,5.5,3,2.9,56.0,5.8,Challenged
+PRJ-0897,Agile,IT/Software,Low,Low,4,6.0,14.7,106.3,73.6,10,5.0,5,5.2,2,5.0,57.9,1.0,Success
+PRJ-0898,Hybrid,IT/Software,High,Medium,8,8.8,6.6,28.5,36.5,6,6.5,2,7.0,7,6.7,26.6,4.0,Success
+PRJ-0899,Agile,Manufacturing,High,Medium,5,5.3,4.5,124.5,81.7,12,6.9,0,8.1,1,,19.1,1.2,Challenged
+PRJ-0900,Agile,Manufacturing,High,High,11,5.0,8.4,31.9,95.1,11,3.5,1,6.3,3,3.4,44.0,0.9,Failed
+PRJ-0901,Agile,Finance,Medium,Low,7,7.0,24.8,38.3,46.4,6,4.1,6,7.1,3,4.2,61.4,0.5,Success
+PRJ-0902,Agile,IT/Software,Medium,High,8,5.7,19.8,68.5,81.6,8,7.4,1,9.3,2,6.3,37.3,4.3,Success
+PRJ-0903,Agile,Finance,Very High,High,4,4.5,5.1,31.4,92.3,8,7.0,0,5.2,3,7.0,42.9,15.0,Failed
+PRJ-0904,Waterfall,Finance,Medium,Low,10,6.8,4.9,56.0,76.4,5,7.8,2,8.1,5,8.2,61.1,0.7,Success
+PRJ-0905,Waterfall,Manufacturing,High,Medium,20,3.9,21.4,27.3,70.8,7,8.7,3,10.0,3,7.6,47.6,3.5,Success
+PRJ-0906,Hybrid,Manufacturing,Medium,High,4,4.0,5.0,14.4,84.4,10,7.1,7,9.8,2,7.5,84.0,5.8,Success
+PRJ-0907,Hybrid,Finance,High,High,6,4.2,13.5,249.1,43.8,5,5.2,3,,5,2.2,44.6,3.4,Success
+PRJ-0908,Agile,IT/Software,Medium,Medium,8,8.9,6.9,24.6,83.2,10,6.2,4,7.8,10,7.5,40.3,12.1,Success
+PRJ-0909,Agile,Retail,High,Medium,10,0.5,26.3,75.3,47.0,6,9.3,4,8.6,5,5.0,57.7,0.9,Challenged
+PRJ-0910,Agile,Healthcare,Medium,Medium,5,6.5,6.3,191.1,71.1,8,10.0,1,5.6,5,3.1,69.6,0.1,Success
+PRJ-0911,Waterfall,Manufacturing,Low,Medium,3,5.6,19.8,48.7,68.9,6,6.9,3,6.4,7,7.1,65.4,2.4,Success
+PRJ-0912,Agile,IT/Software,Medium,Medium,14,1.3,11.1,39.4,66.2,10,7.1,1,6.1,5,6.4,52.8,4.1,Success
+PRJ-0913,Waterfall,Healthcare,Low,High,10,6.3,11.6,112.9,52.8,5,7.5,4,5.3,10,7.8,65.7,1.5,Success
+PRJ-0914,Waterfall,IT/Software,Very High,Low,3,6.7,3.1,275.3,78.4,10,6.0,4,6.8,5,4.9,54.8,0.9,Failed
+PRJ-0915,Waterfall,Healthcare,Very High,Low,5,7.0,2.7,28.0,54.6,12,8.3,5,5.6,5,6.0,33.4,8.2,Failed
+PRJ-0916,Waterfall,Retail,Medium,Medium,16,0.5,8.7,77.5,65.6,7,8.0,3,6.6,5,2.4,78.6,1.0,Success
+PRJ-0917,Agile,Finance,High,Medium,15,8.9,11.6,15.9,38.9,10,6.7,6,4.0,7,9.9,81.1,2.9,Success
+PRJ-0918,Kanban,IT/Software,Medium,Medium,11,3.7,5.1,60.8,77.8,9,5.4,3,5.5,5,3.3,46.0,15.4,Challenged
+PRJ-0919,Hybrid,IT/Software,High,Medium,6,7.2,5.2,93.1,74.4,8,3.0,2,8.9,5,4.4,55.9,4.7,Success
+PRJ-0920,Agile,Finance,High,Medium,7,7.4,14.0,38.3,45.5,5,7.5,1,6.9,2,3.9,56.3,3.4,Success
+PRJ-0921,Hybrid,IT/Software,Very High,Low,6,3.3,14.0,57.0,59.6,10,6.4,7,8.9,7,6.4,74.1,2.2,Failed
+PRJ-0922,Waterfall,IT/Software,Medium,Medium,12,7.2,9.2,22.0,72.7,9,4.5,8,5.4,3,4.3,54.6,3.7,Challenged
+PRJ-0923,Hybrid,Education,High,High,4,4.5,15.9,97.2,68.7,11,3.7,2,6.1,2,8.2,39.6,6.6,Challenged
+PRJ-0924,Hybrid,Healthcare,Medium,Medium,4,0.5,4.9,258.7,97.3,12,7.3,5,6.9,5,6.6,51.4,8.6,Challenged
+PRJ-0925,Waterfall,IT/Software,Very High,Medium,12,8.4,8.1,30.0,81.2,11,2.8,3,6.1,3,3.0,67.9,5.2,Failed
+PRJ-0926,Agile,Retail,Low,Medium,7,3.6,26.8,48.3,80.7,3,6.6,5,4.0,2,7.6,55.7,7.8,Success
+PRJ-0927,Agile,IT/Software,High,High,14,3.4,10.4,148.8,73.7,9,7.7,2,7.5,2,7.8,86.4,0.5,Challenged
+PRJ-0928,Waterfall,Retail,High,Low,5,4.5,10.8,302.5,79.0,6,7.1,4,4.7,1,4.5,44.4,0.1,Failed
+PRJ-0929,Waterfall,Finance,High,Medium,7,6.2,39.8,20.2,55.8,11,5.2,1,6.5,1,3.7,65.4,6.6,Success
+PRJ-0930,Agile,Government,Low,High,4,5.4,4.3,76.0,41.7,6,3.5,3,2.7,3,6.8,78.0,1.5,Success
+PRJ-0931,Agile,Manufacturing,Very High,Medium,7,6.9,16.1,119.5,89.0,7,7.2,4,5.3,7,7.3,63.3,10.5,Challenged
+PRJ-0932,Hybrid,Government,Medium,Low,3,2.2,27.1,81.3,96.5,9,8.4,2,6.3,3,4.0,69.5,3.8,Challenged
+PRJ-0933,Kanban,Retail,High,Medium,5,3.6,8.2,10.0,92.5,9,4.9,2,7.5,3,7.8,62.8,3.3,Challenged
+PRJ-0934,Waterfall,IT/Software,Medium,Low,3,5.2,16.7,148.6,87.9,8,7.0,4,4.3,5,4.9,42.8,7.4,Failed
+PRJ-0935,Agile,Retail,Medium,Medium,10,10.2,5.5,411.3,35.2,6,9.2,3,4.9,3,8.4,24.1,6.8,Success
+PRJ-0936,Agile,Finance,High,High,10,5.2,6.6,101.2,80.2,6,6.7,2,9.7,5,2.8,53.7,6.1,Challenged
+PRJ-0937,Agile,Finance,Medium,Low,3,8.2,12.6,32.1,30.0,7,5.2,2,10.0,3,4.5,52.1,5.9,Success
+PRJ-0938,Kanban,Finance,Medium,High,14,5.6,16.1,53.9,76.9,6,8.1,4,7.4,3,5.6,30.5,3.6,Success
+PRJ-0939,Agile,Healthcare,Medium,Low,25,4.3,19.5,528.4,87.4,8,4.5,6,8.8,2,4.0,81.2,13.1,Challenged
+PRJ-0940,Waterfall,IT/Software,Medium,High,7,4.9,25.6,223.6,78.4,8,3.4,1,5.8,10,5.9,63.3,11.1,Success
+PRJ-0941,Agile,Healthcare,High,Medium,5,5.1,9.6,170.7,85.0,10,7.6,2,7.7,1,5.3,60.1,2.0,Challenged
+PRJ-0942,Waterfall,Healthcare,Very High,Low,30,7.0,20.4,128.6,58.7,11,5.2,3,7.6,3,5.6,65.3,8.2,Failed
+PRJ-0943,Hybrid,Education,Low,Low,3,8.9,8.1,46.5,38.2,5,5.4,1,4.8,2,5.2,47.1,11.1,Success
+PRJ-0944,Hybrid,Government,Medium,High,7,6.4,17.1,73.7,35.5,7,4.7,4,6.9,3,3.4,62.8,4.8,Success
+PRJ-0945,Agile,Finance,Low,Low,8,8.5,11.3,83.3,72.1,7,5.1,3,6.0,3,6.0,64.5,4.1,Success
+PRJ-0946,Agile,Finance,Low,Low,14,3.1,13.0,156.0,64.1,6,8.8,4,7.2,2,5.7,84.9,5.6,Success
+PRJ-0947,Agile,IT/Software,High,Medium,8,4.5,12.9,407.0,81.1,10,9.3,4,5.5,2,4.0,87.2,0.9,Success
+PRJ-0948,Kanban,IT/Software,High,Medium,5,3.7,3.8,275.4,79.7,9,9.6,3,3.9,2,8.5,54.9,0.5,Success
+PRJ-0949,Hybrid,IT/Software,Medium,Medium,4,6.3,5.1,21.8,68.2,13,8.2,1,6.5,5,6.6,47.9,8.6,Success
+PRJ-0950,Waterfall,Finance,Medium,Low,6,4.6,10.6,112.6,52.9,5,6.9,3,8.0,2,7.4,66.5,4.3,Success
+PRJ-0951,Waterfall,IT/Software,Low,Medium,4,7.3,3.6,188.1,81.1,6,3.1,5,8.0,5,4.4,67.0,0.7,Challenged
+PRJ-0952,Hybrid,Retail,High,Low,7,3.2,16.4,167.1,54.1,7,5.6,2,3.3,3,1.4,27.2,2.7,Challenged
+PRJ-0953,Agile,Healthcare,Very High,Low,5,5.6,16.8,48.0,86.2,18,10.0,2,6.8,1,9.5,54.0,1.8,Challenged
+PRJ-0954,Kanban,Finance,Low,Medium,3,7.2,12.1,1659.2,54.7,7,,4,7.7,2,6.3,44.5,10.4,Success
+PRJ-0955,Waterfall,Healthcare,Medium,High,13,0.5,5.1,25.1,83.8,9,9.0,6,6.7,7,6.7,29.4,3.5,Challenged
+PRJ-0956,Agile,IT/Software,Very High,Low,5,10.8,22.8,30.5,84.1,9,6.1,1,8.1,3,6.6,68.8,4.3,Challenged
+PRJ-0957,Waterfall,Finance,Very High,Medium,3,4.8,33.9,113.7,60.4,5,1.0,3,4.0,2,6.8,86.7,1.3,Failed
+PRJ-0958,Agile,Manufacturing,Medium,Medium,6,0.5,10.9,747.6,73.7,4,7.3,3,4.4,5,3.9,69.1,8.0,Success
+PRJ-0959,Agile,Healthcare,Low,High,7,5.9,13.5,39.0,87.6,9,8.5,4,7.6,5,3.9,57.1,13.3,Success
+PRJ-0960,Hybrid,Finance,Low,High,3,5.6,11.3,69.0,80.8,8,5.9,3,5.9,2,3.9,56.8,7.9,Success
+PRJ-0961,Agile,Retail,High,High,8,5.3,13.7,264.4,68.1,2,8.5,4,8.6,3,7.1,78.7,3.4,Success
+PRJ-0962,Waterfall,Government,Medium,Low,4,8.0,9.3,88.4,80.3,7,2.7,0,7.1,2,3.6,62.9,9.0,Challenged
+PRJ-0963,Agile,Manufacturing,Low,Low,17,7.4,9.8,64.4,55.8,5,3.2,1,4.9,1,2.9,46.3,1.0,Success
+PRJ-0964,Agile,Healthcare,High,Medium,9,6.2,17.2,158.5,74.7,7,6.4,5,4.8,3,4.7,79.2,0.6,Challenged
+PRJ-0965,Agile,Manufacturing,Low,Medium,6,6.6,40.7,118.2,66.6,9,7.0,3,3.1,5,5.5,77.6,2.9,Success
+PRJ-0966,Agile,IT/Software,High,Medium,5,5.2,4.3,252.3,47.7,7,8.7,2,7.7,3,5.9,34.9,1.0,Success
+PRJ-0967,Hybrid,Finance,Medium,High,7,9.9,9.4,327.5,88.6,4,7.3,1,6.3,3,5.0,66.6,1.5,Success
+PRJ-0968,Agile,IT/Software,Low,High,10,1.8,4.9,122.4,79.8,7,3.6,3,8.1,3,7.0,51.0,4.4,Success
+PRJ-0969,Waterfall,Healthcare,High,High,7,5.8,25.9,120.5,64.6,2,6.4,3,7.0,3,8.3,47.4,2.6,Challenged
+PRJ-0970,Waterfall,Healthcare,Medium,Medium,6,5.7,7.0,111.5,81.6,7,7.2,2,6.7,2,6.1,59.3,10.0,Challenged
+PRJ-0971,Hybrid,IT/Software,Very High,Medium,7,7.5,4.2,146.8,87.3,8,2.3,3,8.0,3,8.3,63.0,1.3,Failed
+PRJ-0972,Kanban,Retail,High,Medium,5,3.4,14.6,95.1,33.7,6,5.9,2,6.3,1,7.1,44.2,28.7,Success
+PRJ-0973,Hybrid,Retail,Medium,Low,6,1.1,28.4,90.0,67.6,7,5.3,7,5.9,5,4.1,22.0,2.2,Challenged
+PRJ-0974,Agile,Education,High,High,3,5.9,14.9,297.9,93.9,3,4.7,1,6.5,2,4.3,70.4,3.6,Challenged
+PRJ-0975,Agile,Healthcare,Medium,Low,12,6.2,11.3,410.0,87.4,8,7.0,1,8.0,3,4.2,54.8,0.7,Success
+PRJ-0976,Agile,Government,Very High,Medium,8,,12.7,19.9,51.7,7,3.7,5,4.8,3,5.6,62.5,4.3,Challenged
+PRJ-0977,Waterfall,IT/Software,Medium,Medium,5,2.3,23.3,90.9,91.0,7,6.8,5,8.2,5,5.4,48.0,16.3,Failed
+PRJ-0978,Agile,Education,High,Medium,19,8.4,5.9,45.2,76.5,10,7.1,2,6.6,5,7.2,58.7,6.9,Challenged
+PRJ-0979,Waterfall,IT/Software,Low,High,7,11.4,9.3,66.0,61.9,6,8.2,1,5.8,2,5.7,61.6,1.4,Success
+PRJ-0980,Waterfall,Education,Medium,Medium,4,4.6,7.6,134.6,42.3,6,3.8,2,6.8,5,6.5,61.3,2.9,Success
+PRJ-0981,Agile,IT/Software,High,High,11,2.3,4.9,175.8,79.2,9,3.0,5,8.6,2,3.7,36.5,2.8,Failed
+PRJ-0982,Hybrid,Government,High,Medium,9,4.5,8.2,80.5,70.6,4,6.6,3,8.6,2,6.5,52.1,0.5,Success
+PRJ-0983,Agile,Retail,Medium,Medium,9,5.5,19.4,13.3,53.9,5,5.4,4,7.2,7,5.0,83.8,10.9,Success
+PRJ-0984,Agile,IT/Software,Medium,High,5,6.9,14.0,34.3,63.3,6,10.0,1,7.6,2,,60.6,2.4,Success
+PRJ-0985,Hybrid,Healthcare,High,Medium,9,4.0,14.7,220.6,61.9,13,6.9,4,6.6,2,4.7,68.8,3.4,Challenged
+PRJ-0986,Waterfall,Retail,Very High,High,6,9.4,10.9,10.0,69.1,6,6.1,4,5.4,2,9.0,18.6,1.7,Challenged
+PRJ-0987,Hybrid,Healthcare,Low,Low,9,2.7,13.7,295.1,31.7,9,5.7,5,7.3,3,3.6,10.5,0.8,Success
+PRJ-0988,Waterfall,Government,Medium,Medium,3,1.2,6.2,151.6,85.2,2,3.6,2,5.7,7,7.4,75.5,11.6,Failed
+PRJ-0989,Agile,Healthcare,Medium,Medium,5,8.3,8.3,335.7,91.1,5,7.1,3,4.7,2,5.9,78.6,0.2,Success
+PRJ-0990,Hybrid,Finance,Very High,High,17,0.5,11.2,73.8,76.5,8,5.8,2,5.7,3,3.3,58.1,2.6,Failed
+PRJ-0991,Hybrid,IT/Software,Low,Low,5,5.0,11.8,11.5,85.1,4,5.8,1,3.5,3,5.4,63.6,6.6,Success
+PRJ-0992,Hybrid,IT/Software,Medium,High,5,13.3,12.1,138.4,33.5,9,6.2,3,4.3,2,1.3,62.6,1.8,Success
+PRJ-0993,Agile,Education,High,Medium,5,5.5,9.2,322.0,57.1,6,6.4,5,10.0,3,9.4,59.3,3.0,Success
+PRJ-0994,Waterfall,Finance,Low,Medium,4,2.7,8.0,226.9,78.0,9,2.5,3,8.5,3,5.3,82.5,4.2,Challenged
+PRJ-0995,Agile,Healthcare,Medium,Medium,3,5.4,48.0,46.4,69.4,4,7.7,1,6.1,3,8.2,70.4,26.6,Success
+PRJ-0996,Agile,Healthcare,Medium,Medium,6,5.4,17.2,98.2,86.0,5,4.3,2,7.4,7,8.7,66.0,7.1,Success
+PRJ-0997,Kanban,Healthcare,Medium,Medium,7,5.9,12.8,52.8,68.9,3,5.7,6,4.8,1,4.9,55.0,17.1,Failed
+PRJ-0998,Agile,Government,Medium,High,7,7.2,8.7,39.7,47.9,9,8.6,5,7.7,1,6.1,67.2,5.9,Success
+PRJ-0999,Kanban,Retail,High,Medium,6,2.9,7.6,234.0,35.7,9,9.6,4,7.0,10,6.4,50.3,1.6,Success
+PRJ-1000,Waterfall,Finance,Medium,Medium,7,9.7,9.2,27.2,91.1,7,2.6,3,5.2,5,9.8,78.7,1.7,Challenged
+PRJ-1001,Agile,Government,High,Medium,12,6.1,11.9,36.8,87.0,9,6.1,1,5.9,5,5.6,45.8,8.6,Challenged
+PRJ-1002,Waterfall,Education,High,Low,6,7.3,3.2,29.8,48.7,16,6.5,6,5.8,3,5.9,66.8,2.8,Success
+PRJ-1003,Hybrid,Healthcare,High,Low,5,3.9,3.9,20.3,74.4,11,3.0,0,8.0,3,3.2,43.8,2.3,Challenged
+PRJ-1004,Hybrid,Retail,Medium,Medium,6,8.7,6.8,104.2,76.5,8,7.6,1,6.4,3,4.2,44.5,14.5,Success
+PRJ-1005,Hybrid,IT/Software,Low,Medium,9,4.9,11.3,287.6,53.5,10,6.2,3,3.7,1,5.0,45.6,0.1,Success
+PRJ-1006,Hybrid,IT/Software,Medium,Low,14,6.2,8.6,74.8,62.3,7,6.4,3,5.7,5,8.6,77.7,3.7,Success
+PRJ-1007,Hybrid,Government,Medium,Medium,5,3.2,24.2,20.0,71.8,11,4.2,3,5.1,3,9.8,38.1,7.5,Challenged
+PRJ-1008,Hybrid,Finance,Medium,Medium,7,3.0,4.1,208.5,89.0,6,6.8,3,3.8,10,7.0,66.0,6.7,Success
+PRJ-1009,Agile,Government,High,Medium,8,7.2,6.4,485.8,90.6,8,7.7,3,5.1,3,6.7,63.6,2.3,Challenged
+PRJ-1010,Waterfall,Government,Low,Medium,4,4.4,24.8,47.2,92.9,5,6.3,4,2.6,2,7.4,83.9,3.8,Challenged
+PRJ-1011,Agile,IT/Software,Low,Low,7,3.4,10.8,55.8,69.9,12,5.0,3,4.8,3,4.6,43.6,0.0,Success
+PRJ-1012,Kanban,Government,Medium,High,3,3.9,17.0,150.8,64.2,8,5.1,4,6.9,1,8.8,44.4,3.8,Challenged
+PRJ-1013,Kanban,Finance,High,High,3,7.2,34.1,455.7,77.1,12,6.4,1,7.3,5,3.1,75.3,4.5,Challenged
+PRJ-1014,Agile,Healthcare,Medium,High,8,3.9,6.6,53.5,90.0,7,6.1,3,,3,5.1,69.5,10.4,Success
+PRJ-1015,Hybrid,Manufacturing,High,Low,6,5.2,9.4,23.7,90.9,7,7.8,3,8.2,3,7.3,72.8,1.2,Challenged
+PRJ-1016,Kanban,Retail,Medium,High,8,5.5,8.5,169.3,42.6,9,5.0,2,8.6,10,5.0,67.8,8.7,Success
+PRJ-1017,Agile,IT/Software,Very High,High,7,,3.1,200.2,72.2,11,3.6,2,4.7,7,10.0,45.8,6.3,Failed
+PRJ-1018,Waterfall,Healthcare,Very High,High,4,,8.3,90.6,46.0,8,6.7,3,4.0,10,7.3,85.8,5.5,Challenged
+PRJ-1019,Kanban,Manufacturing,Medium,Low,7,6.3,16.9,51.5,83.5,16,5.0,2,6.6,2,8.0,57.0,2.5,Success
+PRJ-1020,Agile,Education,Medium,Medium,3,3.7,13.8,243.3,64.5,13,7.6,0,7.5,5,4.5,69.5,2.3,Success
+PRJ-1021,Hybrid,Manufacturing,Medium,High,14,8.1,14.5,152.6,67.5,6,6.0,0,5.0,7,7.9,56.9,6.1,Success
+PRJ-1022,Agile,IT/Software,Medium,Medium,3,7.9,8.0,41.7,84.1,5,7.3,2,7.0,3,7.6,45.4,23.1,Success
+PRJ-1023,Kanban,IT/Software,High,Medium,6,7.3,6.7,94.5,36.8,7,4.0,4,9.8,2,9.1,23.8,2.6,Success
+PRJ-1024,Kanban,Finance,High,Medium,4,10.0,21.4,23.3,64.8,13,6.3,5,4.1,5,1.6,81.5,12.5,Success
+PRJ-1025,Kanban,Government,High,Medium,9,5.3,7.4,178.7,46.0,9,4.6,2,6.5,7,4.4,50.7,4.4,Challenged
+PRJ-1026,Waterfall,IT/Software,High,Low,6,7.1,11.9,69.3,59.4,9,3.6,1,8.4,5,6.7,75.8,10.1,Success
+PRJ-1027,Hybrid,IT/Software,Medium,Medium,5,4.0,11.0,58.2,83.3,10,4.3,1,6.1,2,6.7,40.0,1.2,Success
+PRJ-1028,Hybrid,Retail,Medium,Low,11,11.6,24.0,87.1,86.4,9,4.9,3,7.2,2,5.9,60.1,7.2,Success
+PRJ-1029,Agile,IT/Software,High,Medium,7,10.5,17.9,93.7,92.1,9,8.5,5,8.1,3,2.9,58.3,9.0,Challenged
+PRJ-1030,Hybrid,Retail,Medium,Medium,9,5.5,4.6,220.3,76.6,8,4.9,2,6.0,3,6.4,57.3,8.9,Success
+PRJ-1031,Agile,Manufacturing,High,Medium,4,6.5,4.9,162.6,79.1,10,3.5,4,4.6,5,6.6,74.5,7.7,Failed
+PRJ-1032,Waterfall,Government,Medium,Low,3,8.9,14.1,77.0,59.6,4,6.3,2,6.3,2,6.0,81.6,1.8,Success
+PRJ-1033,Agile,IT/Software,Low,Medium,7,5.1,9.6,193.2,34.5,8,6.1,3,4.5,2,5.9,47.9,3.7,Success
+PRJ-1034,Agile,IT/Software,Very High,High,6,3.9,7.6,134.4,68.3,8,5.0,2,5.5,3,7.9,67.1,1.8,Failed
+PRJ-1035,Agile,Education,Medium,Low,10,7.7,18.3,58.8,72.2,4,5.7,5,7.3,2,5.7,59.5,2.1,Success
+PRJ-1036,Hybrid,Government,Very High,Low,7,5.7,11.2,79.5,67.8,4,8.0,4,6.8,3,3.5,35.9,1.8,Challenged
+PRJ-1037,Agile,Education,Very High,Low,8,6.0,10.3,77.6,80.7,5,7.3,4,8.3,3,8.8,28.7,1.7,Challenged
+PRJ-1038,Hybrid,IT/Software,High,High,3,,15.9,149.2,73.6,6,7.2,3,6.9,5,8.7,35.6,5.9,Challenged
+PRJ-1039,Agile,Education,High,Medium,18,1.2,8.0,62.4,58.0,9,3.6,3,5.1,5,5.9,71.9,5.3,Challenged
+PRJ-1040,Agile,Education,High,Medium,6,6.1,25.6,60.9,76.8,6,10.0,2,4.7,2,7.8,54.5,1.1,Challenged
+PRJ-1041,Waterfall,Manufacturing,Very High,Low,10,7.8,6.2,644.7,81.8,9,8.1,1,7.6,7,3.0,62.4,5.9,Challenged
+PRJ-1042,Hybrid,Education,Medium,Medium,4,4.9,14.8,230.4,82.3,10,7.0,5,6.9,5,5.7,37.3,1.7,Success
+PRJ-1043,Agile,Government,Medium,High,8,9.1,23.6,42.1,77.2,7,3.7,9,6.2,3,2.6,42.6,1.1,Challenged
+PRJ-1044,Waterfall,Manufacturing,High,High,3,3.7,4.4,159.3,84.4,10,7.9,6,7.1,7,8.2,26.2,6.9,Failed
+PRJ-1045,Hybrid,IT/Software,Medium,Medium,9,2.9,8.1,101.3,53.4,8,5.0,1,5.2,2,3.0,67.5,2.3,Success
+PRJ-1046,Waterfall,Healthcare,Medium,Low,6,5.3,19.8,133.2,69.0,11,5.6,3,2.1,3,5.2,30.4,4.2,Challenged
+PRJ-1047,Agile,IT/Software,Medium,Low,7,5.3,20.0,103.3,45.1,5,2.6,2,8.4,1,6.4,74.0,1.1,Success
+PRJ-1048,Agile,Finance,High,Low,10,7.4,9.0,295.8,81.9,7,3.5,2,7.7,3,7.6,70.0,4.8,Challenged
+PRJ-1049,Hybrid,Finance,Very High,Medium,3,3.6,6.4,127.2,82.0,3,6.9,7,6.3,3,7.1,63.3,1.2,Failed
+PRJ-1050,Agile,IT/Software,Medium,Low,5,8.9,17.7,84.6,76.6,4,8.0,4,4.9,3,8.3,29.0,0.9,Success
+PRJ-1051,Hybrid,Finance,Very High,Medium,9,10.4,20.3,255.2,49.9,8,7.4,1,6.1,1,7.6,14.3,2.4,Success
+PRJ-1052,Waterfall,IT/Software,High,Medium,21,5.4,5.0,113.7,77.3,8,7.3,5,3.4,1,8.6,66.5,7.8,Failed
+PRJ-1053,Kanban,Government,High,High,6,8.6,4.8,101.6,82.2,6,5.9,3,6.7,3,2.5,71.5,1.0,Success
+PRJ-1054,Hybrid,Retail,High,Medium,9,2.9,11.4,123.2,80.3,8,5.2,3,3.0,2,5.0,68.2,0.6,Failed
+PRJ-1055,Kanban,IT/Software,High,High,7,8.2,14.6,82.0,67.5,12,6.6,4,6.7,5,6.9,73.4,0.2,Challenged
+PRJ-1056,Agile,Retail,Low,High,19,8.1,8.3,90.9,65.2,9,7.6,6,5.2,5,9.1,59.9,2.7,Success
+PRJ-1057,Hybrid,Healthcare,High,Low,3,7.7,15.0,50.1,56.3,10,6.0,4,6.2,2,5.0,90.0,1.7,Success
+PRJ-1058,Waterfall,IT/Software,Low,High,7,5.5,6.5,42.5,52.3,3,8.4,5,4.4,1,9.9,84.1,1.7,Success
+PRJ-1059,Waterfall,IT/Software,Very High,Medium,3,0.5,2.8,33.2,88.8,12,5.6,1,9.2,2,6.7,38.1,20.1,Failed
+PRJ-1060,Waterfall,Healthcare,Very High,Medium,3,3.9,7.7,22.4,92.9,8,4.0,3,7.1,5,4.6,58.6,1.1,Failed
+PRJ-1061,Hybrid,Education,Medium,Medium,8,3.9,10.4,37.3,46.0,6,6.0,4,5.3,10,3.7,67.6,3.1,Success
+PRJ-1062,Kanban,Education,Medium,High,7,3.1,8.5,75.6,69.2,8,6.2,6,6.2,2,7.5,66.0,21.5,Challenged
+PRJ-1063,Hybrid,IT/Software,High,Medium,6,5.8,5.0,99.8,82.9,12,5.8,1,9.4,5,4.7,36.7,0.2,Challenged
+PRJ-1064,Waterfall,IT/Software,Medium,Medium,7,4.5,3.4,68.6,86.0,9,8.6,2,4.8,7,5.5,54.4,6.0,Failed
+PRJ-1065,Waterfall,Finance,Very High,High,34,3.4,7.3,10.0,38.6,3,7.6,3,4.5,1,6.3,82.9,2.3,Challenged
+PRJ-1066,Hybrid,IT/Software,Low,Low,6,2.9,17.1,434.7,75.7,4,3.1,2,4.4,7,6.4,66.4,11.8,Success
+PRJ-1067,Agile,IT/Software,Low,Medium,9,3.7,21.2,266.8,83.9,6,9.1,2,5.3,3,9.8,32.7,12.1,Success
+PRJ-1068,Agile,IT/Software,Very High,High,5,8.3,20.3,140.6,51.2,8,1.0,3,9.2,10,6.8,72.8,2.4,Challenged
+PRJ-1069,Agile,Government,High,High,8,3.8,6.1,606.4,85.7,5,10.0,4,,3,4.8,71.8,1.3,Challenged
+PRJ-1070,Agile,Retail,High,High,6,4.2,5.0,33.9,79.1,13,5.4,5,5.7,2,4.5,67.3,2.8,Challenged
+PRJ-1071,Agile,Finance,Medium,High,6,4.4,13.4,594.4,76.8,8,5.6,2,6.9,10,9.3,65.8,16.8,Success
+PRJ-1072,Agile,Retail,High,Low,18,6.3,14.6,34.3,59.1,3,5.9,4,6.4,2,5.0,44.7,1.7,Challenged
+PRJ-1073,Agile,Finance,High,High,13,6.6,12.7,114.3,90.8,14,6.8,4,8.2,7,7.2,21.3,19.9,Challenged
+PRJ-1074,Agile,Healthcare,High,Medium,7,0.5,3.0,25.2,88.1,7,6.0,4,8.0,2,6.4,47.9,8.6,Failed
+PRJ-1075,Kanban,IT/Software,High,Medium,3,8.1,5.9,91.3,73.1,7,5.7,3,7.1,5,6.8,47.4,1.6,Challenged
+PRJ-1076,Waterfall,Manufacturing,High,Low,6,9.1,9.8,132.4,30.0,15,8.6,2,6.1,3,8.8,74.2,7.8,Success
+PRJ-1077,Agile,Retail,Medium,Medium,28,2.9,13.4,77.1,53.0,7,7.1,2,8.2,10,6.6,43.5,0.3,Success
+PRJ-1078,Hybrid,Manufacturing,Medium,High,6,3.1,15.8,183.8,72.3,5,4.1,2,5.1,2,7.6,73.2,4.0,Success
+PRJ-1079,Agile,Finance,High,High,12,4.4,10.9,99.4,85.1,7,7.5,0,5.0,3,6.6,45.6,2.2,Success
+PRJ-1080,Kanban,Manufacturing,Medium,Medium,15,3.6,12.2,53.4,55.5,8,7.0,1,5.8,3,5.1,42.5,2.8,Success
+PRJ-1081,Hybrid,IT/Software,High,Low,8,6.1,10.5,51.1,72.1,11,4.9,0,8.6,10,7.0,64.6,3.2,Success
+PRJ-1082,Agile,Government,Medium,Medium,4,0.6,15.0,202.5,77.3,9,7.6,7,5.0,2,4.7,32.7,3.5,Challenged
+PRJ-1083,Waterfall,Healthcare,High,High,3,2.7,12.0,46.8,87.3,9,5.7,1,5.4,3,3.7,44.4,5.3,Failed
+PRJ-1084,Hybrid,Finance,High,High,10,9.3,10.4,224.8,61.8,8,5.6,6,6.8,3,7.2,48.0,6.0,Challenged
+PRJ-1085,Kanban,Healthcare,Medium,Medium,4,3.2,8.5,305.7,85.0,6,5.5,2,6.4,2,6.9,45.9,18.6,Challenged
+PRJ-1086,Waterfall,Manufacturing,Low,Low,8,8.6,10.5,17.0,77.5,14,1.1,3,5.8,5,6.7,44.9,7.2,Success
+PRJ-1087,Waterfall,IT/Software,Low,Medium,3,6.4,13.3,279.5,71.9,10,4.9,6,7.3,1,6.0,53.4,5.8,Success
+PRJ-1088,Agile,Manufacturing,High,Medium,6,1.0,11.7,706.6,93.6,7,7.4,3,5.6,5,5.9,34.4,2.5,Failed
+PRJ-1089,Kanban,IT/Software,High,High,7,7.1,12.5,115.8,75.0,7,6.0,1,8.4,3,3.8,66.4,0.6,Success
+PRJ-1090,Agile,Education,Low,Medium,8,5.2,22.3,163.9,49.8,7,3.4,1,6.9,2,2.3,29.3,0.3,Success
+PRJ-1091,Kanban,Government,High,Medium,4,4.4,11.7,253.9,85.6,13,7.9,2,8.3,3,7.8,67.5,3.2,Failed
+PRJ-1092,Waterfall,Government,Medium,Medium,13,6.1,6.8,68.3,74.9,10,5.4,4,5.1,5,7.7,81.3,5.5,Success
+PRJ-1093,Waterfall,Healthcare,Medium,Low,5,6.7,16.9,108.0,71.9,3,3.6,1,6.2,3,5.5,61.0,5.3,Challenged
+PRJ-1094,Waterfall,Healthcare,Very High,High,3,7.3,4.4,24.2,44.4,13,10.0,1,3.1,2,8.9,53.2,15.3,Challenged
+PRJ-1095,Agile,IT/Software,Medium,Medium,6,8.4,5.2,103.4,80.0,7,3.9,4,8.9,1,7.0,32.8,2.4,Success
+PRJ-1096,Agile,Education,Medium,Medium,7,6.5,12.2,148.1,93.8,14,7.8,5,10.0,5,6.7,33.3,4.9,Success
+PRJ-1097,Agile,IT/Software,Low,Medium,8,2.1,13.6,150.8,75.6,5,4.5,1,6.0,2,10.0,27.2,10.9,Success
+PRJ-1098,Agile,Healthcare,Low,Medium,14,4.3,4.7,261.2,60.5,6,6.3,2,7.2,7,3.5,63.6,2.6,Success
+PRJ-1099,Hybrid,IT/Software,Medium,Medium,6,12.9,7.9,41.5,76.2,13,4.2,4,6.7,3,5.9,88.9,3.2,Success
+PRJ-1100,Agile,IT/Software,Low,High,6,7.3,6.9,52.8,98.6,6,3.5,8,4.2,3,,28.8,12.8,Challenged
+PRJ-1101,Agile,Manufacturing,High,Medium,4,11.4,7.4,599.1,83.8,5,7.0,3,8.7,3,5.3,62.3,4.0,Challenged
+PRJ-1102,Kanban,IT/Software,Medium,Medium,11,9.0,17.6,77.5,73.4,9,6.8,3,6.0,3,5.9,55.2,8.0,Success
+PRJ-1103,Hybrid,Education,High,Low,8,6.1,15.2,110.0,61.8,9,8.3,8,2.8,7,5.9,74.1,13.7,Challenged
+PRJ-1104,Kanban,Finance,Medium,Medium,5,6.3,9.9,84.2,59.2,9,5.9,6,5.2,3,3.9,69.9,4.2,Success
+PRJ-1105,Kanban,IT/Software,Medium,Low,3,,7.2,39.6,80.9,8,10.0,1,4.0,2,6.1,46.3,0.6,Success
+PRJ-1106,Agile,Healthcare,High,Medium,15,1.2,4.4,456.5,59.8,7,6.5,5,6.7,3,4.4,73.7,8.6,Challenged
+PRJ-1107,Agile,IT/Software,Very High,High,3,5.5,23.4,53.1,89.7,9,7.1,3,6.7,3,8.4,64.8,8.5,Failed
+PRJ-1108,Hybrid,IT/Software,Low,High,5,8.5,14.2,29.2,92.2,6,3.3,2,8.6,5,7.5,20.1,0.6,Success
+PRJ-1109,Hybrid,Education,Very High,Medium,8,4.0,6.5,57.4,87.2,6,4.8,6,9.8,7,6.7,37.4,4.0,Failed
+PRJ-1110,Agile,IT/Software,High,Medium,4,6.5,15.4,12.2,65.8,5,7.0,1,9.9,3,5.0,54.4,3.3,Success
+PRJ-1111,Hybrid,Government,High,Low,3,7.6,9.6,46.9,81.3,7,5.8,6,4.7,3,6.3,93.5,9.4,Challenged
+PRJ-1112,Agile,IT/Software,High,Medium,3,3.2,8.4,34.2,77.9,7,6.4,0,7.6,3,7.4,47.6,1.6,Success
+PRJ-1113,Agile,IT/Software,Low,High,10,4.4,13.0,166.9,92.6,10,4.4,3,7.9,7,5.3,76.6,2.8,Success
+PRJ-1114,Waterfall,Education,Low,Low,5,3.0,6.4,45.9,76.6,7,6.2,2,5.6,10,2.8,60.1,4.6,Success
+PRJ-1115,Waterfall,Finance,High,Medium,31,3.4,8.1,218.7,59.5,8,6.2,4,7.0,10,7.4,38.6,3.6,Challenged
+PRJ-1116,Waterfall,IT/Software,Medium,High,4,2.3,10.7,364.5,46.1,9,3.6,5,7.2,2,7.1,66.1,15.5,Challenged
+PRJ-1117,Agile,Finance,Very High,High,4,3.2,7.4,196.6,86.1,5,7.3,2,5.6,3,6.6,79.2,16.2,Failed
+PRJ-1118,Hybrid,IT/Software,Medium,Low,5,9.0,14.9,72.6,73.2,13,2.6,1,8.8,2,4.5,41.8,0.4,Success
+PRJ-1119,Agile,Government,Low,Medium,8,3.2,30.6,103.7,81.2,10,6.4,5,6.9,3,7.9,38.3,1.8,Success
+PRJ-1120,Agile,Finance,High,Low,5,5.8,6.3,19.6,66.2,12,9.5,2,6.2,1,8.3,76.8,0.0,Success
+PRJ-1121,Hybrid,Education,Medium,Low,10,4.2,3.7,78.7,36.8,4,7.4,9,4.3,2,6.6,60.4,2.7,Success
+PRJ-1122,Kanban,Government,High,High,4,8.4,3.0,38.1,78.0,9,7.3,6,8.6,3,5.2,81.1,5.4,Challenged
+PRJ-1123,Hybrid,Finance,High,High,3,8.8,9.1,180.2,90.3,8,4.2,4,6.6,3,5.2,56.6,3.2,Failed
+PRJ-1124,Hybrid,Retail,Very High,High,3,7.7,6.7,1179.4,71.2,7,9.5,1,6.6,2,5.2,69.0,0.3,Challenged
+PRJ-1125,Hybrid,Finance,High,Low,3,6.3,11.3,148.4,81.9,6,8.8,1,5.0,2,5.1,34.3,1.1,Challenged
+PRJ-1126,Waterfall,Retail,High,High,5,4.9,10.8,12.3,70.0,9,4.3,2,8.1,5,5.3,67.4,1.0,Challenged
+PRJ-1127,Agile,IT/Software,High,Medium,6,2.5,3.8,62.7,87.8,5,5.1,3,4.5,2,6.6,77.5,3.6,Failed
+PRJ-1128,Waterfall,Manufacturing,Very High,Medium,5,10.4,3.4,101.7,82.3,8,8.5,1,2.5,5,7.8,41.5,5.7,Failed
+PRJ-1129,Agile,Healthcare,Medium,Medium,13,3.6,11.9,98.2,86.2,9,9.6,4,5.2,3,8.9,77.0,1.9,Success
+PRJ-1130,Agile,Finance,Low,Low,13,7.2,10.8,43.3,75.7,6,3.5,5,7.1,5,4.2,64.9,0.7,Success
+PRJ-1131,Hybrid,Manufacturing,Medium,High,6,8.1,7.7,115.0,64.8,12,4.0,4,7.1,2,4.5,64.3,8.0,Success
+PRJ-1132,Waterfall,Education,Medium,Medium,3,4.1,3.7,26.0,74.2,10,5.7,0,6.8,2,7.7,70.3,9.8,Challenged
+PRJ-1133,Agile,IT/Software,High,Low,5,8.1,13.2,35.0,82.2,5,1.7,3,6.2,5,4.2,73.3,1.6,Challenged
+PRJ-1134,Agile,IT/Software,High,Low,5,7.4,21.4,171.7,73.4,9,6.0,3,6.8,7,3.7,19.3,2.7,Challenged
+PRJ-1135,Hybrid,Education,High,Low,5,9.8,11.8,32.6,59.7,8,8.4,6,10.0,2,4.1,66.2,0.4,Success
+PRJ-1136,Agile,Manufacturing,Low,Low,5,4.3,6.0,154.2,79.4,6,3.1,7,6.9,1,5.6,23.7,1.3,Success
+PRJ-1137,Hybrid,Retail,High,Medium,5,2.3,10.2,22.9,60.3,6,6.3,3,5.7,7,9.3,85.9,7.3,Success
+PRJ-1138,Waterfall,Education,Medium,High,6,4.2,4.4,525.8,60.9,7,4.8,5,6.3,2,5.7,69.7,2.3,Success
+PRJ-1139,Waterfall,Retail,High,Low,5,6.0,18.8,41.5,87.9,8,9.3,2,6.1,2,6.5,30.2,4.6,Failed
+PRJ-1140,Waterfall,Education,High,Low,8,5.6,10.5,72.0,92.8,4,4.9,2,6.6,7,3.6,80.2,14.6,Failed
+PRJ-1141,Hybrid,IT/Software,Medium,Medium,8,4.5,3.5,125.3,55.9,9,9.0,1,4.9,5,8.1,62.7,6.4,Success
+PRJ-1142,Agile,IT/Software,Low,High,4,0.7,8.3,51.1,85.0,8,4.8,7,7.9,2,7.7,45.9,3.0,Success
+PRJ-1143,Hybrid,Education,Low,Medium,13,6.7,13.2,103.9,63.8,8,7.5,5,7.0,10,5.1,64.3,2.3,Success
+PRJ-1144,Waterfall,Manufacturing,High,Medium,4,10.4,8.2,160.0,72.8,8,6.5,0,5.1,3,4.6,60.4,1.1,Challenged
+PRJ-1145,Agile,IT/Software,Very High,Medium,3,6.7,8.5,235.2,37.5,12,5.7,4,8.3,1,7.9,22.6,7.1,Success
+PRJ-1146,Hybrid,Finance,High,Medium,8,7.0,4.8,198.6,90.8,9,4.4,6,3.1,5,5.5,64.4,0.6,Failed
+PRJ-1147,Hybrid,Retail,Low,Low,4,6.9,14.0,75.8,94.7,7,6.6,1,10.0,3,4.7,24.5,0.3,Success
+PRJ-1148,Hybrid,Healthcare,Medium,High,8,6.5,6.8,77.7,93.3,5,5.1,4,9.9,3,5.3,35.2,0.6,Success
+PRJ-1149,Hybrid,Finance,High,Medium,3,7.8,2.7,943.0,87.1,5,4.6,2,9.6,10,6.5,42.6,1.4,Challenged
+PRJ-1150,Hybrid,Healthcare,High,Medium,14,6.5,8.0,232.7,60.7,4,8.9,1,5.6,2,7.5,44.3,4.9,Success
+PRJ-1151,Hybrid,IT/Software,Low,High,10,4.7,18.0,35.8,69.6,8,7.1,2,6.9,5,6.6,70.7,9.9,Success
+PRJ-1152,Hybrid,Finance,Low,Medium,3,3.5,7.9,99.5,60.0,13,7.3,0,5.4,3,6.5,41.6,24.5,Success
+PRJ-1153,Hybrid,Finance,High,Low,3,4.9,28.3,64.4,84.0,6,5.2,2,7.3,2,5.5,88.6,6.6,Challenged
+PRJ-1154,Hybrid,IT/Software,Medium,Medium,17,6.3,12.9,78.6,77.8,11,5.6,4,6.5,5,6.3,48.6,0.8,Success
+PRJ-1155,Waterfall,Education,Medium,Low,5,4.7,12.2,26.3,75.3,11,5.5,4,5.7,5,5.2,57.2,1.6,Challenged
+PRJ-1156,Hybrid,Finance,Low,Low,4,6.3,9.2,59.6,76.9,11,6.7,4,5.7,7,5.5,64.2,0.7,Success
+PRJ-1157,Agile,Government,High,Medium,3,6.6,9.6,550.9,61.2,3,7.3,3,6.6,7,8.8,62.6,0.6,Success
+PRJ-1158,Hybrid,Government,Very High,High,6,7.6,8.5,160.6,66.9,8,5.9,4,10.0,3,6.1,52.9,4.2,Failed
+PRJ-1159,Hybrid,IT/Software,Very High,High,6,8.7,8.3,10.0,58.3,6,4.4,2,8.8,2,5.3,50.9,11.9,Challenged
+PRJ-1160,Agile,Manufacturing,High,Medium,10,5.7,13.7,303.9,71.0,9,7.5,2,6.7,3,4.7,57.7,5.8,Challenged
+PRJ-1161,Hybrid,Healthcare,High,Low,3,2.2,5.7,267.6,66.9,7,6.1,1,6.2,3,1.6,70.7,8.1,Challenged
+PRJ-1162,Agile,Government,Low,Low,3,4.6,5.2,62.8,61.1,10,3.1,2,7.6,2,10.0,57.3,3.5,Success
+PRJ-1163,Agile,IT/Software,High,High,9,5.6,5.1,184.4,85.1,6,1.7,3,5.4,3,10.0,56.2,3.2,Failed
+PRJ-1164,Hybrid,Manufacturing,Medium,Medium,12,,34.0,38.1,90.9,14,6.6,4,6.1,5,7.3,15.9,13.9,Failed
+PRJ-1165,Agile,Manufacturing,High,Medium,3,9.0,13.7,56.2,90.6,6,4.3,2,3.0,3,3.9,56.4,6.4,Challenged
+PRJ-1166,Hybrid,IT/Software,Medium,High,12,5.9,12.0,402.8,79.2,7,6.9,2,6.7,10,10.0,48.8,3.1,Success
+PRJ-1167,Hybrid,IT/Software,Medium,High,7,6.5,5.3,68.6,64.0,13,4.4,2,6.7,2,3.2,62.7,2.0,Success
+PRJ-1168,Waterfall,Manufacturing,Low,High,12,8.9,14.5,13.9,78.0,11,6.3,1,5.5,3,6.8,74.4,0.5,Success
+PRJ-1169,Agile,Education,Medium,Low,7,3.9,9.3,84.5,57.6,6,5.2,2,7.3,5,2.6,63.2,8.6,Success
+PRJ-1170,Agile,Finance,Low,High,3,6.9,11.3,83.2,91.4,12,9.5,3,6.7,3,1.7,64.0,0.9,Success
+PRJ-1171,Waterfall,Manufacturing,Medium,High,6,5.2,5.6,298.4,71.3,8,7.9,2,5.5,1,6.5,57.1,3.6,Success
+PRJ-1172,Kanban,Finance,Very High,Medium,12,5.0,11.0,91.3,88.9,12,8.7,2,8.0,2,6.7,38.3,5.1,Failed
+PRJ-1173,Waterfall,Education,Medium,Medium,4,3.6,7.7,59.1,85.7,8,6.0,0,6.2,2,6.2,35.0,6.8,Failed
+PRJ-1174,Agile,IT/Software,High,Medium,6,9.7,6.3,256.0,74.3,12,7.6,1,4.6,5,9.0,65.6,0.4,Success
+PRJ-1175,Waterfall,Government,Very High,High,6,4.6,15.5,101.6,75.0,12,6.2,2,3.3,7,5.9,35.9,0.1,Failed
+PRJ-1176,Waterfall,IT/Software,Very High,Low,3,7.2,4.0,42.5,91.1,8,8.9,4,9.1,2,7.6,42.4,6.1,Failed
+PRJ-1177,Hybrid,Finance,High,Medium,17,0.8,14.0,285.7,60.9,12,5.9,0,6.7,2,4.4,48.4,3.0,Challenged
+PRJ-1178,Agile,IT/Software,High,Low,4,8.4,15.0,109.3,67.4,6,,2,6.7,2,8.6,42.2,1.0,Success
+PRJ-1179,Hybrid,IT/Software,Medium,High,9,8.1,5.9,90.3,57.8,3,2.0,2,6.4,2,8.8,55.5,20.1,Success
+PRJ-1180,Waterfall,Healthcare,Medium,Low,7,5.7,6.1,107.5,90.1,6,9.3,4,8.7,2,5.5,77.5,7.8,Challenged
+PRJ-1181,Kanban,IT/Software,Medium,Low,13,4.9,8.7,30.9,73.7,9,7.0,1,6.8,2,6.8,40.3,4.3,Success
+PRJ-1182,Agile,Government,High,Medium,9,6.5,11.8,53.1,93.0,7,7.1,1,9.3,3,4.6,28.6,6.1,Failed
+PRJ-1183,Waterfall,IT/Software,High,High,6,11.2,9.1,90.3,94.1,7,9.0,3,6.8,2,5.6,19.0,0.8,Failed
+PRJ-1184,Kanban,Finance,Medium,Low,4,1.1,12.9,74.1,61.4,8,2.7,1,1.7,3,7.5,84.0,16.4,Challenged
+PRJ-1185,Agile,Finance,Low,Low,11,7.5,28.7,321.3,57.8,12,5.3,4,8.8,2,7.0,29.2,28.1,Success
+PRJ-1186,Kanban,IT/Software,High,High,3,3.2,7.4,111.9,88.7,5,5.5,6,7.1,5,2.5,61.7,5.2,Failed
+PRJ-1187,Hybrid,IT/Software,Low,Medium,10,5.5,3.6,211.6,78.0,7,7.5,2,5.6,10,3.7,67.7,5.5,Success
+PRJ-1188,Agile,Finance,High,High,4,4.9,16.4,90.9,30.0,9,4.6,4,6.0,3,4.8,48.6,6.1,Success
+PRJ-1189,Agile,Healthcare,High,Low,13,4.4,27.4,258.9,70.9,6,3.6,2,5.9,1,6.4,48.6,5.5,Challenged
+PRJ-1190,Hybrid,Finance,High,Medium,8,5.5,12.6,134.0,69.9,6,3.6,3,4.3,2,4.2,72.8,2.9,Failed
+PRJ-1191,Agile,Healthcare,High,Low,10,2.7,5.2,91.2,84.1,5,8.3,8,8.1,2,3.2,71.0,3.9,Challenged
+PRJ-1192,Waterfall,Healthcare,Very High,Low,7,8.1,9.3,88.8,51.5,6,4.5,1,5.7,2,1.0,72.4,1.7,Challenged
+PRJ-1193,Agile,IT/Software,Medium,Medium,3,1.0,5.1,34.7,96.9,9,4.9,2,4.9,3,10.0,59.9,3.0,Challenged
+PRJ-1194,Waterfall,Healthcare,High,Medium,4,6.8,14.7,149.4,84.0,13,7.3,2,10.0,3,6.4,70.0,2.9,Challenged
+PRJ-1195,Agile,Retail,High,High,10,4.7,4.4,86.5,98.1,7,4.6,2,4.4,2,3.1,75.1,1.7,Failed
+PRJ-1196,Hybrid,Healthcare,Medium,Medium,8,2.6,8.3,54.5,81.8,4,2.6,2,6.3,5,8.1,47.3,7.7,Challenged
+PRJ-1197,Kanban,Manufacturing,Low,Medium,13,6.0,5.5,272.2,30.0,9,2.8,3,2.4,2,9.0,71.9,2.6,Success
+PRJ-1198,Kanban,Finance,Medium,Medium,9,1.6,10.8,25.8,70.3,9,5.9,2,8.8,2,,47.1,4.0,Challenged
+PRJ-1199,Hybrid,Education,Medium,High,4,5.6,8.0,59.0,74.0,6,7.0,7,6.0,5,7.2,48.6,0.8,Success
+PRJ-1200,Agile,Education,High,Medium,4,1.9,11.1,251.6,43.2,6,5.6,4,8.0,2,8.6,85.3,3.2,Success
+PRJ-1201,Hybrid,Healthcare,High,Medium,7,6.7,10.1,123.4,44.9,8,6.9,2,4.8,5,7.2,52.0,7.2,Success
+PRJ-1202,Agile,Retail,Medium,Medium,3,3.2,5.5,85.8,79.4,7,2.8,1,3.6,10,,40.8,2.9,Success
+PRJ-1203,Agile,IT/Software,Low,Medium,17,4.4,14.5,115.7,43.0,13,2.9,2,5.2,5,2.9,46.4,4.1,Success
+PRJ-1204,Agile,IT/Software,Very High,Medium,9,6.2,9.7,107.7,87.5,8,10.0,1,8.9,2,1.0,57.2,6.0,Failed
+PRJ-1205,Waterfall,Education,Low,High,13,3.6,5.5,19.8,78.3,4,8.5,3,7.5,3,7.7,40.3,2.5,Success
+PRJ-1206,Hybrid,Government,Medium,Medium,3,5.4,38.3,63.5,80.9,13,7.5,4,3.6,3,5.6,14.7,2.2,Failed
+PRJ-1207,Hybrid,IT/Software,High,High,13,1.7,13.3,453.3,72.7,8,4.7,2,2.1,10,5.1,21.6,0.4,Failed
+PRJ-1208,Waterfall,IT/Software,High,Low,22,7.1,9.1,46.6,82.3,9,5.5,3,5.9,10,7.9,70.2,4.4,Failed
+PRJ-1209,Agile,IT/Software,Low,Medium,3,9.9,23.3,65.5,54.5,7,6.0,1,8.5,2,4.1,79.4,6.1,Success
+PRJ-1210,Kanban,IT/Software,Low,High,10,12.5,30.1,52.4,82.2,7,8.6,1,5.1,7,5.9,46.7,4.4,Success
+PRJ-1211,Waterfall,Education,Low,Low,7,,9.1,82.5,96.6,5,6.8,0,8.4,2,6.1,64.3,1.7,Success
+PRJ-1212,Waterfall,Healthcare,High,High,3,7.5,12.3,50.2,83.3,3,7.1,4,6.7,2,7.4,87.9,1.5,Failed
+PRJ-1213,Agile,Finance,High,Medium,9,1.0,5.5,146.5,39.0,8,5.7,2,9.7,3,6.7,73.8,0.9,Success
+PRJ-1214,Hybrid,Finance,Medium,High,11,9.3,9.1,109.7,60.1,9,7.6,4,5.3,2,6.7,62.3,0.2,Success
+PRJ-1215,Hybrid,IT/Software,High,Medium,5,7.4,8.9,195.1,90.0,8,6.6,7,6.4,7,5.2,57.9,2.8,Challenged
+PRJ-1216,Agile,IT/Software,High,Medium,13,4.3,11.1,31.5,83.6,11,6.1,5,5.3,2,5.2,47.8,0.9,Failed
+PRJ-1217,Agile,Manufacturing,Low,Low,3,8.6,12.2,64.0,89.6,12,4.5,1,8.3,5,6.7,55.4,5.9,Success
+PRJ-1218,Hybrid,Retail,Medium,Medium,3,4.9,14.0,71.8,59.5,6,,2,7.6,10,5.0,78.1,16.3,Success
+PRJ-1219,Hybrid,Government,High,Low,7,4.4,11.5,142.0,53.5,7,3.8,4,3.4,5,4.3,46.6,0.4,Challenged
+PRJ-1220,Agile,IT/Software,Medium,Low,7,6.7,4.8,40.7,73.8,9,5.9,4,7.7,2,8.6,54.3,11.2,Success
+PRJ-1221,Kanban,Government,Medium,Low,5,2.8,5.7,224.9,64.9,10,6.2,2,3.8,5,4.7,50.3,5.4,Success
+PRJ-1222,Agile,Education,High,Medium,11,8.1,7.2,294.8,67.2,8,1.2,2,4.9,3,5.1,40.2,9.8,Failed
+PRJ-1223,Waterfall,Education,Very High,High,9,2.9,8.4,33.5,95.0,10,5.5,2,7.8,5,8.5,82.1,0.8,Failed
+PRJ-1224,Kanban,Healthcare,High,Low,11,2.9,18.7,55.1,75.1,8,3.6,3,4.2,2,4.6,65.6,11.8,Failed
+PRJ-1225,Waterfall,Finance,High,Low,6,3.2,5.0,52.9,73.9,5,7.0,3,5.8,3,6.6,79.4,15.8,Failed
+PRJ-1226,Waterfall,Finance,High,Medium,9,7.4,8.0,1251.9,95.2,9,7.3,1,7.9,5,6.8,69.3,11.9,Challenged
+PRJ-1227,Agile,IT/Software,Medium,Low,5,4.0,17.7,58.6,80.6,13,5.1,3,7.2,5,,68.1,7.7,Success
+PRJ-1228,Agile,IT/Software,High,Low,20,2.1,8.3,481.8,71.0,14,7.1,4,7.1,10,5.2,55.2,0.5,Challenged
+PRJ-1229,Kanban,IT/Software,Medium,Low,4,4.0,13.1,25.4,47.2,9,7.2,1,7.9,1,3.7,44.9,1.2,Success
+PRJ-1230,Waterfall,Healthcare,Medium,High,21,5.4,9.2,33.5,71.5,4,5.5,1,8.9,2,7.3,62.3,12.2,Success
+PRJ-1231,Hybrid,Education,High,High,7,2.5,11.6,45.3,89.4,10,9.1,3,4.3,3,8.2,42.3,1.3,Challenged
+PRJ-1232,Agile,Healthcare,High,Medium,3,2.6,8.7,38.6,67.3,4,4.5,4,7.1,2,8.0,74.7,2.1,Challenged
+PRJ-1233,Agile,IT/Software,Medium,Medium,14,10.8,14.9,68.9,53.0,9,8.9,3,8.2,2,,55.4,0.3,Success
+PRJ-1234,Agile,Retail,Very High,Medium,7,3.3,3.9,44.3,62.5,4,5.5,3,7.9,2,2.0,43.8,4.9,Failed
+PRJ-1235,Hybrid,Retail,Low,Medium,11,4.7,8.0,39.7,85.2,9,4.3,3,6.2,5,7.5,38.3,4.1,Success
+PRJ-1236,Agile,Education,Medium,Medium,13,4.6,11.9,286.7,78.5,3,5.3,3,6.1,7,5.8,56.8,16.3,Challenged
+PRJ-1237,Hybrid,Retail,Low,Medium,8,4.4,13.7,306.1,78.4,11,3.8,2,8.0,1,4.8,73.0,11.1,Success
+PRJ-1238,Waterfall,Healthcare,High,Medium,5,7.1,24.4,232.6,77.8,7,7.6,4,6.9,2,7.3,59.3,3.5,Challenged
+PRJ-1239,Kanban,Retail,High,Low,12,7.9,7.9,152.0,85.9,4,2.8,1,8.5,2,6.5,75.1,4.7,Challenged
+PRJ-1240,Agile,IT/Software,Medium,Medium,7,4.7,24.2,98.8,63.0,8,8.8,2,6.7,3,8.0,20.9,2.7,Success
+PRJ-1241,Hybrid,Finance,High,High,10,2.4,6.7,54.8,90.7,6,4.1,5,5.8,5,6.7,75.9,0.7,Failed
+PRJ-1242,Hybrid,IT/Software,Medium,Medium,3,8.7,22.1,34.7,82.8,5,7.7,2,3.3,1,5.5,72.6,10.1,Success
+PRJ-1243,Hybrid,IT/Software,High,High,9,5.3,16.3,129.4,73.7,6,6.0,4,6.1,3,5.3,76.8,4.0,Challenged
+PRJ-1244,Hybrid,IT/Software,Medium,High,5,9.8,5.8,27.8,66.8,5,6.5,4,4.3,2,7.2,20.0,2.8,Success
+PRJ-1245,Hybrid,Manufacturing,Medium,Low,16,0.5,12.0,33.3,48.9,8,4.8,3,3.2,10,3.3,45.9,0.4,Success
+PRJ-1246,Waterfall,Education,Very High,Medium,10,6.0,9.7,285.1,91.4,11,6.7,1,4.9,7,5.0,48.8,5.5,Failed
+PRJ-1247,Agile,Healthcare,Medium,Medium,8,10.3,14.5,602.2,56.9,9,6.3,3,7.8,7,1.6,67.4,2.6,Success
+PRJ-1248,Agile,IT/Software,Low,High,9,4.6,8.7,133.4,71.4,5,3.1,2,6.1,2,6.8,84.5,1.5,Success
+PRJ-1249,Kanban,Government,High,High,4,4.9,8.3,272.2,74.7,9,4.1,3,6.8,3,7.3,79.8,10.5,Challenged
+PRJ-1250,Waterfall,Manufacturing,Very High,Medium,16,6.2,22.7,70.4,65.9,9,4.9,3,7.7,2,4.5,79.5,1.0,Failed
+PRJ-1251,Hybrid,Finance,Medium,Low,19,4.1,9.4,23.6,79.3,9,4.5,5,6.4,3,3.8,74.4,3.6,Challenged
+PRJ-1252,Waterfall,Manufacturing,Low,High,8,4.7,16.4,166.0,91.6,9,8.5,1,5.3,2,7.9,57.6,7.9,Success
+PRJ-1253,Agile,IT/Software,Medium,Low,16,4.7,8.7,159.1,97.9,10,6.0,1,5.7,5,4.6,66.6,9.5,Failed
+PRJ-1254,Agile,Finance,High,High,5,3.9,27.1,96.7,97.8,7,4.4,2,7.9,3,7.3,43.8,8.5,Failed
+PRJ-1255,Hybrid,Retail,Medium,High,4,8.6,6.6,70.6,67.4,11,5.0,5,6.5,3,6.0,66.8,11.3,Success
+PRJ-1256,Waterfall,IT/Software,High,Medium,7,6.7,6.9,235.6,69.9,11,5.0,3,1.9,5,4.9,56.1,0.8,Challenged
+PRJ-1257,Agile,Healthcare,Very High,Medium,9,6.1,24.9,33.6,99.8,7,5.4,3,5.9,3,7.2,64.7,14.1,Failed
+PRJ-1258,Waterfall,Government,Medium,Medium,6,7.5,7.6,41.5,46.4,11,3.8,1,7.5,2,6.1,24.6,0.1,Success
+PRJ-1259,Agile,Education,Medium,Medium,9,4.8,26.1,32.8,72.8,7,4.4,3,6.8,3,9.0,45.2,1.5,Success
+PRJ-1260,Waterfall,IT/Software,Medium,Medium,8,3.6,17.0,98.0,58.4,6,7.5,3,4.7,10,4.5,37.4,0.4,Success
+PRJ-1261,Agile,IT/Software,Low,High,4,4.0,9.1,30.3,36.4,4,6.4,5,5.2,3,3.4,84.0,14.6,Success
+PRJ-1262,Hybrid,IT/Software,Very High,High,9,5.5,3.4,45.4,82.5,7,5.7,3,3.0,3,6.0,35.2,2.8,Failed
+PRJ-1263,Agile,Manufacturing,Medium,High,11,2.9,9.9,44.4,68.0,9,6.0,2,7.5,7,7.0,77.2,1.9,Success
+PRJ-1264,Waterfall,Finance,Medium,Low,8,4.2,10.6,69.4,94.9,10,,2,7.6,3,5.6,34.1,0.9,Challenged
+PRJ-1265,Agile,IT/Software,High,High,13,4.2,20.1,20.3,67.6,6,5.6,7,6.3,10,9.6,64.9,0.8,Challenged
+PRJ-1266,Agile,Retail,Medium,High,4,10.8,25.9,98.2,59.4,5,7.0,1,5.9,2,8.4,69.9,4.8,Success
+PRJ-1267,Agile,Healthcare,High,Medium,9,0.5,6.6,313.3,86.4,7,6.9,1,,3,4.9,69.2,0.2,Failed
+PRJ-1268,Waterfall,IT/Software,Low,Low,4,5.1,16.1,103.1,85.2,13,2.9,3,7.1,2,6.1,33.2,4.5,Challenged
+PRJ-1269,Waterfall,Healthcare,High,Medium,4,9.8,15.8,420.4,51.9,7,5.7,5,3.5,3,2.4,44.7,7.5,Challenged
+PRJ-1270,Agile,Manufacturing,Very High,High,5,5.8,19.0,341.7,81.7,12,3.0,2,7.9,2,8.1,44.2,4.6,Failed
+PRJ-1271,Hybrid,IT/Software,High,Medium,4,7.4,13.5,195.9,89.8,9,7.3,5,7.5,2,4.6,18.3,8.8,Failed
+PRJ-1272,Hybrid,IT/Software,Very High,High,5,5.7,3.1,97.0,82.3,14,7.5,2,8.6,2,6.4,66.8,1.5,Challenged
+PRJ-1273,Hybrid,Government,Medium,Medium,6,3.8,9.1,92.1,57.3,9,4.8,2,6.6,2,5.5,83.0,0.4,Success
+PRJ-1274,Agile,Healthcare,Medium,High,11,0.5,5.0,193.2,86.3,5,5.8,3,5.6,2,3.0,96.0,6.4,Challenged
+PRJ-1275,Waterfall,Healthcare,High,Low,6,6.0,8.8,60.8,82.4,6,1.8,6,7.3,5,7.7,83.1,8.8,Failed
+PRJ-1276,Agile,Finance,High,Medium,3,3.6,18.0,13.7,69.5,5,7.9,0,7.9,2,3.9,66.5,3.5,Success
+PRJ-1277,Agile,IT/Software,Medium,Medium,13,3.5,12.0,147.2,67.8,4,7.4,2,4.4,3,5.0,36.0,8.6,Success
+PRJ-1278,Kanban,IT/Software,Medium,Low,4,4.3,19.9,29.0,91.4,10,8.3,4,6.4,1,7.7,55.9,3.1,Success
+PRJ-1279,Agile,Finance,Low,High,7,9.9,12.2,34.4,74.7,6,9.0,7,7.0,2,4.1,76.6,1.1,Success
+PRJ-1280,Waterfall,IT/Software,Medium,Low,9,11.5,4.6,90.0,41.3,12,3.6,2,7.4,7,9.0,61.7,3.2,Success
+PRJ-1281,Waterfall,IT/Software,Medium,Medium,8,6.0,2.2,81.8,56.4,4,7.8,3,5.9,5,4.0,30.0,1.2,Success
+PRJ-1282,Hybrid,Government,High,Medium,12,4.3,10.9,21.9,83.0,6,9.0,5,7.6,5,3.7,76.8,3.2,Challenged
+PRJ-1283,Waterfall,Retail,Medium,Medium,9,2.6,8.8,106.2,76.5,8,3.0,3,4.8,3,6.1,66.8,0.8,Failed
+PRJ-1284,Agile,Education,Low,Low,4,6.7,5.6,236.5,30.3,12,5.7,2,10.0,2,9.3,35.4,1.0,Success
+PRJ-1285,Agile,Government,High,Low,21,,3.6,29.1,72.5,9,5.3,6,5.4,2,6.0,41.3,10.7,Challenged
+PRJ-1286,Waterfall,IT/Software,High,High,8,4.9,6.4,321.3,61.9,5,7.7,6,7.2,3,8.0,37.4,0.6,Challenged
+PRJ-1287,Agile,Retail,Very High,Medium,6,0.5,8.9,18.9,45.3,6,1.2,4,5.5,5,3.3,57.6,1.3,Failed
+PRJ-1288,Agile,IT/Software,High,High,11,7.2,14.9,747.9,76.3,8,9.6,5,6.7,7,5.3,66.5,27.0,Challenged
+PRJ-1289,Agile,Retail,Medium,High,8,8.0,11.2,59.7,91.1,7,5.8,2,4.6,2,5.4,56.6,4.3,Success
+PRJ-1290,Agile,Retail,High,Low,9,1.5,26.2,104.1,77.4,5,7.8,2,8.4,2,3.5,42.0,4.4,Challenged
+PRJ-1291,Agile,Education,High,Medium,25,5.9,5.4,13.6,57.1,9,5.9,2,5.0,2,2.8,63.8,9.3,Success
+PRJ-1292,Agile,Retail,Low,Medium,6,6.6,16.9,84.6,72.7,8,7.0,5,6.6,5,5.5,30.8,3.7,Success
+PRJ-1293,Waterfall,Healthcare,High,High,6,5.3,10.3,113.1,50.2,11,1.4,3,6.4,2,9.2,44.8,1.3,Challenged
+PRJ-1294,Hybrid,IT/Software,Very High,High,7,3.5,15.1,82.6,79.4,6,5.2,1,5.2,3,6.4,72.7,2.7,Failed
+PRJ-1295,Hybrid,Finance,Medium,Medium,12,8.0,7.7,51.3,95.5,12,7.7,2,1.9,7,4.6,63.5,7.0,Challenged
+PRJ-1296,Agile,Healthcare,Medium,High,3,4.5,19.0,34.9,66.5,8,6.6,1,8.4,5,1.9,51.4,10.3,Success
+PRJ-1297,Agile,IT/Software,Low,Low,3,1.8,11.9,278.8,80.5,8,2.7,1,6.8,1,5.3,84.1,1.6,Success
+PRJ-1298,Agile,Manufacturing,Medium,High,5,0.5,6.6,92.8,80.7,5,6.1,1,3.4,1,5.1,79.7,1.5,Challenged
+PRJ-1299,Waterfall,Retail,Medium,High,3,8.7,9.9,420.2,92.3,11,4.4,4,3.1,5,6.8,77.3,2.0,Challenged
+PRJ-1300,Hybrid,IT/Software,High,Low,5,7.0,8.6,53.2,78.0,8,4.2,6,5.9,3,5.5,68.1,4.5,Failed
+PRJ-1301,Agile,Education,Low,Medium,9,5.7,13.4,58.3,89.7,4,3.0,3,6.4,5,7.3,94.9,1.6,Success
+PRJ-1302,Kanban,Retail,Very High,Low,4,4.4,4.9,203.5,46.3,7,7.2,3,6.1,2,7.5,63.9,11.2,Success
+PRJ-1303,Agile,Retail,High,Medium,3,,9.8,17.8,82.8,7,8.2,2,9.1,7,,79.6,19.1,Challenged
+PRJ-1304,Waterfall,Retail,High,High,7,2.8,12.6,26.8,84.2,5,10.0,3,3.5,5,5.9,58.0,5.7,Challenged
+PRJ-1305,Hybrid,Healthcare,High,Medium,11,4.4,10.2,269.7,64.3,6,3.1,3,6.9,7,6.1,57.4,17.6,Failed
+PRJ-1306,Hybrid,Retail,Low,Low,3,0.5,22.4,27.9,66.8,9,7.5,4,7.7,2,2.5,44.5,1.7,Success
+PRJ-1307,Hybrid,Education,Medium,Medium,11,3.7,15.9,14.6,88.9,8,7.7,2,7.6,2,7.4,40.7,8.4,Success
+PRJ-1308,Hybrid,IT/Software,High,High,11,4.7,9.9,583.2,89.3,6,4.8,4,8.1,2,9.4,80.6,5.7,Failed
+PRJ-1309,Agile,Healthcare,High,Medium,11,7.0,11.4,22.3,65.1,8,4.2,3,6.7,7,6.1,51.2,1.5,Challenged
+PRJ-1310,Hybrid,Education,High,Medium,13,5.4,11.9,108.2,47.1,9,3.8,3,6.9,2,4.4,57.2,1.9,Success
+PRJ-1311,Agile,IT/Software,Medium,Low,22,7.5,12.7,96.5,79.8,5,4.9,2,5.9,2,6.0,66.5,3.4,Success
+PRJ-1312,Hybrid,Manufacturing,Very High,High,6,8.9,3.3,10.0,55.4,9,6.4,2,3.8,2,5.1,71.3,7.8,Challenged
+PRJ-1313,Waterfall,Manufacturing,Low,High,7,8.1,8.3,68.9,81.1,15,8.7,6,7.1,5,6.1,74.8,10.3,Success
+PRJ-1314,Hybrid,IT/Software,Very High,Medium,6,6.7,4.1,141.0,89.9,6,8.2,4,5.8,7,5.4,49.8,5.0,Failed
+PRJ-1315,Waterfall,Healthcare,Very High,Low,7,5.5,21.5,128.3,79.0,7,2.8,1,5.2,5,1.7,81.9,6.4,Failed
+PRJ-1316,Waterfall,Education,Medium,Low,15,3.0,9.6,222.2,70.8,7,4.4,4,7.2,3,6.2,14.3,1.5,Challenged
+PRJ-1317,Waterfall,Healthcare,High,Low,3,7.3,8.9,61.1,82.9,11,8.6,2,7.3,10,10.0,66.0,6.8,Challenged
+PRJ-1318,Hybrid,IT/Software,Low,Medium,4,9.7,17.1,183.6,46.9,7,4.5,3,5.2,1,3.3,27.7,4.6,Success
+PRJ-1319,Agile,IT/Software,Medium,High,14,6.4,12.9,45.2,85.5,9,5.9,1,7.0,7,8.2,22.1,1.3,Success
+PRJ-1320,Agile,Finance,High,Medium,12,10.3,5.1,22.0,86.5,6,2.6,5,6.4,3,6.8,43.0,15.0,Failed
+PRJ-1321,Agile,Retail,High,High,6,1.7,9.6,24.6,75.4,12,8.3,1,6.8,3,4.2,33.7,3.6,Challenged
+PRJ-1322,Agile,IT/Software,Very High,Medium,11,2.6,8.2,20.9,67.8,14,2.2,2,8.8,2,3.3,78.1,7.9,Failed
+PRJ-1323,Hybrid,Manufacturing,High,High,8,,3.5,247.0,94.5,9,2.7,1,7.3,1,6.5,51.9,3.7,Failed
+PRJ-1324,Agile,IT/Software,Medium,High,15,6.2,6.6,19.8,63.0,6,8.1,3,7.2,2,6.7,35.8,13.5,Success
+PRJ-1325,Kanban,Finance,High,Low,7,8.8,8.9,118.4,49.6,7,9.8,3,,2,3.0,35.5,0.8,Success
+PRJ-1326,Agile,Government,Very High,Medium,12,5.5,9.3,69.0,83.4,6,5.4,2,5.2,3,7.9,58.1,3.9,Failed
+PRJ-1327,Agile,Education,Low,Medium,27,3.3,4.1,81.2,83.1,7,5.9,4,7.4,2,5.0,33.2,0.1,Success
+PRJ-1328,Hybrid,IT/Software,Very High,Low,9,5.0,19.9,352.0,76.9,9,7.8,1,3.6,2,7.0,81.0,1.1,Failed
+PRJ-1329,Hybrid,Finance,Low,Medium,7,1.7,9.4,58.1,67.0,6,6.6,4,5.9,7,7.4,86.7,1.6,Success
+PRJ-1330,Waterfall,IT/Software,High,Medium,10,2.7,10.2,165.9,70.3,6,5.3,3,5.1,7,7.8,44.9,3.2,Challenged
+PRJ-1331,Waterfall,Healthcare,Medium,High,6,7.9,12.7,93.5,83.1,5,5.0,2,6.2,10,,30.0,8.6,Challenged
+PRJ-1332,Hybrid,Manufacturing,Low,Medium,24,7.7,6.2,77.3,92.6,5,2.9,1,6.1,5,10.0,45.1,3.1,Success
+PRJ-1333,Agile,IT/Software,Medium,High,8,6.4,13.1,897.8,61.4,6,6.5,2,6.7,5,4.2,74.8,4.1,Success
+PRJ-1334,Kanban,IT/Software,High,Medium,6,1.2,8.0,21.3,68.8,12,5.8,3,7.3,5,7.8,74.7,12.9,Failed
+PRJ-1335,Kanban,Finance,Medium,High,4,4.6,5.8,326.7,48.5,4,5.1,4,8.2,5,5.0,91.3,7.1,Success
+PRJ-1336,Hybrid,Retail,Low,Medium,12,2.4,14.1,173.5,95.1,9,4.0,1,8.4,2,6.1,46.0,0.3,Challenged
+PRJ-1337,Agile,Retail,High,High,11,8.4,24.4,55.7,71.9,6,4.2,3,6.1,2,5.8,74.1,1.0,Success
+PRJ-1338,Hybrid,IT/Software,Very High,Medium,5,4.0,15.4,459.1,63.1,5,7.2,2,5.4,2,6.9,83.2,0.2,Failed
+PRJ-1339,Agile,Education,Medium,Medium,9,2.8,17.4,14.2,66.4,11,7.8,6,5.1,5,8.1,69.8,0.4,Success
+PRJ-1340,Agile,Finance,Medium,Medium,3,5.6,7.3,53.4,54.6,6,5.3,3,5.9,5,4.8,37.8,2.1,Success
+PRJ-1341,Agile,Finance,Medium,Medium,8,3.9,3.8,26.9,91.0,2,5.1,8,4.7,3,4.2,56.2,6.5,Challenged
+PRJ-1342,Waterfall,Education,Low,Low,9,9.2,24.4,135.9,72.2,9,4.3,4,7.3,1,1.9,30.9,1.4,Success
+PRJ-1343,Hybrid,Retail,High,Low,17,3.7,34.2,29.6,61.3,8,7.9,1,8.3,2,6.4,24.9,2.5,Challenged
+PRJ-1344,Hybrid,Retail,High,Low,5,2.0,25.2,138.8,87.6,9,6.1,2,3.8,5,5.7,65.7,2.5,Failed
+PRJ-1345,Hybrid,Healthcare,High,High,3,0.5,8.2,74.7,62.8,9,6.7,2,6.5,3,6.2,47.4,4.5,Success
+PRJ-1346,Waterfall,Finance,Medium,Low,4,5.4,5.0,55.7,84.3,10,6.7,8,9.3,3,5.8,82.4,11.2,Challenged
+PRJ-1347,Agile,Education,High,Low,3,4.1,5.3,132.8,55.4,7,5.4,0,3.8,2,7.5,49.2,20.4,Success
+PRJ-1348,Agile,IT/Software,High,High,14,1.9,3.6,68.8,72.7,7,3.7,3,9.2,3,5.0,63.7,4.6,Failed
+PRJ-1349,Kanban,Healthcare,High,Medium,16,8.5,9.4,30.3,71.1,9,4.0,6,5.0,10,6.7,58.2,3.5,Challenged
+PRJ-1350,Agile,Finance,High,Medium,8,7.2,26.1,1482.3,71.9,7,8.3,3,5.4,7,5.9,54.8,5.7,Success
+PRJ-1351,Hybrid,Manufacturing,High,Low,13,5.4,9.2,55.3,68.7,10,4.5,0,7.6,1,4.1,47.3,5.5,Success
+PRJ-1352,Waterfall,IT/Software,High,High,7,8.9,12.0,10.0,87.7,11,5.2,2,7.4,3,4.6,44.4,3.7,Failed
+PRJ-1353,Waterfall,IT/Software,Medium,High,7,7.2,22.8,38.8,73.9,8,3.7,3,6.3,2,7.8,73.4,6.7,Challenged
+PRJ-1354,Hybrid,Retail,Very High,High,6,3.4,7.8,25.3,67.5,9,3.6,4,5.1,3,,71.1,3.4,Failed
+PRJ-1355,Waterfall,IT/Software,High,Medium,6,2.9,33.8,205.6,63.2,9,4.5,1,4.3,3,,52.3,28.2,Failed
+PRJ-1356,Hybrid,Healthcare,High,High,3,7.5,33.0,124.2,93.6,6,9.4,6,6.4,2,5.7,33.1,0.3,Challenged
+PRJ-1357,Kanban,IT/Software,Medium,Low,8,6.5,9.2,134.1,84.7,9,7.3,3,6.1,5,1.5,63.1,2.9,Success
+PRJ-1358,Waterfall,IT/Software,High,Low,7,5.9,7.1,62.2,56.4,10,4.9,4,5.1,3,2.7,51.0,2.5,Challenged
+PRJ-1359,Agile,IT/Software,High,Low,10,3.4,15.2,68.1,79.0,9,8.2,2,6.0,10,5.5,79.1,7.4,Challenged
+PRJ-1360,Waterfall,IT/Software,Medium,Medium,7,7.0,8.1,62.1,62.4,12,5.7,5,7.0,1,3.0,17.7,1.1,Success
+PRJ-1361,Kanban,Government,Low,Medium,6,3.6,5.0,83.0,93.8,15,8.7,5,8.4,2,8.3,75.1,2.8,Success
+PRJ-1362,Agile,IT/Software,High,Medium,4,5.2,21.5,207.5,74.2,11,10.0,8,6.9,5,4.4,37.4,6.0,Success
+PRJ-1363,Waterfall,Retail,High,Low,7,9.1,20.7,126.0,84.5,8,8.1,4,6.2,5,5.5,72.1,4.6,Challenged
+PRJ-1364,Waterfall,Healthcare,High,Medium,10,3.8,10.9,148.4,70.5,5,6.2,2,5.0,3,9.5,63.7,3.9,Challenged
+PRJ-1365,Hybrid,Finance,Medium,High,4,1.6,4.7,148.3,41.5,7,7.4,3,5.2,10,8.1,48.8,2.9,Success
+PRJ-1366,Agile,Healthcare,High,Medium,7,2.9,4.8,218.0,73.2,6,6.0,2,6.9,3,6.7,59.4,7.0,Challenged
+PRJ-1367,Hybrid,Healthcare,Low,High,8,8.0,10.6,120.1,84.5,8,2.3,1,7.0,3,6.4,56.7,5.2,Success
+PRJ-1368,Kanban,Education,Medium,Low,5,6.1,7.4,128.9,83.9,8,4.7,3,6.1,7,4.5,28.7,10.4,Challenged
+PRJ-1369,Agile,IT/Software,Medium,High,5,5.2,8.1,295.5,89.5,9,4.1,3,8.1,3,7.5,20.3,6.6,Success
+PRJ-1370,Agile,Finance,Medium,Medium,8,4.2,18.4,46.3,54.5,8,4.6,1,6.6,3,6.4,87.2,0.8,Success
+PRJ-1371,Kanban,Government,Medium,Low,4,6.7,15.5,38.3,70.4,8,9.6,1,5.6,5,5.7,27.1,4.8,Success
+PRJ-1372,Agile,Retail,Medium,Low,8,3.4,22.8,27.5,98.9,5,,1,5.3,3,7.3,87.2,0.2,Success
+PRJ-1373,Hybrid,Government,Low,Medium,4,6.3,5.5,108.1,65.4,7,6.9,2,5.2,2,7.3,73.1,2.4,Success
+PRJ-1374,Waterfall,Finance,Medium,High,12,3.7,8.1,14.1,79.6,8,7.6,2,7.4,2,4.1,47.9,2.7,Success
+PRJ-1375,Agile,Education,High,Medium,23,3.3,15.7,142.9,92.5,10,2.2,1,5.4,3,7.8,71.9,9.7,Failed
+PRJ-1376,Hybrid,Healthcare,Medium,Medium,4,3.9,13.1,80.7,86.5,11,7.5,0,6.7,1,5.8,66.2,1.0,Challenged
+PRJ-1377,Waterfall,Healthcare,Medium,High,9,4.6,25.0,280.0,68.0,3,7.9,2,5.0,7,6.2,26.3,5.2,Success
+PRJ-1378,Waterfall,IT/Software,High,Medium,5,5.4,12.8,46.0,59.5,7,1.5,2,,2,3.4,34.5,1.1,Failed
+PRJ-1379,Agile,Healthcare,Low,Medium,12,6.1,30.2,73.5,78.4,16,7.5,3,6.4,2,3.4,58.0,14.8,Success
+PRJ-1380,Waterfall,IT/Software,High,Medium,3,0.5,13.8,276.5,72.4,7,3.2,7,10.0,3,3.1,32.5,3.8,Failed
+PRJ-1381,Agile,Finance,Low,Low,9,3.5,18.9,358.9,62.2,8,2.1,3,4.1,5,10.0,50.5,6.2,Success
+PRJ-1382,Agile,Government,Low,Medium,4,4.5,8.2,45.6,46.8,16,8.7,2,8.0,5,10.0,75.4,5.2,Success
+PRJ-1383,Kanban,IT/Software,High,Medium,6,9.3,10.1,108.0,78.5,8,4.0,0,5.1,3,2.6,57.5,1.8,Challenged
+PRJ-1384,Agile,IT/Software,High,High,4,2.8,17.2,120.8,83.6,9,4.6,1,8.9,7,3.0,55.4,11.6,Failed
+PRJ-1385,Hybrid,IT/Software,Very High,Medium,11,5.9,26.3,130.8,54.8,8,8.0,1,5.2,3,5.0,61.4,4.9,Challenged
+PRJ-1386,Agile,Retail,High,Medium,4,9.2,15.4,69.2,86.3,10,5.4,4,8.4,3,8.2,53.0,3.6,Success
+PRJ-1387,Hybrid,Healthcare,Very High,Medium,9,2.2,9.5,324.2,84.4,9,5.6,3,6.9,5,7.3,54.9,3.8,Failed
+PRJ-1388,Agile,Finance,Low,High,6,6.5,22.8,13.6,88.2,12,5.6,2,4.1,2,10.0,76.4,11.1,Success
+PRJ-1389,Kanban,Government,Low,High,6,3.5,2.7,59.1,61.5,7,6.7,3,6.9,7,5.4,46.7,0.3,Success
+PRJ-1390,Waterfall,Government,Low,Medium,7,4.2,4.2,140.9,66.0,10,5.5,2,7.4,3,4.6,33.4,2.5,Success
+PRJ-1391,Agile,Finance,Medium,High,5,3.5,15.0,142.2,82.9,9,6.2,2,7.6,7,6.1,67.3,9.2,Challenged
+PRJ-1392,Agile,Manufacturing,High,Medium,8,3.7,10.1,348.2,95.6,7,5.0,5,6.1,2,5.7,81.0,0.2,Failed
+PRJ-1393,Agile,Education,High,Medium,15,12.3,14.3,298.3,68.3,7,6.7,6,10.0,7,5.9,33.1,5.1,Success
+PRJ-1394,Waterfall,Manufacturing,Low,Low,5,7.6,10.4,67.7,82.4,8,6.6,6,10.0,5,6.2,65.5,2.6,Success
+PRJ-1395,Agile,IT/Software,Very High,Medium,13,8.3,14.0,330.3,93.1,2,9.8,5,7.1,3,10.0,70.7,1.1,Challenged
+PRJ-1396,Hybrid,Government,High,Low,15,6.7,6.1,44.1,89.9,9,5.2,4,4.1,3,6.2,59.4,4.7,Failed
+PRJ-1397,Waterfall,Healthcare,Medium,High,4,1.5,14.0,228.4,40.3,6,5.6,3,4.7,10,3.9,66.3,8.9,Success
+PRJ-1398,Agile,IT/Software,Low,Medium,3,6.5,18.1,550.3,56.2,6,6.5,2,6.0,3,5.4,40.2,3.1,Success
+PRJ-1399,Waterfall,Finance,Medium,High,8,8.2,20.7,303.4,56.3,11,7.9,4,6.3,3,7.5,88.9,0.8,Success
+PRJ-1400,Hybrid,IT/Software,Low,Medium,5,,33.4,100.1,30.0,5,3.8,1,5.0,5,7.2,80.4,1.8,Success
+PRJ-1401,Agile,IT/Software,Low,Medium,18,7.9,11.5,64.6,75.5,8,6.2,2,5.5,2,7.1,49.8,19.9,Success
+PRJ-1402,Agile,Education,High,Medium,7,7.3,11.8,19.5,59.2,6,1.0,4,2.9,2,2.6,83.1,0.6,Failed
+PRJ-1403,Agile,IT/Software,Medium,Low,4,10.1,4.0,122.8,85.5,12,5.5,3,2.6,5,,82.2,0.9,Success
+PRJ-1404,Hybrid,Finance,Medium,Medium,4,4.5,7.3,29.5,76.4,7,8.1,3,6.5,2,5.7,23.8,23.1,Challenged
+PRJ-1405,Hybrid,Healthcare,Very High,Low,12,2.8,8.9,40.7,42.7,5,4.5,2,9.4,5,6.9,38.0,10.7,Challenged
+PRJ-1406,Waterfall,IT/Software,High,Medium,5,4.6,18.7,27.4,96.2,8,6.4,2,3.7,3,4.3,83.1,6.1,Challenged
+PRJ-1407,Hybrid,Retail,Very High,Medium,7,9.1,6.9,56.8,79.7,8,4.9,2,6.1,3,9.0,45.3,0.8,Failed
+PRJ-1408,Hybrid,IT/Software,Low,High,11,0.9,16.1,87.5,37.0,6,4.3,3,6.5,2,7.1,58.6,1.4,Success
+PRJ-1409,Waterfall,Finance,Medium,Low,5,0.5,10.0,118.3,85.9,12,7.9,4,7.2,5,5.0,52.6,1.0,Challenged
+PRJ-1410,Hybrid,Finance,High,Low,7,,9.0,49.4,95.3,5,3.9,3,5.6,5,10.0,86.8,5.0,Failed
+PRJ-1411,Agile,IT/Software,Low,Medium,7,4.4,11.6,262.2,74.2,8,6.6,4,4.5,3,5.1,18.4,2.5,Success
+PRJ-1412,Agile,IT/Software,Low,High,10,5.5,7.9,73.1,52.6,9,6.6,2,7.7,3,,46.1,0.2,Success
+PRJ-1413,Agile,Education,High,High,9,7.9,7.7,40.9,93.0,7,4.3,4,,2,5.2,24.4,1.7,Failed
+PRJ-1414,Agile,Retail,High,Medium,6,4.1,3.6,112.9,53.9,10,6.3,3,7.2,5,6.1,54.4,9.9,Success
+PRJ-1415,Waterfall,IT/Software,Medium,Medium,7,0.8,8.6,641.3,75.8,7,4.1,2,5.1,3,,70.3,7.9,Failed
+PRJ-1416,Kanban,Manufacturing,Medium,Low,6,10.6,7.5,125.9,61.2,12,7.0,4,6.9,2,7.5,44.1,5.2,Success
+PRJ-1417,Agile,Education,Medium,High,3,3.0,7.3,62.6,60.6,5,3.4,2,8.6,5,7.7,88.9,0.4,Success
+PRJ-1418,Agile,Government,Low,Medium,8,2.9,12.8,19.5,81.5,10,5.3,4,5.3,7,7.3,93.6,10.7,Success
+PRJ-1419,Waterfall,Finance,Medium,Medium,19,8.3,14.8,72.3,92.6,4,5.5,8,5.8,1,5.1,34.3,3.8,Success
+PRJ-1420,Kanban,Finance,Medium,Medium,4,4.5,11.5,113.9,93.3,10,8.2,3,5.7,5,5.1,69.2,3.4,Success
+PRJ-1421,Agile,Finance,Low,Low,5,5.3,18.1,61.1,76.3,6,,3,10.0,7,7.2,76.6,13.6,Success
+PRJ-1422,Waterfall,Education,Very High,High,4,6.7,14.1,17.0,73.3,10,7.9,0,6.3,10,6.4,77.3,0.0,Challenged
+PRJ-1423,Agile,Government,High,Low,10,8.2,8.4,38.5,83.9,6,7.1,4,6.2,2,4.4,61.3,4.1,Challenged
+PRJ-1424,Agile,IT/Software,High,Medium,9,4.7,7.6,385.5,68.8,7,7.1,2,6.3,3,2.0,63.7,7.8,Success
+PRJ-1425,Kanban,Finance,Medium,Low,6,9.3,12.0,377.7,73.5,7,5.3,3,8.9,10,5.2,75.6,0.3,Success
+PRJ-1426,Kanban,Retail,Medium,High,4,0.5,14.1,37.1,54.9,8,8.0,4,5.4,1,7.0,20.0,2.2,Success
+PRJ-1427,Agile,Government,Medium,High,7,,23.1,176.4,82.5,8,5.3,6,7.9,3,7.0,55.5,19.0,Success
+PRJ-1428,Kanban,Retail,Low,Medium,3,3.4,20.4,27.7,87.5,7,2.5,6,5.1,3,3.0,18.9,1.2,Challenged
+PRJ-1429,Waterfall,Education,Medium,Medium,7,8.9,7.2,366.6,81.3,11,5.6,1,5.0,3,7.7,93.1,3.8,Success
+PRJ-1430,Hybrid,Finance,High,High,11,5.9,9.4,115.0,58.6,7,6.9,2,7.2,2,9.7,69.1,6.9,Success
+PRJ-1431,Waterfall,Healthcare,High,Low,3,3.8,14.9,232.7,52.1,10,2.8,4,8.7,7,5.3,52.5,2.5,Challenged
+PRJ-1432,Waterfall,Manufacturing,High,Medium,3,7.2,18.9,16.2,85.9,9,4.2,1,5.8,2,5.6,41.1,2.6,Failed
+PRJ-1433,Waterfall,IT/Software,Medium,Low,16,7.7,17.5,177.3,61.2,15,3.5,2,5.8,3,5.0,77.6,0.3,Success
+PRJ-1434,Hybrid,Healthcare,Very High,High,5,7.1,9.6,89.3,84.1,12,7.6,2,7.6,3,5.3,78.1,1.1,Failed
+PRJ-1435,Agile,Education,Low,Medium,13,2.9,4.7,211.0,83.1,5,9.3,4,6.5,2,8.4,78.5,10.6,Success
+PRJ-1436,Agile,IT/Software,Medium,High,6,4.3,5.5,224.7,66.0,7,5.6,3,7.7,2,4.4,63.1,8.5,Success
+PRJ-1437,Agile,Education,Medium,Medium,6,5.5,11.7,96.1,84.9,7,7.1,4,3.6,10,6.5,48.6,1.8,Challenged
+PRJ-1438,Hybrid,Healthcare,High,Low,9,5.4,12.2,49.4,94.0,7,7.0,4,4.6,3,5.4,41.4,2.4,Failed
+PRJ-1439,Agile,Retail,Very High,Low,4,7.4,5.2,196.3,84.0,7,9.1,2,,3,6.4,47.2,2.9,Success
+PRJ-1440,Hybrid,IT/Software,Medium,Medium,7,0.5,10.2,84.8,87.8,6,4.7,4,7.3,5,5.4,75.0,2.1,Challenged
+PRJ-1441,Kanban,IT/Software,Very High,Medium,6,6.3,14.6,37.6,77.6,8,5.6,6,6.3,1,7.6,56.3,5.3,Failed
+PRJ-1442,Agile,Manufacturing,High,Low,3,4.8,5.0,35.9,82.3,7,5.3,4,6.6,5,8.1,40.8,0.1,Failed
+PRJ-1443,Hybrid,IT/Software,Medium,Low,8,3.4,19.4,20.5,94.2,10,6.2,4,,2,6.7,64.8,10.6,Challenged
+PRJ-1444,Waterfall,Education,Medium,High,6,3.6,8.0,54.0,66.8,10,10.0,3,4.3,5,5.6,69.9,1.8,Success
+PRJ-1445,Hybrid,Education,Medium,High,6,5.0,21.2,271.2,81.0,6,6.1,3,7.6,2,7.6,28.3,10.3,Success
+PRJ-1446,Agile,IT/Software,Very High,Medium,4,0.5,7.2,107.5,77.0,7,4.3,3,8.4,5,4.5,40.6,3.0,Failed
+PRJ-1447,Hybrid,Healthcare,Medium,Medium,16,3.7,5.4,53.0,64.7,12,,3,5.9,5,6.9,63.3,7.5,Success
+PRJ-1448,Hybrid,Healthcare,High,Low,11,3.3,7.6,201.3,51.4,6,8.5,2,4.9,3,5.0,68.2,8.7,Success
+PRJ-1449,Kanban,Finance,Medium,Medium,11,6.8,9.4,39.2,57.0,8,4.3,2,8.1,3,6.4,85.3,1.8,Success
+PRJ-1450,Hybrid,Retail,High,High,6,3.5,7.9,99.0,68.9,8,7.3,4,9.6,2,4.1,58.2,5.1,Challenged
+PRJ-1451,Waterfall,Government,Medium,Low,3,5.0,8.8,75.2,89.8,4,4.6,3,6.8,7,8.4,48.5,4.7,Challenged
+PRJ-1452,Waterfall,Manufacturing,High,Low,19,9.4,12.2,196.2,59.6,10,3.5,1,4.9,2,3.5,86.5,3.2,Success
+PRJ-1453,Hybrid,Education,High,High,7,8.0,9.0,18.6,62.7,11,7.2,4,6.5,3,5.7,63.2,3.2,Success
+PRJ-1454,Waterfall,Healthcare,High,Medium,5,7.8,9.6,38.5,64.4,4,4.7,3,5.0,2,3.0,68.2,1.8,Failed
+PRJ-1455,Agile,Retail,Very High,Low,9,4.3,3.6,17.5,80.9,5,6.9,2,7.8,10,8.3,71.1,1.9,Failed
+PRJ-1456,Kanban,Manufacturing,Low,Medium,13,6.9,12.6,69.4,93.8,2,7.0,3,6.4,3,,32.7,4.0,Success
+PRJ-1457,Hybrid,Education,High,Medium,7,4.9,9.5,302.3,36.9,9,7.1,2,4.8,2,3.6,88.2,0.2,Success
+PRJ-1458,Hybrid,Government,Low,Medium,14,5.0,26.2,54.3,90.1,10,5.5,1,6.9,5,6.6,68.5,13.6,Success
+PRJ-1459,Agile,IT/Software,Medium,High,12,6.5,5.7,54.0,77.1,13,7.4,3,5.3,10,5.4,61.0,5.2,Success
+PRJ-1460,Hybrid,Government,High,High,4,4.0,3.4,215.2,83.9,8,4.2,1,4.1,3,7.0,46.4,2.9,Failed
+PRJ-1461,Agile,IT/Software,Medium,Medium,5,9.2,14.5,262.1,85.4,6,1.1,1,7.9,3,9.2,39.8,0.3,Challenged
+PRJ-1462,Hybrid,Finance,High,High,11,5.1,12.3,82.4,84.6,11,7.4,3,7.0,2,6.8,36.0,5.0,Challenged
+PRJ-1463,Agile,Finance,Very High,Medium,3,7.0,5.4,178.5,37.5,7,6.3,0,5.7,1,4.5,53.9,0.1,Success
+PRJ-1464,Hybrid,Retail,Low,High,6,9.1,4.0,30.7,66.3,10,4.8,5,8.8,2,4.6,49.0,5.7,Success
+PRJ-1465,Kanban,Government,High,Medium,3,8.1,25.1,357.1,71.8,7,3.1,3,5.2,3,5.3,26.5,0.4,Challenged
+PRJ-1466,Agile,Education,Medium,High,5,2.0,23.3,771.8,37.2,5,1.9,1,5.7,5,4.5,38.6,5.3,Success
+PRJ-1467,Kanban,Education,Low,High,6,6.6,2.2,151.6,32.5,4,6.1,2,7.2,7,7.5,60.6,2.6,Success
+PRJ-1468,Waterfall,Healthcare,Medium,Low,6,7.6,7.6,11.2,83.2,6,9.3,0,8.1,5,7.7,44.8,5.4,Success
+PRJ-1469,Hybrid,Retail,Very High,High,5,7.7,27.1,51.5,55.0,9,5.7,2,7.2,2,8.5,75.9,0.7,Challenged
+PRJ-1470,Hybrid,Healthcare,Very High,High,4,2.7,7.5,166.1,71.0,9,5.3,2,5.5,5,5.2,66.9,0.6,Failed
+PRJ-1471,Waterfall,Finance,Very High,High,23,3.9,7.4,59.1,73.0,6,6.0,2,6.1,3,8.3,38.4,1.4,Failed
+PRJ-1472,Hybrid,IT/Software,Very High,Low,18,,8.4,321.2,77.8,7,10.0,3,5.3,3,9.4,67.3,2.7,Failed
+PRJ-1473,Hybrid,Education,Medium,High,4,3.6,5.1,162.1,96.5,7,7.5,1,5.9,3,,59.7,1.5,Success
+PRJ-1474,Waterfall,Education,Medium,High,16,4.8,3.6,44.4,65.0,8,4.1,4,6.0,1,5.0,56.4,0.4,Success
+PRJ-1475,Agile,Finance,High,Medium,6,9.4,18.8,93.0,84.5,4,6.1,4,7.2,1,5.8,38.4,2.0,Challenged
+PRJ-1476,Hybrid,IT/Software,Medium,High,7,5.4,3.3,36.8,90.6,7,6.7,2,5.3,3,7.6,63.2,6.1,Success
+PRJ-1477,Hybrid,Government,Medium,Low,7,3.7,11.6,75.0,64.1,12,3.9,2,8.2,2,8.7,41.3,4.4,Challenged
+PRJ-1478,Hybrid,IT/Software,Medium,Low,5,3.3,17.0,51.7,91.8,9,7.5,3,6.5,3,2.5,35.1,16.5,Failed
+PRJ-1479,Hybrid,Education,High,Medium,12,6.3,4.2,291.4,76.5,7,4.4,1,5.0,3,4.7,52.1,2.9,Success
+PRJ-1480,Waterfall,Retail,High,Medium,7,2.2,5.7,747.0,59.3,2,3.0,4,7.2,7,8.3,84.6,2.0,Failed
+PRJ-1481,Hybrid,Finance,Medium,Medium,5,4.9,20.7,21.5,89.9,7,6.2,1,,7,4.3,65.1,5.9,Challenged
+PRJ-1482,Agile,IT/Software,Medium,Low,3,6.3,13.7,13.2,53.6,9,5.8,1,5.7,10,7.6,61.0,2.7,Success
+PRJ-1483,Waterfall,Education,High,High,4,8.7,6.9,70.4,47.6,10,6.0,3,9.0,7,7.1,60.9,4.8,Success
+PRJ-1484,Agile,Government,High,Low,3,7.2,20.5,19.7,53.7,8,4.5,4,5.9,10,7.6,86.0,14.6,Success
+PRJ-1485,Agile,Healthcare,Medium,Low,7,3.7,20.6,94.3,80.3,5,4.7,4,5.7,5,7.6,44.9,3.5,Success
+PRJ-1486,Agile,Retail,High,Low,4,8.4,11.7,190.4,80.6,5,8.3,5,8.2,10,5.1,73.7,3.4,Success
+PRJ-1487,Agile,IT/Software,Low,Medium,6,4.8,5.8,401.1,66.9,11,6.9,1,7.4,3,5.5,61.1,7.5,Success
+PRJ-1488,Hybrid,Healthcare,Medium,High,14,2.4,7.8,110.1,84.3,12,4.1,6,7.9,5,5.3,83.2,7.1,Failed
+PRJ-1489,Agile,Education,High,Medium,13,5.1,11.8,74.2,50.2,9,2.1,8,5.5,2,6.5,69.1,3.6,Failed
+PRJ-1490,Waterfall,Government,High,High,7,9.1,8.9,12.4,80.0,11,4.2,5,6.9,5,1.7,89.4,0.3,Failed
+PRJ-1491,Agile,IT/Software,Medium,Low,7,5.9,17.5,92.4,62.4,11,6.3,6,4.0,7,7.0,40.5,19.8,Challenged
+PRJ-1492,Agile,Government,High,Medium,18,5.5,4.0,96.7,67.0,9,4.7,3,3.0,3,9.4,68.3,2.4,Challenged
+PRJ-1493,Agile,Healthcare,High,Medium,9,9.6,4.1,170.5,63.0,9,4.6,0,5.4,2,6.4,41.6,1.9,Success
+PRJ-1494,Agile,Finance,High,Medium,6,1.9,11.1,44.3,72.7,5,4.8,3,6.6,3,5.8,52.3,20.0,Failed
+PRJ-1495,Waterfall,IT/Software,High,Low,3,2.3,7.4,58.3,80.1,5,5.9,2,10.0,5,6.1,64.2,10.3,Failed
+PRJ-1496,Hybrid,Government,High,Medium,8,1.5,6.8,20.5,30.0,10,7.6,3,8.7,5,7.1,42.4,2.0,Success
+PRJ-1497,Waterfall,IT/Software,Medium,Medium,11,6.4,3.5,10.0,78.7,15,6.0,4,4.5,3,8.3,52.1,1.8,Success
+PRJ-1498,Waterfall,Finance,Low,High,5,5.9,10.1,29.7,88.7,7,6.1,1,8.1,2,5.9,50.5,6.4,Success
+PRJ-1499,Agile,IT/Software,Medium,Medium,8,9.4,9.7,18.7,85.1,11,5.6,3,4.1,7,5.7,50.4,2.0,Challenged
+PRJ-1500,Hybrid,Government,Medium,Low,6,6.1,14.8,126.1,72.8,7,5.0,3,9.3,5,3.3,44.3,1.4,Success
